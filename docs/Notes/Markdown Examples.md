@@ -21,7 +21,7 @@ Predefined way of using links so that they do not break when building mkdocs
 [Obsidian How To](https://help.obsidian.md/How+to/Format+your+notes)
 
 ### Image
-IMPORTANT image name is not aloud to have spaces!
+**Important** image names are not aloud to have spaces!
 <br>
 ![This is an image link](mdmeme.jpeg)
 
@@ -41,6 +41,7 @@ _This will also be italic_
 **This text will be bold**
 
 ## Lists
+Sadly don't work as expected for some reason. 
 
 - Item 1
 - Item 2
