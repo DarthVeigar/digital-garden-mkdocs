@@ -37,10 +37,8 @@ How does this work if pages have same name?
 ## Emphasis
 
 _This will also be italic_
+<br>
 **This text will be bold**
-
-Any word wrapped with two tildes (like ~~this~~) will appear crossed out.
-Use two equal signs to ==highlight text==.
 
 ## Lists
 
