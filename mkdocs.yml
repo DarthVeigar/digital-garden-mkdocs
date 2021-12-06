@@ -4,6 +4,8 @@ repo_url: https://github.com/LuciferUchiha/Digital-Garden
 edit_uri: ""
 theme:
   name: material
+  logo: attachments/signatureVector.png
+  favicon: attachments/signatureVector.png
   features:
     - navigation.top
   palette:
