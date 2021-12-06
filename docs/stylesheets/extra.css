@@ -16,6 +16,10 @@
     background-color: #1e1f20;
 }
 
+.md-footer {
+    background-color: #1e1f20;
+}
+
 .md-container {
     background-color: #1e1f20;
 }
@@ -96,7 +100,6 @@ a footnote-ref::before {
     border: none;
     width: 70px;
     height: 21px;
-    background: url("../images/ludwig_logo.svg") no-repeat center;
     background-size: 70px 21px;
     font: 0/0 a;
     text-shadow: none;
@@ -234,6 +237,7 @@ html body .md-typeset .headerlink {
     color: #ccc;
 }
 
+/* For admonition*/
 .md-typeset .admonition.ad-example,
 .md-typeset details.ad-example {
   border-color: rgb(124, 77, 255);
