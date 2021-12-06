@@ -32,7 +32,7 @@ This image is resized to be 100px wide and is loaded from the web.
 ### to pages
 How does this work if pages have same name?
 
-[Link to the Obsidian Page](Obsidian.md)
+[Link to the Obsidian Page](index.md)
 
 ## Emphasis
 
@@ -82,6 +82,8 @@ function fancyAlert(arg) {
 ## Math
 
 $$1^2+1 = 2$$
+
+Non inline latex must have a space afterwards!
 You can also do inline math like $1^2+1 = 2$
 Obsidian uses [Mathjax](http://docs.mathjax.org/en/latest/basic/mathjax.html). You can check which packages are supported in Mathjax [here](http://docs.mathjax.org/en/latest/input/tex/extensions/index.html). Also more [here](https://www.youtube.com/watch?v=FA0z7oR7OWc)
 

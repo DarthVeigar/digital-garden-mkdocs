@@ -7,7 +7,6 @@ from tqdm import tqdm
 
 host_IP = None
 
-
 def resolve_args():
     argv = sys.argv[1:]
     parser = argparse.ArgumentParser()
