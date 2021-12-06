@@ -1,24 +1,10 @@
-[data-md-color-scheme="my-dark"] {
-	--md-default-fg-color: rgb(218, 218, 218); /* text */
-	--md-default-fg-color--light: rgb(218, 218, 218); /* page title*/
-	--md-default-bg-color: #212127; /* background */
-	--md-primary-fg-color: #ee5253; /* header background and nav selected 3^*/
-	--md-primary-bg-color: rgb(255, 255, 255); /* header text*/
-	--md-accent-fg-color: #ee5253; /* nav hover*/
-	--md-code-bg-color: #292931; /* code background*/
-	--md-code-fg-color: rgb(218, 218, 218); /* code default text*/
+/* Custom admonitions */
+:root {
+	--md-default-fg-color--light: white;
+	--md-admonition-icon--ad-example: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M5 5.782V2.5h-.25a.75.75 0 0 1 0-1.5h6.5a.75.75 0 0 1 0 1.5H11v3.282l3.666 5.76C15.619 13.04 14.543 15 12.767 15H3.233c-1.776 0-2.852-1.96-1.899-3.458L5 5.782zM9.5 2.5h-3V6a.75.75 0 0 1-.117.403L4.73 9h6.54L9.617 6.403A.75.75 0 0 1 9.5 6V2.5zm-6.9 9.847L3.775 10.5h8.45l1.175 1.847a.75.75 0 0 1-.633 1.153H3.233a.75.75 0 0 1-.633-1.153z"/></svg>')
 }
 
-[data-md-color-scheme="my-light"] {
-	--md-default-fg-color: #212127; /* text */
-	--md-default-fg-color--light: #292931; /* page title*/
-	--md-default-bg-color: #fff; /* background */
-	--md-primary-fg-color: #ee5253; /* header background and nav selected 3^*/
-	--md-primary-bg-color: rgb(255, 255, 255); /* header text*/
-	--md-accent-fg-color: #ee5253; /* nav hover*/
-	--md-code-bg-color: rgb(218, 218, 218); /* code background*/
-	--md-code-fg-color: #292931; /* code default text*/
-}
+/* Theme */
 
 @media only screen and (max-width: 76.1875em) {
     .md-nav {
@@ -152,10 +138,6 @@ a footnote-ref::before {
     color: white;
 }
 
-:root {
-    --md-default-fg-color--light: white;
-}
-
 .md-typeset table:not([class]) th {
     background-color: #202124;
     font-weight: bold;
@@ -250,4 +232,20 @@ html body .md-typeset .headerlink {
 
 .md-typeset h6 {
     color: #ccc;
+}
+
+.md-typeset .admonition.ad-example,
+.md-typeset details.ad-example {
+  border-color: rgb(124, 77, 255);
+}
+.md-typeset .ad-example > .admonition-title,
+.md-typeset .ad-example > summary {
+  background-color: rgba(124, 77, 255, 0.1);
+  border-color: rgb(124, 77, 255);
+}
+.md-typeset .ad-example > .admonition-title::before,
+.md-typeset .ad-example > summary::before {
+  background-color: rgb(124, 77, 255);
+  -webkit-mask-image: var(--md-admonition-icon--ad-example);
+          mask-image: var(--md-admonition-icon--ad-example);
 }
