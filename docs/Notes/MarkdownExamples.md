@@ -2,7 +2,7 @@
 date updated: '2021-10-04T14:26:52+02:00'
 
 ---
-# Examples
+# Markdown Examples
 H1 is alwas reserved for nav 
 ## Headers
 
