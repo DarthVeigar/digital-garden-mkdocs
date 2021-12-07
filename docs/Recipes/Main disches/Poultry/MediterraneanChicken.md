@@ -1,4 +1,4 @@
-# Mediterranean Chicken
+# Mediterranean chicken
 **Serves**: 2
 **Preparation Time**: TBD
 **Cooking Time**: TBD
