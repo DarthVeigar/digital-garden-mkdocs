@@ -79,10 +79,43 @@ To create a new branch use the command
 git branch testing
 ```
 The `git branch` command only created a new branch it didn’t switch to that branch.
-![branch structure](https://git-scm.com/book/en/v2/images/head-to-master.png)
-To switch to an existing branch, you run the `git checkout` command.
-![branch structure](https://git-scm.com/book/en/v2/images/head-to-testing.png)
-After changing a file and commiting our structure could look something like this
-![branch structure](https://git-scm.com/book/en/v2/images/advance-testing.png)
+![branch structure1](https://git-scm.com/book/en/v2/images/head-to-master.png)
 
+To switch to an existing branch, you run the `git checkout <branch>` command.
+![branch structure2](https://git-scm.com/book/en/v2/images/head-to-testing.png)
+
+After changing a file and commiting, our structure could look something like this
+![branch structure3](https://git-scm.com/book/en/v2/images/advance-testing.png)
+
+You can also create and checkout a new branch at the same time with 
+```shell
+git checkout -b testing
+```
+To view all branches use `git branch` without any parameters. By adding `-v` you can also see the last commit on each branch. If you add `--all` you can also see the remote branches of a repository.
 ### Merging
+Assume our structure looks like the following
+![branch structure4](https://git-scm.com/book/en/v2/images/basic-branching-4.png)
+
+#### Fast-forward
+If we now execute the commands bellow, a so called fast-forward merge is done which basically moves the pointer of the master branch.
+```shell
+git checkout master
+git merge hotfix
+```
+![branch structure5](https://git-scm.com/book/en/v2/images/basic-branching-5.png)
+#### Three-way
+We can now delete the hotfix branch, checkout the issue branch and do some more work. 
+```shell
+git branch -d hotfix
+git checkout iss53
+echo "lots of work" > index.html
+git commit -a -m "Did lots of work"
+```
+We now however want our new changes to also be in the master branch so we want to merge `iss53` into `master`.
+![branch structure6](https://git-scm.com/book/en/v2/images/basic-merging-1.png)
+```shell
+git checkout master
+git merge iss53
+```
+A fast-forward is not possible here so git does a so called three-way merge.
+![branch structure6](https://git-scm.com/book/en/v2/images/basic-merging-2.png)
