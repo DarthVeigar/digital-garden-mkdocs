@@ -10,8 +10,8 @@ theme:
     - navigation.top
   palette:
     scheme: slate
-    primary: grey
-    accent: grey
+    primary: black
+    accent: black
   custom_dir: 'custom/'
 
   
