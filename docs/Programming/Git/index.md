@@ -1,6 +1,7 @@
+# Guide
 For more in depth information click [here](https://git-scm.com/book/en/v2).
 
-## First-Time Setup
+## Initial setup
 First thing you should do after installing git is set your username and email.
 These are stored in a `gitconfig` file. There are multiple levels of configs, `--global` being for the entire system and `--local` only for that repository.
 ```shell
@@ -18,3 +19,70 @@ git <command> --help or git help <command>
 ```
 
 ## Basics
+### Initialize a repository in an existing directory
+Make sure this is executed inside the directory. This creates a new subdirectory named `.git` that contains all of your necessary repository files. 
+
+*Do not delete the `.git` folder!*
+```shell 
+git init
+```
+
+### Making changes to a repository
+![Git stages](https://git-scm.com/book/en/v2/images/lifecycle.png)
+After adding/deleting/modifying files, use `git add <directory>` or `git add <file>` to add the files to the queue to be committed. 
+`git commit` commits all the added files. To be more descriptive a commit messages can also be added with `git commit -m “<message>”` which is very important so that you know what was changed in that commit.
+
+You can also use the following to make life easier:
+-   `git add -A` stages all changes
+-   `git add .` stages new files and modifications, without deletions
+-   `git add -u` stages modifications and deletions, without new files
+
+To save even more time you can use `git commit -a` which is the same as executing `git add -A` followed by a `git commit`
+
+To check the status of the files in your repository use`git status`
+To see the history of your commits you can use `git log`
+
+### Using a Remote Repository
+For collaboration with other people or as a backup it is useful to have your local repository linked to a remote repository, for example on a GitHub server.
+
+It is easiest to start with a repository created on the GitHub server. Cloning this repository creates a new local repository that is linked to the remote one you cloned. To clone a repo use `git clone https://github.com/LuciferUchiha/Digital-Garden.git`
+
+If you already have a local repository and want to add a remote repository you can do so the following way:
+```shell
+git remote add origin https://github.com/LuciferUchiha/remote-repo.git
+git branch -M main
+git push -u origin main
+```
+The first command adds the remote repo as a remote with the name origin.
+The second command changes the current branch name to main as this is the default branch that is created on github.
+The last command pushes to the remote repo and marks at as the upstream branch for the current branch.
+
+You can check the remote repository you are connected to with `git remote -v`.
+Now you can edit and add files and commit your changes. Once you are done, you can _push_ your changes with
+
+```shell
+git push
+```
+
+Before you continue working you should _pull_ any changed you might have committed from another computer or that might have been committed by a collaborator:
+
+```shell
+git pull
+```
+
+### Branching
+A branch in Git is simply a lightweight movable pointer to one of these commits. The default branch name in Git is `master`. 
+Every time you commit, the `master` branch pointer (`HEAD`)moves forward automatically.
+
+To create a new branch use the command 
+```shell
+git branch testing
+```
+The `git branch` command only created a new branch it didn’t switch to that branch.
+![branch structure](https://git-scm.com/book/en/v2/images/head-to-master.png)
+To switch to an existing branch, you run the `git checkout` command.
+![branch structure](https://git-scm.com/book/en/v2/images/head-to-testing.png)
+After changing a file and commiting our structure could look something like this
+![branch structure](https://git-scm.com/book/en/v2/images/advance-testing.png)
+
+### Merging
