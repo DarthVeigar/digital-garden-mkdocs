@@ -18,8 +18,7 @@ To get help for any command you can use
 git <command> --help or git help <command>
 ```
 
-## Basics
-### Initialize a repository in an existing directory
+## Initialize a repository in an existing directory
 Make sure this is executed inside the directory. This creates a new subdirectory named `.git` that contains all of your necessary repository files. 
 
 *Do not delete the `.git` folder!*
@@ -27,7 +26,7 @@ Make sure this is executed inside the directory. This creates a new subdirectory
 git init
 ```
 
-### Making changes to a repository
+## Making changes to a repository
 ![Git stages](https://git-scm.com/book/en/v2/images/lifecycle.png)
 After adding/deleting/modifying files, use `git add <directory>` or `git add <file>` to add the files to the queue to be committed. 
 `git commit` commits all the added files. To be more descriptive a commit messages can also be added with `git commit -m “<message>”` which is very important so that you know what was changed in that commit.
@@ -42,7 +41,7 @@ To save even more time you can use `git commit -a` which is the same as executin
 To check the status of the files in your repository use`git status`
 To see the history of your commits you can use `git log`
 
-### Using a Remote Repository
+## Using a Remote Repository
 For collaboration with other people or as a backup it is useful to have your local repository linked to a remote repository, for example on a GitHub server.
 
 It is easiest to start with a repository created on the GitHub server. Cloning this repository creates a new local repository that is linked to the remote one you cloned. To clone a repo use `git clone https://github.com/LuciferUchiha/Digital-Garden.git`
@@ -64,46 +63,51 @@ Now you can edit and add files and commit your changes. Once you are done, you c
 git push
 ```
 
-Before you continue working you should _pull_ any changed you might have committed from another computer or that might have been committed by a collaborator:
+Before you continue working you should pull any changed you might have committed from another computer or that might have been committed by a collaborator:
 
 ```shell
 git pull
 ```
 
-### Branching
+## Branching
 A branch in Git is simply a lightweight movable pointer to one of these commits. The default branch name in Git is `master`. 
 Every time you commit, the `master` branch pointer (`HEAD`)moves forward automatically.
 
-To create a new branch use the command 
+To create a new branch use the command:
 ```shell
 git branch testing
 ```
 The `git branch` command only created a new branch it didn’t switch to that branch.
+
 ![branch structure1](https://git-scm.com/book/en/v2/images/head-to-master.png)
 
 To switch to an existing branch, you run the `git checkout <branch>` command.
+
 ![branch structure2](https://git-scm.com/book/en/v2/images/head-to-testing.png)
 
 After changing a file and commiting, our structure could look something like this
+
 ![branch structure3](https://git-scm.com/book/en/v2/images/advance-testing.png)
 
-You can also create and checkout a new branch at the same time with 
+To  create and checkout a new branch at the same time: 
 ```shell
 git checkout -b testing
 ```
+
 To view all branches use `git branch` without any parameters. By adding `-v` you can also see the last commit on each branch. If you add `--all` you can also see the remote branches of a repository.
-### Merging
+
+## Merging
 Assume our structure looks like the following
 ![branch structure4](https://git-scm.com/book/en/v2/images/basic-branching-4.png)
 
-#### Fast-forward
+### Fast-forward
 If we now execute the commands bellow, a so called fast-forward merge is done which basically moves the pointer of the master branch.
 ```shell
 git checkout master
 git merge hotfix
 ```
 ![branch structure5](https://git-scm.com/book/en/v2/images/basic-branching-5.png)
-#### Three-way
+### Three-way
 We can now delete the hotfix branch, checkout the issue branch and do some more work. 
 ```shell
 git branch -d hotfix
@@ -119,3 +123,24 @@ git merge iss53
 ```
 A fast-forward is not possible here so git does a so called three-way merge.
 ![branch structure6](https://git-scm.com/book/en/v2/images/basic-merging-2.png)
+
+### Merge Conflicts
+On the rare occasion the process above doesn’t go smoothly. If you changed the same part of the same file differently in the two branches you’re merging, Git won’t be able to merge them. This is a so called merge conflict. With `git status` you can see in which files there are conflicts, they will be marked as `unmerged`.
+
+If you open up such a file you will find something along the following:
+```html
+<<<<<<< HEAD:index.html
+<div id="footer">contact : email.support@github.com</div>
+=======
+<div id="footer">
+ please contact us at support@github.com
+</div>
+>>>>>>> iss53:index.html
+```
+
+To resolve the merge conflict you need to choose one of the 2 versions you want or merge the code manually. This resolution has a little of each section, and the `<<<<<<<`, `=======`, and `>>>>>>>` lines have been completely removed. To finish it off use a `git add` on the resolved file.
+```html
+<div id="footer">
+please contact us at email.support@github.com
+</div>
+```

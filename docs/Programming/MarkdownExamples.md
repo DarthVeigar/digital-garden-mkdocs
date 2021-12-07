@@ -32,7 +32,7 @@ This image is resized to be 100px wide and is loaded from the web.
 ### to pages
 How does this work if pages have same name?
 
-[Link to the Obsidian Page](Programming/Git/Index.md)
+[Link to the Obsidian Page](Guide.md)
 
 ## Emphasis
 
