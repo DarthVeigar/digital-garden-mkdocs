@@ -79,11 +79,11 @@ git branch testing
 ```
 The `git branch` command only created a new branch it didn’t switch to that branch.
 
-![branch structure1](head-to-master.png)
+![headToMaster](head-to-master.png)
 
 To switch to an existing branch, you run the `git checkout testing` command.
 
-![branch structure2](head-to-testing.png)
+![headToTesting](head-to-testing.png)
 
 After changing a file and commiting, our structure could look something like this
 
@@ -138,7 +138,7 @@ If you open up such a file you will find something along the following:
 >>>>>>> iss53:index.html
 ```
 
-To resolve the merge conflict you need to choose one of the 2 versions you want or merge the code manually. This resolution has a little of each section, and the <<<<<<<, \=\=\=\=\=\=\=, and >>>>>> lines have been completely removed. To finish it off use a `git add` on the resolved file.
+To resolve the merge conflict you need to choose one of the 2 versions you want or merge the code manually. This resolution has a little of each section, and the <, = and > lines have been completely removed. To finish it off use a `git add` on the resolved file.
 ```html
 <div id="footer">
 please contact us at email.support@github.com
