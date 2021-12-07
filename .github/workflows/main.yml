@@ -1,16 +1,22 @@
 name: ci 
 on:
-  workflow_dispatch:
+  workflow_dispatch: # For Manual execution of action
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v2
-      - name: Find and Replace
+      - name: Find and Replace admonition footer
         uses: jacobtomlinson/gha-find-replace@v2
         with:
           find: "--- admonition"
+          replace: " "
+          include: "**/*.md" # Will match all .md files in any nested directory
+      - name: Find and Replace obsidian admonition with normal # Could be pretty risky as maybe something 
+        uses: jacobtomlinson/gha-find-replace@v2 #else starts with ad- but then don' need custom admonitons
+        with:
+          find: "ad-"
           replace: " "
           include: "**/*.md" # Will match all .md files in any nested directory
       - uses: actions/setup-python@v2
