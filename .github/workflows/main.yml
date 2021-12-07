@@ -1,6 +1,9 @@
 name: ci 
 on:
   workflow_dispatch: # For Manual execution of action
+  repository_dispatch:
+    types:
+      - webhook
 
 jobs:
   deploy:
