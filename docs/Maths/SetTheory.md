@@ -39,6 +39,7 @@ Two sets can be joined together, this results in the so called **union** of $A$ 
 ???+ ad-example "Union examples"
 	
 	Some simple examples:
+	
 	$$\begin{align*}
 	\{1,2\} \cup \{1,2\} &= \{1,2\} \\
 	\{1,2\} \cup \{2,3\} &= \{1,2,3\} \\
