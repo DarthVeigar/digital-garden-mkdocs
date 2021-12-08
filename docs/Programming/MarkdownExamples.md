@@ -25,10 +25,6 @@ Predefined way of using links so that they do not break when building mkdocs
 <br>
 ![This is an image link](mdmeme.jpeg)
 
-This image is resized to be 100px wide and is loaded from the web.
-<br>
-![Engelbart|100](https://history-computer.com/ModernComputer/Basis/images/Engelbart.jpg)
-
 ### to pages
 How does this work if pages have same name?
 
