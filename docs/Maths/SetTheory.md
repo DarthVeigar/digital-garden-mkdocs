@@ -37,11 +37,12 @@ Two sets can be joined together, this results in the so called **union** of $A$ 
 ![union|200](union.png)
 
 ???+ ad-example "Union examples"
-
-		$$\begin{align*}
-			\{1,2\} \cup \{1,2\} &= \{1,2\} \\
-			\{1,2\} \cup \{2,3\} &= \{1,2,3\} \\
-			\{1,2,3\} \cup \{3,4,5\} &= \{1,2,3,4,5\}
+	
+	Some simple examples:
+	$$\begin{align*}
+	\{1,2\} \cup \{1,2\} &= \{1,2\} \\
+	\{1,2\} \cup \{2,3\} &= \{1,2,3\} \\
+	\{1,2,3\} \cup \{3,4,5\} &= \{1,2,3,4,5\}
 	\end{align*}$$
 		
 --- admonition
