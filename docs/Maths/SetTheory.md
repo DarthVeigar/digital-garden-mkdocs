@@ -19,11 +19,11 @@ In the above case It is possible for $A$ and $B$ to be equal. if they are unequa
 
 The notations for the relations mentioned above can be very different see [here](https://en.wikipedia.org/wiki/Subset#%E2%8A%82_and_%E2%8A%83_symbols).
 I will however be using the following notations:
-For $A$ is a **subset** of $B$: $A \subseteq B$
-For $B$ is a **superset** of $A$: $B \supseteq A$
 
-For $A$ is a **proper subset** of $B$: $A \subset B$
-For $B$ is a **proper yysuperset** of $A$: $B \supset A$
+- For $A$ is a **subset** of $B$: $A \subseteq B$
+- For $B$ is a **superset** of $A$: $B \supseteq A$
+- For $A$ is a **proper subset** of $B$: $A \subset B$
+- For $B$ is a **proper superset** of $A$: $B \supset A$
 
 It's a big help if you imagine sets as circles by doing so you can easily visualize things like the following:
 ![subsetAndProperSubset](Subsets-and-proper-subsets.png)
@@ -31,8 +31,23 @@ It's a big help if you imagine sets as circles by doing so you can easily visual
 Notice that $\emptyset \subseteq A$, for any set $A$.
 
 ## Basic set operations
-
+There are several fundamental operations for constructing new sets from given sets.
 ### Union
+Two sets can be joined together, this results in the so called **union** of $A$ and $B$. This is written as $A \cup B$. The union is the set containing all elements that are in $A$ or $B$ or both.
+![union|200](union.png)
+
+???+ ad-example "Union examples"
+
+		$$
+	\begin{align*}
+		\{1,2\} \cup \{1,2\} &= \{1,2\} \\
+		\{1,2\} \cup \{2,3\} &= \{1,2,3\} \\
+		\{1,2,3\} \cup \{3,4,5\} &= \{1,2,3,4,5\}
+	\end{align*}
+	$$
+		
+--- admonition
+
 ### Intersection
 ### Difference
 ### Complements
