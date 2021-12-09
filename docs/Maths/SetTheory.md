@@ -151,7 +151,7 @@ The symmetric difference can be defined as $A \ominus B=(A \cup B)\setminus (A \
 ### Cartesian product
 The **Cartesian product** of two sets $A$ and $B$, denoted by $A \times B$, is the set of all ordered pairs $(a,b)$ where $a$ is an element of $A$ and $b$ is an element of $B$. So in short a set of all of the possible combinations.
 
-??? ad-example "Cartesian product example".
+??? ad-example "Cartesian product example"
 	
 	A simple example:
 	
@@ -171,7 +171,7 @@ The power set or also called super set of a set $A$ is the set containing all su
 
 The power set of the set $A$ is commonly written as $P(A)$ or $2^{A}$
 
-??? ad-example "Power set example".
+??? ad-example "Power set example"
 	
 	A simple example with $A={x,y,z}$:
 	
@@ -189,7 +189,7 @@ The set $P$ is only a partition of $A$ if and only if all of the following condi
 - The union of all the sets in $P$ is equal to $A$.
 - The intersection of any two distinct sets in $P$ is the empty set, $\emptyset$
 
-??? ad-example "Partition example".
+??? ad-example "Partition example"
 	
 	The set $\{1,2,3\}$ has 5 possible partitions:
 	- $\{\{1\},\{2\},\{3\}\}$
