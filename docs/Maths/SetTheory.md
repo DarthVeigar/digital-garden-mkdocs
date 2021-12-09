@@ -28,6 +28,21 @@ Sets can also be described using words and rules.
 Let $A$ be the first 3 positive integers that are odd. So $A=\{1,3,5\}$
 Let $B$ be the set of colors of the French flag. So $B=\{red,green,blue\}$
 
+## Sets of numbers
+A good visualization for the set of numbers.
+![setOfNumbers](setOfNumbers.png)
+### Natural numbers
+$\mathbb{N} =\{1,2,3,...\}$ some authors also include 0 in the set of natural numbers. If zero is included then it is normally written as $\mathbb{N}_0 =\{0,1,2,3,..\}$.
+### Integers
+$\mathbb{Z} =\{...,-2,-1,0,1,2,...\}$ 
+Multiple variations and combinations are also possible:
+- $\mathbb{Z}^+ =\{1,2,3,...\}=\mathbb{N}$
+- $\mathbb{Z}^- =\{...,-3,-2,-1\}$
+- $\mathbb{Z}_0^+ =\{0,1,2,3,...\}=\mathbb{N}_0$ combinations are also possible.
+### Rational numbers
+
+### Real numbers
+### Complex numbers
 
 ## Sub and superset
 
@@ -151,6 +166,41 @@ If $A=\{1,2,3\}$ then $|A|=3$
 
 Repeated elementes in roster notation are not counted, so $B=\{blue, white, red, blue, white\}$ then $|B|=3$
 
-## Super set
+## Power set
+The power set or also called super set of a set $A$ is the set containing all subsets of $A$. The empty set and $A$ itself are also elements of the power set of $A$, because these are also both subsets of $A$.
+
+The power set of the set $A$ is commonly written as $P(A)$ or $2^{A}$
+
+??? ad-example "Power set example".
+	
+	A simple example with $A={x,y,z}$:
+	
+	$$S^A=P(A)=\{\emptyset,\{x\},\{y\},\{z\},\{x,y\},\{x,z\},\{y,z\},\{x,y,z\}\}$$
+		
+--- admonition
+
+### Cardinality
+The amount of elements in a power set is pretty easy to calculate. If $|A|=3$ as in the example above then $|P(A)|=2^3=8$ which can simplified to $|P(A)|=2^{|A|}$, this is why I prefer to use the $P(A)$ notation as the other notation can quickly cause confusion.
 ## Partitions
+A partition of a set $A$ is a set of non-empty subsets of $A$ such that every element $a \in A$ is in exactly one of these subsets.
+
+The set $P$ is only a partition of $A$ if and only if all of the following conditions hold:
+- P does not contain the empty set, so $\emptyset \notin P$.
+- The union of all the sets in $P$ is equal to $A$.
+- The intersection of any two distinct sets in $P$ is the empty set, $\emptyset$
+
+??? ad-example "Partition example".
+	
+	The set $\{1,2,3\}$ has 5 possible partitions:
+	- $\{\{1\},\{2\},\{3\}\}$
+	- $\{\{1,2\},\{3\}\}
+	- $\{\{1,3\},\{2\}\}
+	- $\{\{1\},\{2,3\}\}$
+	- $\{\{1,2,3\}\}$
+	The following are not partitions of \{1,2,3\}:
+	- $\{\emptyset,\{1,3\},\{2\}\}$ is not a partition because one of its elements is the empty set.
+	- $\{\{1,2\},\{2,\3}\}$ is not a partition because the element 2 is contained in more than one block.
+	- ${\{1\},\{2\}\}$ is not a partition of $\{1,2,3\}$ because none of its blocks contains the element 3.
+		
+--- admonition
 ## De Morgan's laws
