@@ -11,6 +11,24 @@ Sets are characterized by their elements. Thus, two sets are only equal if they 
 
 There is only one set with no elements at all, the **empty set**, and is represented by the symbol $\emptyset$. You may also see $\{\}$ being used.
 
+## Notations
+There are multiple ways to define a set.
+### Roster Notation
+The roster or also called enumeration notation defines a set by listing its elements between curly brackets separated by commas.
+
+For example $A=\{1,2,3\}$
+### Set-builder notation
+This is probably the hardest notation to understand. The set-builder notation specifies a set as a selection from a larger set, determined by a condition on those elements.
+
+For example $F = \{ a | a \text{ is an integer, and } 0 \leq a \leq 5\}=\{0,1,2,3,4,5\}$
+The vertical bar, "|" means "such that". So the description can be read as "F is the set of all numbers n such that n is an integer in the range from 0 to 5 inclusive.
+### Semantic definition
+Sets can also be described using words and rules. 
+
+Let $A$ be the first 3 positive integers that are odd. So $A=\{1,3,5\}$
+Let $B$ be the set of colors of the French flag. So $B=\{red,green,blue\}$
+
+
 ## Sub and superset
 
 $A$ is a **subset** of a set $B$ if all elements of $A$ are also elements of $B$. $B$ is then a so called **superset** of $A$. 
@@ -130,3 +148,9 @@ The **Cartesian product** of two sets $A$ and $B$, denoted by $A \times B$, is t
 The cardinality of a set $A$ is the number of elements/members of $A$. This can be written as $|A|$. 
 
 If $A=\{1,2,3\}$ then $|A|=3$
+
+Repeated elementes in roster notation are not counted, so $B=\{blue, white, red, blue, white\}$ then $|B|=3$
+
+## Super set
+## Partitions
+## De Morgan's laws
