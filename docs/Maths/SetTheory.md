@@ -107,9 +107,9 @@ This can be written as $A \ominus B$ or $A \triangle B$ which can however cause 
 The symmetric difference can be defined as $A \ominus B=(A \cup B)\setminus (A \cap B)$ or as $(A \setminus B)\cup(B \setminus A)$. <br>
 ![symmetricDifference](symmetricDifference.png)
 
-??? ad-example "Symmetric difference examples"
+??? ad-example "Symmetric difference example"
 	
-	A simple examples:
+	A simple example:
 	
 	$$\{7,8,9,10\} \ominus \{9,10,11,12\} = \{7,8, 11,12\}$$
 		
@@ -117,10 +117,16 @@ The symmetric difference can be defined as $A \ominus B=(A \cup B)\setminus (A \
 
 ### Cartesian product
 The **Cartesian product** of two sets $A$ and $B$, denoted by $A \times B$, is the set of all ordered pairs $(a,b)$ where $a$ is an element of $A$ and $b$ is an element of $B$. So in short a set of all of the possible combinations.
-??? ad-example "Symmetric difference examples".
+
+??? ad-example "Cartesian product example".
 	
-	A simple examples:
+	A simple example:
 	
 	$$\{1,2\} \times \{3,4\} = \{(1, 3), (1, 4), (2, 3), (2, 4)\}$$
 		
 --- admonition
+
+## Cardinality
+The cardinality of a set $A$ is the number of elements/members of $A$. This can be written as $|A|$. 
+
+If $A=\{1,2,3\}$ then $|A|=3$
