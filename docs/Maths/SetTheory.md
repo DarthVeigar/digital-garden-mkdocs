@@ -36,7 +36,7 @@ An **ordered pair** $(a,b)$ is a pair of objects. The order in which the objects
 ## Basic set operations
 There are several fundamental operations for constructing new sets from given sets.
 ### Union
-Two sets can be joined together, this results in the so called **union** of $A$ and $B$. This is written as $A \cup B$. The union is the set containing all elements that are in $A$ or $B$ or both.
+Two sets can be joined together, this results in the so called **union** of $A$ and $B$. This is written as $A \cup B$. The union is the set containing all elements that are in $A$ or $B$ or both.<br>
 ![union](union.png)
 
 ??? ad-example "Union examples"
@@ -52,7 +52,7 @@ Two sets can be joined together, this results in the so called **union** of $A$ 
 --- admonition
 
 ### Intersection
-A new set can also be constructed by determining which elements two sets have "in common", this results in the so called **intersection** of $A$ and $B$. This is written as $A \cap B$. The intersection is the set of all things that are elements of both $A$ and $B$. If $A \cap B = \emptyset$, then $A$ and $B$ are called **disjoint**.
+A new set can also be constructed by determining which elements two sets have "in common", this results in the so called **intersection** of $A$ and $B$. This is written as $A \cap B$. The intersection is the set of all things that are elements of both $A$ and $B$. If $A \cap B = \emptyset$, then $A$ and $B$ are called **disjoint**.<br>
 ![intersection](intersection.png)
 
 ??? ad-example "Intersection examples"
@@ -69,7 +69,7 @@ A new set can also be constructed by determining which elements two sets have "i
 
 ### Complements
 The so called **absolute complement** of $A$ (or simply the **complement of** $A$) is the set of elements not in $A$. In other words, let $U$ be a set that contains all the elements under study. If there is no need to mention $U$, either because it has been previously specified, or it is obvious (for example all positive numbers). Then the absolute complement of $A$ is the difference (Or relative complement) of $A$ in $U$.
-This can be written as $A^c = U \setminus A$
+This can be written as $A^c = U \setminus A$.<br>
 ![absoluteComplement](absoluteComplement.jpg)
 
 ??? ad-example "Complement examples"
@@ -86,7 +86,7 @@ This can be written as $A^c = U \setminus A$
 
 ### Difference
 If $B$ and $A$ are sets, then the **relative complement** (or short **difference**) of $B$ and $A$, is the set of elements in $B$ without the elements of $A$.
-This can be written as $B \setminus A$
+This can be written as $B \setminus A$.<br>
 ![difference](difference.png)
 
 ??? ad-example "Difference examples"
@@ -104,7 +104,7 @@ This can be written as $B \setminus A$
 #### Symmetric difference
 The **symmetric difference** of two sets (also known as the **disjunctive union**), is the set of elements which are in either of the sets, but not in both sets (their intersection).
 This can be written as $A \ominus B$ or $A \triangle B$ which can however cause confussion with other subjects.
-The symmetric difference can be defined as $A \ominus B=(A \cup B)\setminus (A \cap B)$ or as $(A \setminus B)\cup(B \setminus A)$
+The symmetric difference can be defined as $A \ominus B=(A \cup B)\setminus (A \cap B)$ or as $(A \setminus B)\cup(B \setminus A)$. <br>
 ![symmetricDifference](symmetricDifference.png)
 
 ??? ad-example "Symmetric difference examples"
@@ -117,7 +117,7 @@ The symmetric difference can be defined as $A \ominus B=(A \cup B)\setminus (A \
 
 ### Cartesian product
 The **Cartesian product** of two sets $A$ and $B$, denoted by $A \times B$, is the set of all ordered pairs $(a,b)$ where $a$ is an element of $A$ and $b$ is an element of $B$. So in short a set of all of the possible combinations.
-??? ad-example "Symmetric difference examples"
+??? ad-example "Symmetric difference examples".
 	
 	A simple examples:
 	
