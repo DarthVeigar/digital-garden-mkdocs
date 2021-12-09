@@ -30,6 +30,9 @@ It's a big help if you imagine sets as circles by doing so you can easily visual
 
 Notice that $\emptyset \subseteq A$, for any set $A$.
 
+## Ordered pair
+An **ordered pair** $(a,b)$ is a pair of objects. The order in which the objects appear in the pair is significant: the ordered pair $(a,b)$ is different from the ordered pair $(b,a)$ unless$a=b$. In contrast, the unordered pair $\{a,b\}$ equals the unordered pair $\{b,a\}$.
+
 ## Basic set operations
 There are several fundamental operations for constructing new sets from given sets.
 ### Union
@@ -106,10 +109,18 @@ The symmetric difference can be defined as $A \ominus B=(A \cup B)\setminus (A \
 
 ??? ad-example "Symmetric difference examples"
 	
-	Some simple examples:
+	A simple examples:
 	
-	$${7, 8, 9, 10} \ominus {9, 10, 11, 12} = {7, 8, 11, 12}$$
+	$$\{7,8,9,10\} \ominus \{9,10,11,12\} = \{7,8, 11,12\}$$
 		
 --- admonition
 
 ### Cartesian product
+The **Cartesian product** of two sets $A$ and $B$, denoted by $A \times B$, is the set of all ordered pairs $(a,b)$ where $a$ is an element of $A$ and $b$ is an element of $B$. So in short a set of all of the possible combinations.
+??? ad-example "Symmetric difference examples"
+	
+	A simple examples:
+	
+	$$\{1,2\} \times \{3,4\} = \{(1, 3), (1, 4), (2, 3), (2, 4)\}$$
+		
+--- admonition
