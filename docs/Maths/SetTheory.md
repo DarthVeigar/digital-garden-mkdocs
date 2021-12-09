@@ -36,7 +36,7 @@ There are several fundamental operations for constructing new sets from given se
 Two sets can be joined together, this results in the so called **union** of $A$ and $B$. This is written as $A \cup B$. The union is the set containing all elements that are in $A$ or $B$ or both.
 ![union](union.png)
 
-???+ ad-example "Union examples"
+??? ad-example "Union examples"
 	
 	Some simple examples:
 	
@@ -52,7 +52,7 @@ Two sets can be joined together, this results in the so called **union** of $A$ 
 A new set can also be constructed by determining which elements two sets have "in common", this results in the so called **intersection** of $A$ and $B$. This is written as $A \cap B$. The intersection is the set of all things that are elements of both $A$ and $B$. If $A \cap B = \emptyset$, then $A$ and $B$ are called **disjoint**.
 ![intersection](intersection.png)
 
-???+ ad-example "Intersection examples"
+??? ad-example "Intersection examples"
 	
 	Some simple examples:
 	
@@ -69,7 +69,7 @@ The so called **absolute complement** of $A$ (or simply the **complement of** $A
 This can be written as $A^c = U \setminus A$
 ![absoluteComplement](absoluteComplement.jpg)
 
-???+ ad-example "Complement examples"
+??? ad-example "Complement examples"
 	
 	Some simple examples:
 	
@@ -86,15 +86,29 @@ If $B$ and $A$ are sets, then the **relative complement** (or short **difference
 This can be written as $B \setminus A$
 ![difference](difference.png)
 
-???+ ad-example "Difference examples"
+??? ad-example "Difference examples"
 	
 	Some simple examples:
 	
 	$$\begin{align*}
-	\{1,2,3\} \cap \{2,3,4\} &= \{1\} \\
-	\{2,3,4\} \cap \{1,2,3\} &= \{4\} \\
-	\{1,2,3\} \cap \{1,2,3,4\} &= \emptyset
+	\{1,2,3\} \setminus \{2,3,4\} &= \{1\} \\
+	\{2,3,4\} \setminus \{1,2,3\} &= \{4\} \\
+	\{1,2,3\} \setminus \{1,2,3,4\} &= \emptyset
 	\end{align*}$$
+		
+--- admonition
+
+#### Symmetric difference
+The **symmetric difference** of two sets (also known as the **disjunctive union**), is the set of elements which are in either of the sets, but not in both sets (their intersection).
+This can be written as $A \ominus B$ or $A \triangle B$ which can however cause confussion with other subjects.
+The symmetric difference can be defined as $A \ominus B=(A \cup B)\setminus (A \cap B)$ or as $(A \setminus B)\cup(B \setminus A)$
+![symmetricDifference](symmetricDifference.png)
+
+??? ad-example "Symmetric difference examples"
+	
+	Some simple examples:
+	
+	$${7, 8, 9, 10} \ominus {9, 10, 11, 12} = {7, 8, 11, 12}$$
 		
 --- admonition
 
