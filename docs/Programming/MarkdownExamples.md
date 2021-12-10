@@ -25,10 +25,15 @@ Predefined way of using links so that they do not break when building mkdocs
 <br>
 ![This is an image link](mdmeme.jpeg)
 
-### to pages
+### To pages
 How does this work if pages have same name?
 
 [Link to the Obsidian Page](Guide.md)
+
+### To a section
+How does this work if pages have same name?
+
+[Link to the Obsidian Page](Guide.md#task-list)
 
 ## Emphasis
 
