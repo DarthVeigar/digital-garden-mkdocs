@@ -28,12 +28,12 @@ Predefined way of using links so that they do not break when building mkdocs
 ### To pages
 How does this work if pages have same name?
 
-[Link to the Obsidian Page](Guide.md)
+[Link to the Obsidian Page](MarkdownExamples.md)
 
 ### To a section
 How does this work if pages have same name?
 
-[Link to the Obsidian Page](Guide.md#task-list)
+[Link to the Obsidian Page](MarkdownExamples.md#task-list)
 
 ## Emphasis
 
