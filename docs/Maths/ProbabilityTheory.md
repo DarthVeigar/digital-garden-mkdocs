@@ -40,9 +40,25 @@ In combinatorics there are multiple principles and rules that help us easily cou
 These principles are very important in Probability Theory as we often need to count possible outcomes and other things.
 
 ### Rule of product
+The **rule of product** or **multiplication principle** is the idea that if there are $a$ ways of picking an object something and $b$ ways of picking another object, then there are $a \cdot b$ ways of picking 2 objects.
+
+More formally, the rule of product is a fact about set theory. It states that sum of the sizes of pairwise disjoint sets is the size of the union of these sets. That is, if $A_1, A_2, ... A_n$ are sets, then we have:
+$${|A_1|} \cdot {|A_2|} \cdot {...} \cdot {|A_n|}=|A_1 \times A_2 \times ... \times A_n|$$
+
+??? ad-example "Rule of product set example"
+	
+	The sets $A_1=\{A,B,C}$ and $A_2=\{X,Y\} in this example are disjoint sets but that is not necessary. 
+	
+	The number of ways to choose an element of $A_1$, and then to do so again, is the same as choosing an ordered pair of the [cartesian product](SetTheory.md#basic-set-operations#cartesian-product)$A_1 \times A_1$ so $3\cdot 3=9$ possbilities.
+	
+	If we want to choose an element of $A_1$ and then $A_2$ we are choosing an ordered pair of $A_1 \times A_2$ which gives us $3 \cdot 3=6$ possbilities.
+		
+--- admonition
 
 ### Rule of sum
-The **Rule of sum** or also called **addition principle** is the intuitive idea that if we have $A$ number of objects with property 1 and $B$ number of objects with property 2 and no object can have both properties at the same time(Important!), then there are $A+B$ number of objects that have one of these properties. More formally, the rule of sum is a fact about set theory. It states that sum of the sizes of pairwise disjoint sets is the size of the union of these sets. That is, if $A_1, A_2, ... A_n$ are pairwise disjoint sets, then we have:
+The **rule of sum** or also called **addition principle** is the intuitive idea that if we have $A$ number of objects with property 1 and $B$ number of objects with property 2 and no object can have both properties at the same time(Important!), then there are $A+B$ number of objects that have one of these properties. 
+
+More formally, the rule of sum is a fact about set theory. It states that sum of the sizes of pairwise disjoint sets is the size of the union of these sets. That is, if $A_1, A_2, ... A_n$ are pairwise disjoint sets, then we have:
 $$|A_1|+|A_2|+...+|A_n|=|A_1 \cup A_2 \cup ... \cup A_n|$$
 
 ??? ad-example "Rule of sum simple example"
@@ -61,13 +77,13 @@ $$|A_1|+|A_2|+...+|A_n|=|A_1 \cup A_2 \cup ... \cup A_n|$$
 	
 	How many passwords that are exactly 3 long and consist of exactly 2 capital letters and 1 digit are there?
 	
-	There are $10 \dot 26 \dot 26$ passwords with the digit in the first position.
+	There are $10 \cdot 26 \cdot 26$ passwords with the digit in the first position.
 	
-	There are $26 \dot 10 \dot 26$ passwords with the digit in the second position.
+	There are $26 \cdot 10 \cdot 26$ passwords with the digit in the second position.
 	
-	There are $26 \dot 26 \dot 10$ passwords with the digit in the last position.
+	There are $26 \cdot 26 \cdot 10$ passwords with the digit in the last position.
 	
-	Since non of the password overlap and are the same from the 3 groups, the rule of sum says that there are a total of $3 \dot (10+26^2)=20280$ passwords that match the criteria.
+	Since non of the password overlap and are the same from the 3 groups, the rule of sum says that there are a total of $3 \cdot (10+26^2)=20280$ passwords that match the criteria.
 		
 --- admonition
 
