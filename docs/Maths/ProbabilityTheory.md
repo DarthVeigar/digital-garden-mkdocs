@@ -20,12 +20,17 @@ The [Set](SetTheory.md) of all possible **outcomes**x of an experiment is called
 An **event** is a defined [subset](SetTheory.md#sub-and-superset) of the sample space, denoted by $E$. For example, the event “the sum of the faces showing on the two dice equals six” consists of the five possible outcomes $E = \{(1,5),(2,4),(3,3),(4,2),(5,1)\}$.
 
 ## Probability distribution
-The **probability distribution** is a mathematical function that gives the probabilities of occurrence of different possible **outcomes** for an experiment. The mathematical function whose **input space** $A$ is related to the sample space and gives a real number $R \in [0,1]$, the **probability** as its output. 1 meaning the probability of occurrence is 100% and 0 being 0%.
+The **probability distribution** is a mathematical function that gives the probabilities of occurrence of different possible **outcomes** for an experiment. The mathematical function whose **input space** $A$ is the power set of the sample space $2^\Omega$and gives a real number $R \in [0,1]$, the **probability** as its output. 1 meaning the probability of occurrence is 100% and 0 being 0%.
 $$P: A \mapsto R$$
+
+$P(\Omega)=1$
+
+
 
 ### Discrete probability distributions
 In German this is "Gleichverteilung" and is used for "Laplace-Experimente".
 The probability of an event to occur is defined as the number of outcomes where $E$ happens, over the number of total outcomes possible in the sample space. So if experiment has $n$ possible outcomes and each outcome has the possibility of $1 \over n$ to happen.
+
 $$P(E)= {|E| \over |\Omega|}= {\text{number of outcomes where E happens} \over \text{number of total outcomes possible}}$$
 
 ??? ad-example "Probability with 1 dice"
@@ -47,11 +52,19 @@ $${|A_1|} \cdot {|A_2|} \cdot {...} \cdot {|A_n|}=|A_1 \times A_2 \times ... \ti
 
 ??? ad-example "Rule of product set example"
 	
-	The sets $A_1=\{A,B,C}$ and $A_2=\{X,Y\} in this example are disjoint sets but that is not necessary. 
+	The sets $A_1=\{A,B,C\}$ and $A_2=\{X,Y\} in this example are disjoint sets but that is not necessary. 
 	
 	The number of ways to choose an element of $A_1$, and then to do so again, is the same as choosing an ordered pair of the [cartesian product](SetTheory.md#basic-set-operations#cartesian-product)$A_1 \times A_1$ so $3\cdot 3=9$ possbilities.
 	
 	If we want to choose an element of $A_1$ and then $A_2$ we are choosing an ordered pair of $A_1 \times A_2$ which gives us $3 \cdot 3=6$ possbilities.
+		
+--- admonition
+
+??? ad-example "Rule of product set example"
+	
+	How many different passwords are there that are consist of 3 capital letters, with the first 2 letters being different? 
+	
+	There are 26 possibilities for the first letter, 25 for the second and 26 for the third. Therefore $26 \cdot 25 \cdot 26=16900$
 		
 --- admonition
 
@@ -86,4 +99,20 @@ $$|A_1|+|A_2|+...+|A_n|=|A_1 \cup A_2 \cup ... \cup A_n|$$
 	Since non of the password overlap and are the same from the 3 groups, the rule of sum says that there are a total of $3 \cdot (10+26^2)=20280$ passwords that match the criteria.
 		
 --- admonition
+
+## Factorial
+The **factorial** of a non-negative integer $n$, denoted by $n!$, is the product of all positive integers less than or equal to n.
+$$n! = n \cdot (n-1) \cdot (n-2)\cdot ... \cdot 2 \cdot 1$$
+
+For example: $5!=5\cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120$
+With the exception of $0! = 1$.
+
+## Binomial coefficient
+coefficient of the _x__k_ term in the [polynomial expansion](https://en.wikipedia.org/wiki/Polynomial_expansion "Polynomial expansion")
+
+### Pascals triangle
+
+## Urn problem
+all 4 variants
+## Birthday problem
 
