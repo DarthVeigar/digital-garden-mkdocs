@@ -25,8 +25,8 @@ $$P: A \mapsto R$$
 
 ### Discrete probability distributions
 In German this is "Gleichverteilung" and is used for "Laplace-Experimente".
-The probability of an event to occur is defined as the number of cases favorable for the event, over the number of total outcomes possible in the sample space. So if experiment has $n$ possible outcomes and each outcome has the possibility of $1 \over n$ to happen.
-$$P(E)= {|E| \over |\Omega|}= {\text{number of cases favorable for the event} \over \text{number of total outcomes possible}}$$
+The probability of an event to occur is defined as the number of outcomes where $E$ happens, over the number of total outcomes possible in the sample space. So if experiment has $n$ possible outcomes and each outcome has the possibility of $1 \over n$ to happen.
+$$P(E)= {|E| \over |\Omega|}= {\text{number of outcomes where E happens} \over \text{number of total outcomes possible}}$$
 
 ??? ad-example "Probability with 1 dice"
 	
@@ -35,4 +35,39 @@ $$P(E)= {|E| \over |\Omega|}= {\text{number of cases favorable for the event} \o
 		
 --- admonition
 
+## Counting principles
+In combinatorics there are multiple principles and rules that help us easily count things.
+These principles are very important in Probability Theory as we often need to count possible outcomes and other things.
+
+### Rule of product
+
+### Rule of sum
+The **Rule of sum** or also called **addition principle** is the intuitive idea that if we have $A$ number of objects with property 1 and $B$ number of objects with property 2 and no object can have both properties at the same time(Important!), then there are $A+B$ number of objects that have one of these properties. More formally, the rule of sum is a fact about set theory. It states that sum of the sizes of pairwise disjoint sets is the size of the union of these sets. That is, if $A_1, A_2, ... A_n$ are pairwise disjoint sets, then we have:
+$$|A_1|+|A_2|+...+|A_n|=|A_1 \cup A_2 \cup ... \cup A_n|$$
+
+??? ad-example "Rule of sum simple example"
+	
+	How many passwords that are exactly 3 long and consist of either all digits or all capital letters?
+	
+	According to the rule of product there are $10^3$ passwords that consists of only digits.
+	
+	According to the rule of product there are $26^3$ passwords that consists of only capital letters.
+	
+	Since no password can consists of only digits and only capital letters at the same time, the rule of sum says that there are a total of $10^3+26^3=18576$ passwords that match the criteria.
+		
+--- admonition
+
+??? ad-example "Rule of sum harder example"
+	
+	How many passwords that are exactly 3 long and consist of exactly 2 capital letters and 1 digit are there?
+	
+	There are $10 \dot 26 \dot 26$ passwords with the digit in the first position.
+	
+	There are $26 \dot 10 \dot 26$ passwords with the digit in the second position.
+	
+	There are $26 \dot 26 \dot 10$ passwords with the digit in the last position.
+	
+	Since non of the password overlap and are the same from the 3 groups, the rule of sum says that there are a total of $3 \dot (10+26^2)=20280$ passwords that match the criteria.
+		
+--- admonition
 
