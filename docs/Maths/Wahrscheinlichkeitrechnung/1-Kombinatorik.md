@@ -34,7 +34,7 @@ Das liegt daran, das wir $n$ Kugeln in der Urne haben und auch $n$ Kugeln heraus
 
 Wenn sich unter den Kugeln $n_1,n_2,...,n_k$ gleiche Kugeln befinden, so ist die Anzahl der verschiedenen Anordnungsmöglichkeiten
 
-$${Per(n;n_1,n_2,...,n_k)}=n! \over {n_1!n_2!...n_k!}$$
+$${Per(n;n_1,n_2,...,n_k)} = {n! \over {n_1!n_2!...n_k!}}$$
 
 ??? ad-example "Beispiel Permutation mit gleichen Kugeln"
 	
@@ -55,7 +55,7 @@ Hier lautet also die genaue Fragestellung "Auf weiviele verschieden Arten könne
 Dieses Problem lässt sich ziemlich gut zu einer Permutation umzuwandeln. Wir können uns vorstellen das wir jede gezogene Kugel als 1 markieren und die anderen als 0. Somit haben wir dann $k$ mal eine 0 und $n-k$ mal eine 1.
 Wir können uns die Frage also stellen, wieviele verschiedene Anordnungens möglichkeiten gibt es für die $n$ Zahlen mit $k$ und $n-k$ gleiche Zahlen.
 
-$${C(n;k)}=n! \over {k!(n-k)!} = \binom{n}{k}$$
+$${C(n;k)} = {n! \over {k!(n-k)!}} = \binom{n}{k}$$
 
 Was genau dem Binomialkoeffizient entspricht.
 
@@ -81,7 +81,7 @@ Was genau dem Binomialkoeffizient entspricht.
 ### Mit Zurücklegen
 Wenn wir nach dem ziehen die Kugeln wieder zurücklegen dann kann es sein, dass eine Kugel mehrmals verwendet wird. Dabei kommen wir auf
 
-$${C_w(n;k)}={(n+k-1)!} \over {k!(n-k)!} = \binom{n+k-1}{k}$$
+$${C_w(n;k)} = {{(n+k-1)!} \over {k!(n-k)!}} = \binom{n+k-1}{k}$$
 
 ??? ad-example "Beispiel Kombination mit zurücklegen"
 	
@@ -98,7 +98,7 @@ Bei der **Variation** haben wir genau die gleiche Überlegungen wie bei der komb
 ### Ohne Zurücklegen
 Da wir $k$-mal aus einer Urne mit $n$ Kugeln ziehen und sie nicht zurücklegen haben wir eigentlich eine Kombination. Nur berücksichtigen wir jetzt die Reihenfolge. Also kommt die Frage noch auf wieviele Arten können wit $k$ Kugeln anordenen, eine Permutation mit $k!$ Anordnungen. Somit kommen wir auf
 
-$$V(n;k)=k! \cdot C(n;k)=k! \cdot n! \over {k!(n-k)!}=n! \over {(n-k)!}$$
+$${V(n;k)} = {k! \cdot C(n;k)} = {k! \cdot {n! \over{k!(n-k)!}}} = {n! \over{(n-k)!}}$$
 
 ??? ad-example "Beispiel Variation ohne zurücklegen"
 	
@@ -111,7 +111,7 @@ $$V(n;k)=k! \cdot C(n;k)=k! \cdot n! \over {k!(n-k)!}=n! \over {(n-k)!}$$
 ### Mit Zurücklegen
 Da wir $k$-mal ziehen haben wir $k$ Stellen und weil wir nach jeder Ziehung die Kugel wieder in die Urne legen haben wie bei jeder Ziehung $n$ mögliche Kugeln zu ziehen. Daraus lässt sich folgen das
 
-$$V_w(n;k)=n \cdot n ... \cdot n = n^k$$
+$${V_w(n;k)} = {n \cdot n ... \cdot n = n^k}$$
 
 ??? ad-example "Passwort Beispiel Variation mit zurücklegen"
 	
