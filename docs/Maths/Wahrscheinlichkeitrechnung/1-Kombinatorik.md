@@ -1,4 +1,5 @@
 # Kombinatorik
+
 ## Fakultät
 Die **Fakultät** einer nicht negativen ganzen Zahl $n$, definiert als $n!$, ist das Produkt aller positiven ganzen Zahl kleiner gleich $n$.
 
@@ -6,11 +7,14 @@ $$n! = n \cdot (n-1) \cdot (n-2)\cdot ... \cdot 2 \cdot 1$$
 
 Zum Beispiel ist $5!=5\cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120$
 Die einzige Ausnahme ist $0! = 1$.
+
 ## Binomialkoeffizient
+
 ## Urnenmodel
 Das Urnenmodel ist eine verbreite Veranschaulichung um viele Probleme in der Wahrscheinlickeitsrechnung zu lösen. Dafür stellen wir uns vor wir haben eine Urne mit $n$ **verschiedene** Kugeln, die sich z.B. in ihrer Farbe unterscheiden und ziehen dann davon $k$ Kugeln. Oftmals wird auch das zufällige ziehen der Kugeln **Stichprobe** genannt.
 
 Dabei wird noch unterschieden ob wir nach dem Ziehen einer Kugel die Kugel wirder zurücklegen oder nicht. 
+
 ## Permutation
 Jede mögliche **Anordnung** von $n$ Kugeln heisst eine **Permutation** der $n$ Kugeln. Die Anzahl der Permutationen hängt noch davon ab, ob alle Kugeln verschieden sind, oder ob es gewisse Kugeln mehrmals hat. Der Grund dafür ist, das die Permutationen nicht verschieden sind wenn man die Kugeln die gleich sind vertauscht.
 
@@ -119,19 +123,48 @@ $${V_w(n;k)} = {n \cdot n ... \cdot n = n^k}$$
 	
 --- admonition
 
-??? ad-example "Würfel Beispiel Variation mit zurücklegen"
-	
-	Bei einem Zahlenschloss hat es vier Ringe die je Zehn Ziffern haben. So gibt es $10^4=10000$ verschiedene Variationen. Die Zahlen 0000 bis 9999
-	
---- admonition
-
-## Geburtstagsparadox
 
 # Grundbegriffe 
 ## Zufallsexperiment
-## Ergebnismenge
-## Ereignis
+Ein **Zufallsexperiment** ist ein Experiment welches beliebig oft wiederholt werden kann und in mehrere Ergebnisse führt welches sich gegenseitig ausschliesen. Beim durchführen eines Zufallsexperiment lässt sich ein Ergebnis nicht voraussagen, sondern ist zufallsbedingt. 
+
+Ein paar einfache Beispiele eines Zufallsexperiment wären eine Münze oder einen Würfel werfen. Genau so ist das ziehen einer Kugel aus einer Urne zufallsbedingt sofern man nicht in die Urne schauen kann und eines auswählt.
+
 ## Elementarereignis
+die möglichen sich aber gegenseitig ausschlissende Ergebnisse heissen **Elementarereignisse**. Mit gegenseitig ausschlissend heisst, dass 2 nicht gleichzeitig möglich sind z.B. kann eine Münze nicht gleichzeitig auf Kopf und Zahl landen. Elementarereignisse werden beschreiben mit 
+
+$$\omega_1,\omega_2,\omega_3,...$$
+
+## Ergebnismenge
+Die **Ergebnismenge** beschreibt alle möglichen Ergebnisse, und ist somit die Menge aller Elementarereignisse und wird geschrieben als $\Omega$. Dabei wird noch zwischen **endlichen** und **abzählbar-unendliche** Ergebnismengen
+
+### Endliche Ergebnismenge
+Enthält nur endlich viele Elementarereignisse
+$$\Omega = \{\omega_1,\omega_2,\omega_3,...\omega_n\} $$
+
+??? ad-example "Beispiel endliche Ergebnismenge"
+	
+	Beim Wurf eines Würfels sind 6 Augenzahlen möglich somit ist
+	$\omega_i = i$ für $i=(1,2,...,6)$ und
+	
+	$$\Omega = \{1,2,3,4,5,6\}$$
+	
+--- admonition
+
+### Abzählbar-unendliche Ergebnismenge
+Enthält unendlich viele Elementarereignisse, die wir aber wie die Natürlichen Zahlen durchnummerieren können.
+
+??? ad-example "Beispiel abzählbar-unendliche Ergebnismenge"
+	
+	Wir werfen einen Würfel so lange bis wir zum ersten Mal eine "6" bekommen. Theoretisch ist kann dies unendliche lange dauern, aber wir können zählen bei welchem Wurf wir zum ersten Mal die "6" sehen.
+	Also haben wir $\omega_i = i$ für $i=(1,2,...)$ und
+	
+	$$\Omega = \{1,2,3,...\}$$
+	
+--- admonition
+
+## Ereignis
+
 ## Verknüpfung von Ereignissen
 ### Vereinigung
 ### Durchschnitt
@@ -151,6 +184,7 @@ $${V_w(n;k)} = {n \cdot n ... \cdot n = n^k}$$
 ## Mehrstufige Zufallsexperimente
 ## Totale Wahrscheinlichkeit
 ## Bayes' theorem
+## Geburtstagsparadox
 
 # Diskrete Zufallsvariablen
 ## Zufallsvariable
