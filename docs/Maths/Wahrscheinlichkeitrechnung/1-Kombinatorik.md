@@ -183,10 +183,34 @@ Enthählt ein Ereignis alle Elementarereignisse der Ergebnismenge also ist $A=\O
 --- admonition
 
 ## Verknüpfung von Ereignissen
+Wie wir gesehen haben sind Ereignisse nur Mengen, dass heisst wir können also auch Mengenoperationen auf sie durchführen.
+
 ### Vereinigung
+Bei der Vereinigung von Ereignissen $A \cup B$ kann man aussagen, dass entweder tritt $A$ oder $B$ ein oder $A$ und $B$ treten gleichzeitig ein.
+
 ### Durchschnitt
+Der Durchschnitt der Ereignisse $A \cap B$ besagt, dass $A$ und $B$ gleichzeitig eintreten.
+
 ### Kompliment
-### De Morgan's Laws
+Das Kompliment zu $A$ also $A^c$ was aber auch oftmals als $\overline{A}$ geschrieben wird, besagt, dass A nicht eintritt.
+
+??? ad-example "Beispiel verknüpfung von Ereignissen beim würfeln"
+	
+	Wenn wir beim würfeln sagen, dass wir die Ereignisse "würfeln einer geraden Zahl" und "würfeln einer ungeraden Zahl" haben, also
+	$A=\{2,4,6\}, B=\{1,3,5\}.
+	
+	Wir können nun also sagen $\overline{A}=B$, $\overline{B}=A$, 
+	$A \cup B = \Omega$ und $A \cap B = \emptyset$. Was auch alles sin macht wenn man es sich überlegt.
+	
+--- admonition
+
+## De Morgan's Laws
+De Morgan's Laws besagt folgendes
+
+$$\begin{align*}
+	\overline{A \cup B} &= \overline{A} \cap \overline{B} \\
+	\overline{A \cap B} &= \overline{A} \cup \overline{B}
+\end{align*}$$
 
 # Wahrscheinlichkeit
 ## Laplace-Experimente
