@@ -58,7 +58,7 @@ $$n! \over {k!(n-k)!} = \binom{n}{k}$$
 
 Was genau dem Binomialkoeffizient entspricht.
 
-- ??? ad-example "Beispiel Kombination ohne zurücklegen"
+??? ad-example "Beispiel Kombination ohne zurücklegen"
 	
 	Im Lotto gibt es 49 Zahlen, davon werden 6 ohne wiederholung gezogen und die Reihenfolge der Zahlen wird nicht beachtet.
 	
@@ -66,7 +66,7 @@ Was genau dem Binomialkoeffizient entspricht.
 	
 --- admonition
 
-- ??? ad-example "Enigma Beispiel Kombination ohne zurücklegen"
+??? ad-example "Enigma Beispiel Kombination ohne zurücklegen"
 	
 	Um eine Enigma maschine zu betätigen müssen 3 Rotoren von 5 ausgewählt weden. Das Militär hat sogar 8 Rotoren zur Verfügung.
 	
@@ -82,7 +82,7 @@ Wenn wir nach dem ziehen die Kugeln wieder zurücklegen dann kann es sein, dass 
 
 $${(n+k-1)!} \over {k!(n-k)!} = \binom{n+k-1}{k}$$
 
-- ??? ad-example "Beispiel Kombination mit zurücklegen"
+??? ad-example "Beispiel Kombination mit zurücklegen"
 	
 	Beim sogenannten Gummibärchen-Orakel haben wir eine Tüte mit Gummibärchen. Wir wissen nicht die Anzahl der Gummibärchen aber das es sie in 5 verschiedene Farben gibt. Wir nehmen aus der Tüte 5 Gummibärchen. Die Frage ist demnach wieviele Farbkombinationen kann man ziehen.
 	
