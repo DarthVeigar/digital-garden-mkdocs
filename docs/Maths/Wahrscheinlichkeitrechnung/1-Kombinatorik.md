@@ -164,6 +164,23 @@ Enthält unendlich viele Elementarereignisse, die wir aber wie die Natürlichen 
 --- admonition
 
 ## Ereignis
+Ein **Ereignis** ist eine Zusammenfassung von Elementarereignisse. Anderst gesagt ist eine Teilmenge $A$ der Ergebnismenge $\Omega$ ein Ereignis.
+
+### Unmögliche Ereignis
+Entspricht ein Ereignis der leeren Menge $\emptyset$ so redet man vom sogenannten **unmöglichem Ereignis**, welches nie eintreten wird.
+
+### Sichere Ereignis
+Enthählt ein Ereignis alle Elementarereignisse der Ergebnismenge also ist $A=\Omega$ so redet man vom sogenannten **sicherem Ereignis**, welches garantiert immer eintreten wird.
+
+??? ad-example "Beispiel Ereignisse beim würfeln"
+	
+	Wir haben festgelegt das beim würfeln eines sechseitigen Würfels \Omega = \{1,2,3,...\}$ ist. Wir können nun z.B. foglende Teilmenegen konstruieren.
+	
+	- Würfeln einer geraden Zahl $A={2,4,6}$
+	- Würfeln einer durch "3" teilbare Zahl $B={3,6}$
+	- Würfeln einer Zahl grösser als "2" $C={3,4,5,6}$
+	
+--- admonition
 
 ## Verknüpfung von Ereignissen
 ### Vereinigung
