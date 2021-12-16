@@ -15,7 +15,6 @@ Jede mögliche **Anordnung** von $n$ Kugeln heisst eine **Permutation** der $n$ 
 
 ### Alles verschiedene Kugeln
 Sind alle Kugeln verschieden, dann ist die Anzahl der verschiedenen Permutationen, und somit Anordnungen
-
 $$n!$$
 
 Das liegt daran, das wir $n$ Kugeln in der Urne haben und auch $n$ Kugeln heraus ziehen, also können wir uns vorstellen wir haben $n$ Plätze die Kugel hinzustellen. Am Anfang haben wir für den ersten Platz $n$ mögliche Kugeln. Danach für den zweiten Platz nurnoch $n-1$ mögliche Kugeln da wir schon eine aus der Urne genommen haben usw. Am Schluss werden die dann multipliziert was dann $n \cdot (n-1) \cdot (n-2)\cdot ... \cdot 2 \cdot 1 = n!$ entspricht.
@@ -32,7 +31,6 @@ Das liegt daran, das wir $n$ Kugeln in der Urne haben und auch $n$ Kugeln heraus
 ### Gleiche Kugeln
 
 Wenn sich unter den Kugeln $n_1,n_2,...,n_k$ gleiche Kugeln befinden, so ist die Anzahl der verschiedenen Anordnungsmöglichkeiten
-
 $$n! \over {n_1!n_2!...n_k!}$$
 
 ??? ad-example "Beispiel Permutation mit gleichen Kugeln"
@@ -53,7 +51,6 @@ Hier lautet also die genaue Fragestellung "Auf weiviele verschieden Arten könne
 
 Dieses Problem lässt sich ziemlich gut zu einer Permutation umzuwandeln. Wir können uns vorstellen das wir jede gezogene Kugel als 1 markieren und die anderen als 0. Somit haben wir dann $k$ mal eine 0 und $n-k$ mal eine 1.
 Wir können uns die Frage also stellen, wieviele verschiedene Anordnungens möglichkeiten gibt es für die $n$ Zahlen mit $k$ und $n-k$ gleiche Zahlen.
-
 $$n! \over {k!(n-k)!} = \binom{n}{k}$$
 
 Was genau dem Binomialkoeffizient entspricht.
@@ -66,24 +63,26 @@ Was genau dem Binomialkoeffizient entspricht.
 	
 --- admonition
 
+- ??? ad-example "Enigma Beispiel Kombination ohne zurücklegen"
+	
+	Um eine Enigma maschine zu betätigen müssen 3 Rotoren von 5 ausgewählt weden. Das Militär hat sogar 8 Rotoren zur Verfügung.
+	
+	$\binom{5}{3}=10$ verschiedene Kombinationen
+	<br>
+	$\binom{8}{3}=56$ verschiedene Kombinationen
+	Wie man sieht Steigt die Zahl drastisch wenn man mehr Rotoren zur Auswahl hat.
+	
+--- admonition
+
 ### Mit Zurücklegen
 Wenn wir nach dem ziehen die Kugeln wieder zurücklegen dann kann es sein, dass eine Kugel mehrmals verwendet wird. Dabei kommen wir auf
-
 $${(n+k-1)!} \over {k!(n-k)!} = \binom{n+k-1}{k}$$
 
 - ??? ad-example "Beispiel Kombination mit zurücklegen"
 	
 	Beim sogenannten Gummibärchen-Orakel haben wir eine Tüte mit Gummibärchen. Wir wissen nicht die Anzahl der Gummibärchen aber das es sie in 5 verschiedene Farben gibt. Wir nehmen aus der Tüte 5 Gummibärchen. Die Frage ist demnach wieviele Farbkombinationen kann man ziehen.
 	
-	$\binom{5+5-1}{5}=\binom{9}{5}=126 verschiedene Kombinationen$
-	
---- admonition
-
-- ??? ad-example "Enigma Beispiel Kombination mit zurücklegen"
-	
-	Um eine Enigma maschine zu betätigen müssen 3 Rotoren von 5 ausgewählt weden.
-	
-	$\binom{5+3-1}{3}=\binom{7}{3}=35 verschiedene Kombinationen$
+	$\binom{5+5-1}{5}=\binom{9}{5}=126$ verschiedene Kombinationen
 	
 --- admonition
 
