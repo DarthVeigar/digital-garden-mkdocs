@@ -44,7 +44,7 @@ $${Per(n;n_1,n_2,...,n_k)} = {n! \over {n_1!n_2!...n_k!}}$$
 	
 	In einer Urne befinden sich 6 Kugeln, darunter sind 3 weisse, 2 graue und 1 schwarz. Die gleichfarbigen Kugeln sind nicht von einander unterscheidbar. 
 	
-	Es gibt dann $6! \over {3!2!1!} = 6! \over {3!2!} = 60$ verschieden Anordnungsmöglichkeiten.
+	Es gibt dann ${6! \over {3!2!1!}} = {6! \over {3!2!}} = 60$ verschieden Anordnungsmöglichkeiten.
 	
 --- admonition
 
@@ -67,7 +67,7 @@ Was genau dem Binomialkoeffizient entspricht.
 	
 	Im Lotto gibt es 49 Zahlen, davon werden 6 ohne wiederholung gezogen und die Reihenfolge der Zahlen wird nicht beachtet.
 	
-	So gibt es $\binom{49}{6}=13'983'816 verschiedene Kombinationen$
+	So gibt es $\binom{49}{6}=13'983'816$ verschiedene Kombinationen
 	
 --- admonition
 
@@ -78,6 +78,7 @@ Was genau dem Binomialkoeffizient entspricht.
 	$\binom{5}{3}=10$ verschiedene Kombinationen
 	<br>
 	$\binom{8}{3}=56$ verschiedene Kombinationen
+	
 	Wie man sieht Steigt die Zahl drastisch wenn man mehr Rotoren zur Auswahl hat.
 	
 --- admonition
@@ -108,7 +109,7 @@ $${V(n;k)} = {k! \cdot C(n;k)} = {k! \cdot {n! \over{k!(n-k)!}}} = {n! \over{(n-
 	
 	Beim Pferdewetten muss in der sogenannten "Dreierwette" die Reihenfolge der ersten 3 Pferde die ins Ziel laufen angegeben werden. Die Frage ist nun wieviele Dreierwetten gibt es wenn das Rennen 10 Pferde hat.
 	
-	Es gitb also $10! \over {(10-3)!}=10! \over 7!= 8 \cdot 9 \cdot 10=720$ verschiedene Dreierwetten.
+	Es gitb also ${10! \over {(10-3)!}} = {10! \over{7!}} = {8 \cdot 9 \cdot 10} = 720$ verschiedene Dreierwetten.
 	
 --- admonition
 

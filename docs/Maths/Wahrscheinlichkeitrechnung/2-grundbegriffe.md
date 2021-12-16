@@ -14,6 +14,7 @@ Die **Ergebnismenge** beschreibt alle möglichen Ergebnisse, und ist somit die M
 
 ### Endliche Ergebnismenge
 Enthält nur endlich viele Elementarereignisse
+
 $$\Omega = \{\omega_1,\omega_2,\omega_3,...\omega_n\} $$
 
 ??? ad-example "Beispiel endliche Ergebnismenge"
