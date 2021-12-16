@@ -2,7 +2,7 @@
 The fundamental ingredient of probability theory is an **experiment**. This experiment can be repeated, at least hypothetically, under essentially identical conditions and may lead to different outcomes on different runs.
 
 ## Sample Space
-The [Set](SetTheory.md) of all possible **outcomes**x of an experiment is called the **sample space**(also called **possibility space**). The sample space is denoted using $\Omega$.
+The [Set](SetTheory.md) of all possible **outcomes**of an experiment is called the **sample space**(also called **possibility space**). The sample space is denoted using $\Omega$.
 
 ??? ad-example "Coin flip sample space"
 	

@@ -1,0 +1,143 @@
+# Kombinatorik
+## Fakultät
+Die **Fakultät** einer nicht negativen ganzen Zahl $n$, definiert als $n!$, ist das Produkt aller positiven ganzen Zahl kleiner gleich $n$.
+$$n! = n \cdot (n-1) \cdot (n-2)\cdot ... \cdot 2 \cdot 1$$
+
+Zum Beispiel ist $5!=5\cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120$
+Die einzige Ausnahme ist $0! = 1$.
+## Binomialkoeffizient
+## Urnenmodel
+Das Urnenmodel ist eine verbreite Veranschaulichung um viele Probleme in der Wahrscheinlickeitsrechnung zu lösen. Dafür stellen wir uns vor wir haben eine Urne mit $n$ **verschiedene** Kugeln, die sich z.B. in ihrer Farbe unterscheiden und ziehen dann davon $k$ Kugeln. Oftmals wird auch das zufällige ziehen der Kugeln **Stichprobe** genannt.
+
+Dabei wird noch unterschieden ob wir nach dem Ziehen einer Kugel die Kugel wirder zurücklegen oder nicht. 
+## Permutation
+Jede mögliche **Anordnung** von $n$ Kugeln heisst eine **Permutation** der $n$ Kugeln. Die Anzahl der Permutationen hängt noch davon ab, ob alle Kugeln verschieden sind, oder ob es gewisse Kugeln mehrmals hat. Der Grund dafür ist, das die Permutationen nicht verschieden sind wenn man die Kugeln die gleich sind vertauscht.
+
+### Alles verschiedene Kugeln
+Sind alle Kugeln verschieden, dann ist die Anzahl der verschiedenen Permutationen, und somit Anordnungen
+
+$$n!$$
+
+Das liegt daran, das wir $n$ Kugeln in der Urne haben und auch $n$ Kugeln heraus ziehen, also können wir uns vorstellen wir haben $n$ Plätze die Kugel hinzustellen. Am Anfang haben wir für den ersten Platz $n$ mögliche Kugeln. Danach für den zweiten Platz nurnoch $n-1$ mögliche Kugeln da wir schon eine aus der Urne genommen haben usw. Am Schluss werden die dann multipliziert was dann $n \cdot (n-1) \cdot (n-2)\cdot ... \cdot 2 \cdot 1 = n!$ entspricht.
+
+??? ad-example "Beispiel Permutation mit verschiedenen Kugeln"
+	
+	Auf einem Regal sollen 3 verschiedene Bücher($b_1,b_2,b_3$) angeordnet werden. 
+	
+	Es gibt dann $3!=6$ verschiedene Anordnungen.
+	$(b_1,b_2,b_3),(b_1,b_3,b_2),(b_2,b_1,b_3),(b_2,b_3,b_1),(b_3,b_1,b_2),(b_3,b_2,b_1)$
+	
+--- admonition
+
+### Gleiche Kugeln
+
+Wenn sich unter den Kugeln $n_1,n_2,...,n_k$ gleiche Kugeln befinden, so ist die Anzahl der verschiedenen Anordnungsmöglichkeiten
+
+$$n! \over {n_1!n_2!...n_k!}$$
+
+??? ad-example "Beispiel Permutation mit gleichen Kugeln"
+	
+	In einer Urne befinden sich 6 Kugeln, darunter sind 3 weisse, 2 graue und 1 schwarz. Die gleichfarbigen Kugeln sind nicht von einander unterscheidbar. 
+	
+	Es gibt dann $6! \over {3!2!1!} = 6! \over {3!2!} = 60$ verschieden Anordnungsmöglichkeiten.
+	
+--- admonition
+
+## Kombination
+Bei der Kombination werden nacheinander $k$ Kugeln aus der Urne mit $n$ Kugeln gezogen. Dabei schauen wir nicht auf die Reihenfolge in der sie wir ziehen, also wenn wir 2 Kugeln ziehen und wir zuerst eine Schwarze und dann eine Weisse ziehen ist gleiche wie wenn wir zuerst eine Weisse und dann eine Schwarze geziehen hätten.
+
+Hier gibt es auch wieder 2 Fälle, zwar kommt es darauf an ob wir nach dem ziehen die Zahl wieder zurücklegen oder nicht.
+
+### Ohne Zurücklegen
+Hier lautet also die genaue Fragestellung "Auf weiviele verschieden Arten können wir $k$ Kugeln aus einer Urne mit $n$ verschiedenen Kugeln, ohne sie nach dem ziehen Zurückzulegen und ohne die Reihenfolge zu beachten."
+
+Dieses Problem lässt sich ziemlich gut zu einer Permutation umzuwandeln. Wir können uns vorstellen das wir jede gezogene Kugel als 1 markieren und die anderen als 0. Somit haben wir dann $k$ mal eine 0 und $n-k$ mal eine 1.
+Wir können uns die Frage also stellen, wieviele verschiedene Anordnungens möglichkeiten gibt es für die $n$ Zahlen mit $k$ und $n-k$ gleiche Zahlen.
+
+$$n! \over {k!(n-k)!} = \binom{n}{k}$$
+
+Was genau dem Binomialkoeffizient entspricht.
+
+- ??? ad-example "Beispiel Kombination ohne zurücklegen"
+	
+	Im Lotto gibt es 49 Zahlen, davon werden 6 ohne wiederholung gezogen und die Reihenfolge der Zahlen wird nicht beachtet.
+	
+	So gibt es $\binom{49}{6}=13'983'816 verschiedene Kombinationen$
+	
+--- admonition
+
+### Mit Zurücklegen
+Wenn wir nach dem ziehen die Kugeln wieder zurücklegen dann kann es sein, dass eine Kugel mehrmals verwendet wird. Dabei kommen wir auf
+
+$${(n+k-1)!} \over {k!(n-k)!} = \binom{n+k-1}{k}$$
+
+- ??? ad-example "Beispiel Kombination mit zurücklegen"
+	
+	Beim sogenannten Gummibärchen-Orakel haben wir eine Tüte mit Gummibärchen. Wir wissen nicht die Anzahl der Gummibärchen aber das es sie in 5 verschiedene Farben gibt. Wir nehmen aus der Tüte 5 Gummibärchen. Die Frage ist demnach wieviele Farbkombinationen kann man ziehen.
+	
+	$\binom{5+5-1}{5}=\binom{9}{5}=126 verschiedene Kombinationen$
+	
+--- admonition
+
+- ??? ad-example "Enigma Beispiel Kombination mit zurücklegen"
+	
+	Um eine Enigma maschine zu betätigen müssen 3 Rotoren von 5 ausgewählt weden.
+	
+	$\binom{5+3-1}{3}=\binom{7}{3}=35 verschiedene Kombinationen$
+	
+--- admonition
+
+
+## Variation
+## Geburtstagsparadox
+
+# Grundbegriffe 
+## Zufallsexperiment
+## Ergebnismenge
+## Ereignis
+## Elementarereignis
+## Verknüpfung von Ereignissen
+### Vereinigung
+### Durchschnitt
+### Kompliment
+### De Morgan's Laws
+
+# Wahrscheinlichkeit
+## Laplace-Experimente
+## Wahrscheinlichkeitsraum
+### Zähldichte
+## Wahrscheinlichkeitsaxiome von Kolmogoroff
+## Folgerungen aus den Wahrscheinlichkeitsaxiome
+## Additionssatz
+## Bedingte Wahrscheinlichkeit
+## Multiplikationssatz
+## Stochastische unabhängigkeit
+## Mehrstufige Zufallsexperimente
+## Totale Wahrscheinlichkeit
+## Bayes' theorem
+
+# Diskrete Zufallsvariablen
+## Zufallsvariable
+Diskrete und reelwertige
+## Verteilungsfunktion
+## Erwartungswert
+## Varianz
+## Standardabweichung
+## Diskrete Verteilungen
+### Binomialverteilung 
+### Bernoulli-Verteilung
+### Geometrische Verteilung
+### Hypergeometrische Verteilung
+### Poisson-Verteilung
+
+# Stetige Zufallsvariablen
+## Dichtefunktion
+## Erwartungswert
+## Varianz
+## Standardabweichung
+## Verteilungsfunktion
+## Stetige Gleichverteilung
+## Normalverteilung
+## Quantil
+Perzentil
+## Exponentialverteilung
