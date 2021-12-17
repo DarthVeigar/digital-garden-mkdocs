@@ -94,7 +94,7 @@ Die Binomialvereteilung der Zufallsvariable $X$ ist die Anzahl der Versuche bis 
 In Matlab haben wir die Funktionen:
 
 - Dichte: `geopdf(k-1,p)` pdf steht für probability density function
-- Verteilungsfunktion `binocdf(k-1,p)` cdf steht für cumalitive distribution function
+- Verteilungsfunktion `geoocdf(k-1,p)` cdf steht für cumalitive distribution function
 
 
 ??? ad-example "Beispiel Binomial-Verteilung"
@@ -107,4 +107,17 @@ In Matlab haben wir die Funktionen:
 --- admonition
 
 ### Hypergeometrische Verteilung
+Die Verteilung der Zufallsvariable $X$, die beim $n$-maligen Ziehen ohne Zurücklegen aus einer Urne mit $N$ Kugeln, von denen $M$ eine bestimmte Eigenschaft haben und wo die Anzahl der gezogenen Kugeln mit dieser Eigenschaft zählt heisst hypergeometrsiche Verteilung.
+
+- Wir schreiben also $X \sim Hyp(N,M,n)$
+- Dichte von $X$: $f(k)={\binom{M}{k} \cdot \binom{N-M}{n-k}}\over \binom{N}{n}$ wobei $N$ die Gesamtanzahl der Kugeln ist, $M$ die Anzahl mit der Eingschaft $y$, $n$ Umfang der Stichprobe also Anzahl der entnohmen Kugeln und $k$ die Anzahl angestrebte Kugeln mit Eigenschaft $y$
+- $E(X) = n \cdot {M \over N}$
+- $V(X) = n \cdot {M \over N} \cdot (1 - {M \over N}) \cdot {{N-n}\over{N-1}}$
+
+
+In Matlab haben wir die Funktionen:
+
+- Dichte: `hygepdf(k,N,M,n)` pdf steht für probability density function
+- Verteilungsfunktion `hygecdf(k,N,M,n)` cdf steht für cumalitive distribution function
+
 ### Poisson-Verteilung
