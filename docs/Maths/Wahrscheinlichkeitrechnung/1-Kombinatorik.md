@@ -9,6 +9,22 @@ Zum Beispiel ist $5!=5\cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120$
 Die einzige Ausnahme ist $0! = 1$.
 
 ## Binomialkoeffizient
+$$\binom{n}{k}={n! \over {k!(n-k)!}}$$
+### Für Wahrscheinlichkeiten
+Der Binomialkoeffizient ist eine mathematische Funktion, welche angibt, auf wie viele verschiedene Arten man $k$ Objekte aus einer Menge von $n$ verschiedenen Objekten auswählen kann (ohne Zurücklegen, ohne Beachtung der Reihenfolge). Der Binomialkoeffizient ist also die Anzahl der $k$-elementigen Teilmengen einer $n$-elementigen Menge.
+
+Die englische Abkürzung **nCr** steht für **n choose r** findet sich als Beschriftung auf Taschenrechnern.
+
+### Für Binome
+Bei einem Binomischen Term der Form $(x + y)^n , n \in \mathbb{N}$ geben die Binomialkoeffizienten die Koeffizienten der Ausmultiplikation an mit der Folgenden Formel
+
+$$(x + y)^n = \sum^{n}_{k=0}{\binom{n}{k}x^{n-k}y^k}$$
+
+??? ad-example "Beispiel Binom Koeffizienten mit Binomialkoeffizienten"
+	
+	$$(x+y)^3=\binom{3}{0} x^{3} + \binom{3}{1} x^{2}y + \binom{3}{2} xy^{2} + \binom{3}{3} y^{3}=x^3+3x^2y+3xy^2+y^3$$
+	
+--- admonition
 
 ## Urnenmodel
 Das Urnenmodel ist eine verbreite Veranschaulichung um viele Probleme in der Wahrscheinlickeitsrechnung zu lösen. Dafür stellen wir uns vor wir haben eine Urne mit $n$ **verschiedene** Kugeln, die sich z.B. in ihrer Farbe unterscheiden und ziehen dann davon $k$ Kugeln. Oftmals wird auch das zufällige ziehen der Kugeln **Stichprobe** genannt.
