@@ -50,6 +50,19 @@ $$P(A_1\cup A_2 \cup A_3, ...) = P(A_1)+P(A_2)+P(A_3)+ ...$$
 auch der sogenannte Additionsatz für sich gegenseitig ausschliessende Ereignisse.
 
 ## Folgerungen aus den Wahrscheinlichkeitsaxiome
+
+Für das unmögliche Ereignis, $\emptyset$ gilt
+
+$$P(\emptyset)=0$$
+
+Für das zu $A$ komplementäre Ereignis $\overline{A}$ gilt
+
+$$P(\overline{A})= 1-P(A)$$
+
+Für sich 2 gegenseitig ausschliessende Ereignisse $A$ und $B$ gilt
+
+$$P(A \cup B)= P(A) + P(B)$$
+
 ## Additionssatz
 ## Bedingte Wahrscheinlichkeit
 ## Multiplikationssatz
