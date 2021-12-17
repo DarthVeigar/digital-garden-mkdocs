@@ -62,7 +62,7 @@ In Matlab haben wir die Funktionen:
 - Dichte: `binopdf(k,n,p)` pdf steht für probability density function
 - Verteilungsfunktion `binocdf(k,n,p)` cdf steht für cumalitive distribution function
 
-??? ad-example "Beispiel Binomial-Verteilung"
+??? ad-example "Beispiel Binomialverteilung"
 	
 	Ein Multiple Choice Test besteht aus 12 Fragen mit je 4 möglichen Antworten wovon genau 1 richtig ist. Der Test wird durch Erraten ausgefüllt. Wie gross ist die Wahrscheinlichkeit für mehr als 8 richtige Antworten?
 	
@@ -97,7 +97,7 @@ In Matlab haben wir die Funktionen:
 - Verteilungsfunktion `geoocdf(k-1,p)` cdf steht für cumalitive distribution function
 
 
-??? ad-example "Beispiel Binomial-Verteilung"
+??? ad-example "Beispiel Geometrische Verteilung"
 	
 	Wir würfeln solange bis eine sechs kommt. Wie hoch ist die Wahrscheinlichkeit, dass dies im zehnten Versuch passiert?
 	
@@ -121,3 +121,34 @@ In Matlab haben wir die Funktionen:
 - Verteilungsfunktion `hygecdf(k,N,M,n)` cdf steht für cumalitive distribution function
 
 ### Poisson-Verteilung
+Die Poisson-Verteilung kommt bei Zufallsvariablen zum Einsatz, welche die Anzahl der Ereignisse einer bestimmten Art in einem Zeit- und/oder Ortsintervall beschreiben die Anzahl entspricht $\lambda$. Diese Ereignisse sind oftmals "seltene" Ereignisse z.B.
+
+- $X$ Anzahl Druckfehler auf einer Seite eines Buchs
+- $X$ Anzahl Unfälle an einem Wochenende in einem Skigebiet
+- $X$ Anzahl falsch gewählter Telefon-Nummern an einem Tag
+- $X$ Anzahl Erdbeben in einem Jahr in einer bestimmten Region.
+
+Wir definieren die Poisson-Verteilung wie gefolgt
+
+- Wir schreiben also $X \sim Poi(\lambda)$
+- Dichte von $X$: $f(k)={{\lambda^k}\over{k!}} \cdot e^{-\lambda}$
+- $E(X) = \lambda$
+- $V(X) =\lambda$
+
+In Matlab haben wir die Funktionen:
+
+- Dichte: poisspdf(k,$\lambda$) pdf steht für probability density function
+- Verteilungsfunktion poisscdf(k,$\lambda$) cdf steht für cumalitive distribution function
+
+??? ad-example "Beispiel Poisson-Verteilung"
+	
+	Der Druchschnitt der Anzahl Druckfehler pro Seite ist 0.4.
+	Dann ist $X \sim Poi(0.4)$ ein gutes Modell.
+	Damit erhalten wir:
+	
+	- $P(X=0)=poisspdf(0,0.4)=67.03%$
+	- $P(X=2)=poisspdf(2,0.4)=5.36%$
+	
+--- admonition
+
+## Eigenschaften von Erwartungswerte und Varianz
