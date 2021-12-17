@@ -64,6 +64,18 @@ Für sich 2 gegenseitig ausschliessende Ereignisse $A$ und $B$ gilt
 $$P(A \cup B)= P(A) + P(B)$$
 
 ## Additionssatz
+Für sich 2 gegenseitig ausschliessende Ereignisse $A$ und $B$ gilt gilt anhand des 3. Axiom 
+
+$$P(A \cup B)= P(A) + P(B)$$
+
+Somit haben wir die Wahrscheinlichkeit für wenn $A$ oder $B$ eintritt, da sie nicht gleichzeitig eintreten können weil sie sich gegenseitig ausschliessen.
+
+Sind aber $A \cup B \noteq \emptyset$ dann gilt der folgende allgemeine Additionssatz
+
+$$P(A \cup B)= P(A) + P(B) - P(A \cap B)$$
+
+Dieser kann auch für sich gegenseitig ausschliessende Ereignisse verwendet werden da dann $P(A \cap B) = P(\emptyset)= 0$ und wir somit 0 subtrahieren.
+
 ## Bedingte Wahrscheinlichkeit
 ## Multiplikationssatz
 ## Stochastische unabhängigkeit
