@@ -60,9 +60,9 @@ In Matlab haben wir die Funktionen:
 	
 	Ein Multiple Choice Test besteht aus 12 Fragen mit je 4 möglichen Antworten wovon genau 1 richtig ist. Der Test wird durch Erraten ausgefüllt. Wie gross ist die Wahrscheinlichkeit für mehr als 8 richtige Antworten?
 	
-	$X \sim Bin(12,1\over 4)$
+	$X \sim Bin(12,1/4)$
 	Mit $P(X \geq 9) = P(X=9)+...+P(X=12)=1 - P(x \leq 8)$
-	Und somit dann $1-binocdf(8,12,1\over 4)$
+	Und somit dann $1-binocdf(8,12,1/4)$
 	
 --- admonition
 ### Bernoulli-Verteilung
