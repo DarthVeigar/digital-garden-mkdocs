@@ -102,7 +102,7 @@ In Matlab haben wir die Funktionen:
 	Wir würfeln solange bis eine sechs kommt. Wie hoch ist die Wahrscheinlichkeit, dass dies im zehnten Versuch passiert?
 	
 	$X \sim Geo(1/6)$
-	Mit $P(X = 10) = ({5\over 6})^9 \cdot {1\over 6} = geopdf(9,1/6) \approx 3.2%$
+	Mit $P(X = 10) = ({5\over 6})^9 \cdot {1\over 6} = geopdf(9,1/6) \approx 3.2$%
 	
 --- admonition
 
@@ -110,7 +110,7 @@ In Matlab haben wir die Funktionen:
 Die Verteilung der Zufallsvariable $X$, die beim $n$-maligen Ziehen ohne Zurücklegen aus einer Urne mit $N$ Kugeln, von denen $M$ eine bestimmte Eigenschaft haben und wo die Anzahl der gezogenen Kugeln mit dieser Eigenschaft zählt heisst hypergeometrsiche Verteilung.
 
 - Wir schreiben also $X \sim Hyp(N,M,n)$
-- Dichte von $X$: $f(k)={\binom{M}{k} \cdot \binom{N-M}{n-k}}\over \binom{N}{n}$ wobei $N$ die Gesamtanzahl der Kugeln ist, $M$ die Anzahl mit der Eingschaft $y$, $n$ Umfang der Stichprobe also Anzahl der entnohmen Kugeln und $k$ die Anzahl angestrebte Kugeln mit Eigenschaft $y$
+- Dichte von $X$: $f(k)={{\binom{M}{k} \cdot \binom{N-M}{n-k}}\over \binom{N}{n}}$ wobei $N$ die Gesamtanzahl der Kugeln ist, $M$ die Anzahl mit der Eingschaft $y$, $n$ Umfang der Stichprobe also Anzahl der entnohmen Kugeln und $k$ die Anzahl angestrebte Kugeln mit Eigenschaft $y$
 - $E(X) = n \cdot {M \over N}$
 - $V(X) = n \cdot {M \over N} \cdot (1 - {M \over N}) \cdot {{N-n}\over{N-1}}$
 
@@ -146,8 +146,8 @@ In Matlab haben wir die Funktionen:
 	Dann ist $X \sim Poi(0.4)$ ein gutes Modell.
 	Damit erhalten wir:
 	
-	- $P(X=0)=poisspdf(0,0.4)=67.03%$
-	- $P(X=2)=poisspdf(2,0.4)=5.36%$
+	- $P(X=0)=poisspdf(0,0.4)=67.03$%
+	- $P(X=2)=poisspdf(2,0.4)=5.36$%
 	
 --- admonition
 
