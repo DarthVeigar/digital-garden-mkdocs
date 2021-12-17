@@ -47,12 +47,15 @@ $$\sigma(X)=\sqrt{V(X)}$$
 
 ## Diskrete Verteilungen
 Diskret bedeutet, dass die Zufallsvariablen endlich viele oder abzählbar unendliche viele Werte annhemen kann. Z.B. Ergebnisse beim Würfeln, Anzahl Münzwurfe bis zum ersten Mal Kopf etc.
+
 ### Binomialverteilung 
 Die Binomialvereteilung der Zufallsvariable $X$ ist die Anzahl Treffer bei der $n$-maligen unabhängigen Durchführung eines Experiments mit 2 Elementarereignisse, Treffer und kein Treffer wobei $p$ die Wahrscheinlichkeit für ein Treffer ist.
 
-Wir schreiben also $X \sim Bin(n,p)$
+- Wir schreiben also $X \sim Bin(n,p)$
+- Dichte von $X$: $f(k)=\binom{n}{k}p^k(1-p)^{n-k}$ wobei $k$ die Anzahl benötigter treffer ist.
+- $E(X) = n \cdot p$
+- $V(X) = n \cdot p \cdot (1-p)$
 
-Dichte von $X$: $f(k)=\binom{n}{k}p^k(1-p)^{n-k}$ wobei $k$ die Anzahl benötigter treffer ist.
 
 In Matlab haben wir die Funktionen:
 - Dichte: `binopdf(k,n,p)` pdf steht für probability density function
@@ -68,6 +71,13 @@ In Matlab haben wir die Funktionen:
 	
 --- admonition
 ### Bernoulli-Verteilung
+Die Bernoulli-Verteilung ist eine spezielle Form der Binomialverteilung mit $n=1$
+
+- Wir schreiben also $X \sim B(p)$
+- Dichte von $X$: $f(0)= 1-p, f(1)=p$
+- $E(X) = p$
+- $V(X) = p \cdot (1-p)$
+
 ### Geometrische Verteilung
 ### Hypergeometrische Verteilung
 ### Poisson-Verteilung
