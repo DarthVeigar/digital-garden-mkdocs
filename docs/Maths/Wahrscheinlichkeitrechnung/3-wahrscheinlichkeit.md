@@ -11,6 +11,7 @@ $$P(\{\omega_i\}) = p(\omega_i)= {1 \over m} \text{ mit }i=1,2,...,m$$
 Das heisst die Wahrscheinlickeit für ein Ereignis $A$ ist dann durch die Gleichung
 
 $$P(A) = \sum_{i}{p(\omega_i)} = |A| \cdot {1 \over m} = {|A| \over m}$$
+
 definiert auch definiert als
 
 $$P(A) = {|A| \over |\Omega| } = {\text{Anzahl Ergebnisse wo A eintritt} \over \text{Anzal aller möglichen Ergebnisse}}$$
@@ -95,13 +96,13 @@ wobei $P(A) \neq 0$
 	Das Ereignis $A$ wird durch die 5 Elementarereignisse $(2,6),(3,5),(4,4),(5,3),(6,2)$ gegeben.
 	Daraus sehen wir, dass bei 3 beide Zahlen gerade sind. Also haben wir 
 	
-	$$P(B | A) = 3 \over 5$$
+	$$P(B | A) = {3 \over 5}$$
 	
 	
 	**2. Lösungsweg mit Formel**
 	Wir wissen das es 36 gleichmögliche Elementarereignisse gibt. Daraus können wir zählen, dass $P(A)= 5 \over 36$ und $P(A \cap B)=3 \over 36$.
 	
-	$$P(B | A) = {3 \over 36} \over {5 \over 36} = 3\over 5$$
+	$$P(B | A) ={{3 \over 36} \over {5 \over 36}} = {3 \over 5}$$
 	
 	
 --- admonition
