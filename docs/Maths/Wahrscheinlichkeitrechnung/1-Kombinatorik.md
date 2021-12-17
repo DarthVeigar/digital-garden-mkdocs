@@ -29,13 +29,12 @@ $$(x + y)^n = \sum^{n}_{k=0}{\binom{n}{k}x^{n-k}y^k}$$
 ### Pascalsches Dreieck
 Das **Pascalsche Dreieck** ist eine Form der grafischen Darstellung der Binomialkoeffizienten, welches auch eine einfache Berechnung erlaubt. Dabei zeichnet man ein Dreieck wo die variable $n$ dem Zeilenindex und $k$ dem Spaltenindex entspricht.
 
-![PascalsTriangleFrom](pascalsTriangleForm.jpg)
-
-![pascalsCoolTriangle](pascalsCoolTriangle.jpg)
+![PascalsTriangle](pascalsTriangle.png)
 
 Die Herleitung kommt von der Gleichung
 
 $$\binom{n+1}{k+1}=\binom{n}{k} + \binom{n}{k+1}$$
+
 Was darauf leitet das jede Zahl die Summe der Zahlen genau über sich sind. Dabei müssen wir aber den Rand des Dreiecks mit 1 füllen.
 
 ![PascalsTriangleAnimated](pascalsTriangleAnimated.gif)
