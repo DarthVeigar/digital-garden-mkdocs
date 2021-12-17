@@ -70,13 +70,42 @@ $$P(A \cup B)= P(A) + P(B)$$
 
 Somit haben wir die Wahrscheinlichkeit für wenn $A$ oder $B$ eintritt, da sie nicht gleichzeitig eintreten können weil sie sich gegenseitig ausschliessen.
 
-Sind aber $A \cup B \noteq \emptyset$ dann gilt der folgende allgemeine Additionssatz
+Sind aber $A \cup B \neq \emptyset$ dann gilt der folgende allgemeine Additionssatz
 
 $$P(A \cup B)= P(A) + P(B) - P(A \cap B)$$
 
 Dieser kann auch für sich gegenseitig ausschliessende Ereignisse verwendet werden da dann $P(A \cap B) = P(\emptyset)= 0$ und wir somit 0 subtrahieren.
 
 ## Bedingte Wahrscheinlichkeit
+Oftmals intressiert und sie die Wahrscheinlichkeit für das eintreten des Ereignisses $B$ unter der **Voraussetzung** oder **Bedingung**, dass $A$ bereits eingetreten ist.
+
+Wir nennen diese Wahrscheinlichkeit die **bedingte Wahrscheinlichkeit von B unter (Der Bedingung) A** und definieren sie als 
+
+$$P(B | A)= {P(A \cap B) \over P(A)}$$
+
+wobei $P(A) \neq 0$
+
+??? ad-example "Beispiel bedingte Wahrscheinlichkeit würfeln"
+	
+	Wir würfeln mit 2 Würfeln und intressieren uns für die Würfe wo die Augensumme 8 ist. Die Frage die wir uns nun stellen ist was die Wahrscheinlichkeit, bei so einem Wurf ist, dass beide Augenzahlen gerade sind.
+	- $A = \text{Die Augensumme ist 8}$
+	- $B = \text{Die Augenzahlen beider Würfel sind gerade}$
+	
+	**1. Lösungsweg ohne Formel**
+	Das Ereignis $A$ wird durch die 5 Elementarereignisse $(2,6),(3,5),(4,4),(5,3),(6,2)$ gegeben.
+	Daraus sehen wir, dass bei 3 beide Zahlen gerade sind. Also haben wir 
+	
+	$$P(B | A) = 3 \over 5$$
+	
+	
+	**2. Lösungsweg mit Formel**
+	Wir wissen das es 36 gleichmögliche Elementarereignisse gibt. Daraus können wir zählen, dass $P(A)= 5 \over 36$ und $P(A \cap B)=3 \over 36$.
+	
+	$$P(B | A) = {3 \over 36} \over {5 \over 36} = 3\over 5$$
+	
+	
+--- admonition
+
 ## Multiplikationssatz
 ## Stochastische unabhängigkeit
 ## Mehrstufige Zufallsexperimente
