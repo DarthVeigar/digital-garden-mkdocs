@@ -28,6 +28,27 @@ $$P(A) = {|A| \over |\Omega| } = {\text{Anzahl Ergebnisse wo A eintritt} \over \
 --- admonition
 
 ## Wahrscheinlichkeitsaxiome von Kolmogoroff
+Wir definieren nun den Begriff Wahrscheinlichkeit ein wenig deutlicher dazu verwenden wir Axiome (Grundsätze). Die Wahrscheinlichkeit ist eine Funktion $P$ welches jedem Ereignis $E \subseteq \Omega$ eine Zahl $P(E) \in [0,1]$ zuorndet.
+
+$$P: 2^{\Omega} \mapsto [0,1]$$
+
+### Axiom 1
+$P(E)$ ist eine nicht-negative Zahl, die höchstens gleich 1 ist
+
+$$0 \leq P(E) \leq 1$$
+
+### Axiom 2
+Für das sichere Ereignis, $\Omega$ gilt
+
+$$P(\Omega)=1$$
+
+### Axiom 3
+Für paarweise sich gegenseitig ausschliessende Ereignisse $A_1,A_2,A_3,...$ z.B. die Elementarereignisse gilt
+
+$$P(A_1\cup A_2 \cup A_3, ...) = P(A_1)+P(A_2)+P(A_3)+ ...$$
+
+auch der sogenannte Additionsatz für sich gegenseitig ausschliessende Ereignisse.
+
 ## Folgerungen aus den Wahrscheinlichkeitsaxiome
 ## Additionssatz
 ## Bedingte Wahrscheinlichkeit
