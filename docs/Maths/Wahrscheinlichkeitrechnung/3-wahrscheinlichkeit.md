@@ -100,7 +100,7 @@ wobei $P(A) \neq 0$
 	
 	
 	**2. Lösungsweg mit Formel**
-	Wir wissen das es 36 gleichmögliche Elementarereignisse gibt. Daraus können wir zählen, dass $P(A)= 5 \over 36$ und $P(A \cap B)=3 \over 36$.
+	Wir wissen das es 36 gleichmögliche Elementarereignisse gibt. Daraus können wir zählen, dass $P(A)= {5 \over 36}$ und $P(A \cap B)={3 \over 36}$.
 	
 	$$P(B | A) ={{3 \over 36} \over {5 \over 36}} = {3 \over 5}$$
 	
@@ -108,6 +108,14 @@ wobei $P(A) \neq 0$
 --- admonition
 
 ## Multiplikationssatz
+Wenn wir die Definitionsgleichung der bedingten Wahrscheinlichkeit nach $P(A \cap B)$ auflösen erhalten wir den folgenden Multiplikationssatz
+
+$$P(A \cap B)=P(A) \cdot P(B|A)$$
+
+weil $A \cap B = B \cap A$ gilt daher auch 
+
+$$P(A) \cdot P(B|A) = P(B) \cdot P(A|B)$$
+
 ## Stochastische unabhängigkeit
 ## Mehrstufige Zufallsexperimente
 ## Totale Wahrscheinlichkeit
