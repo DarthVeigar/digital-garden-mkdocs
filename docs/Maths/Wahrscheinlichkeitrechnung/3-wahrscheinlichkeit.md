@@ -116,7 +116,48 @@ weil $A \cap B = B \cap A$ gilt daher auch
 
 $$P(A) \cdot P(B|A) = P(B) \cdot P(A|B)$$
 
+??? ad-example "Beispiel Multiplikationssatz"
+	
+	In einer Urne sind 6 Kugeln, 4 weiss, 2 schwarz. Wir entnehmen der Urne 2 Kugeln nach einander Ohne zurückzulegen. Mit welcher wahrscheinlichkeit sind beide weiss?
+	
+	- $A=$ erste Kugel ist weiss
+	- $B=$ zweite Kugel ist weiss
+	
+	$P(A)= {4\over 6} = {2 \over 3} , P(B|A)= {3\over 5}$
+	
+	Uns intressiert nun die Wahrscheinlickeit, dass $A$ und $B$ gleichzeitig eintreten also $P(A \cap B)$ welches wir mit dem Multiplikationssatz berechnen können
+	
+	$$P(A \cap B) = {{2\over 3} \cdot {3 \over 5}} = {2 \over 5}$$
+	
+--- admonition
+
+
 ## Stochastische unabhängigkeit
+Es kann sein, dass die Wahrscheinlichkeit eines Ereignisses $B$ vom eintreten eines anderen Ereignis $A$ abhängen kann. Dies führte uns zu der bedingten Wahrscheinlichkeit.
+
+Wenn dies jedoch nicht der Fall ist dann bezeichnen wir solche Ereignisse als **stochastisch unabhängig** und somit gelten
+
+$$P(A | B) = P(A) \text{und} P(B | A) = P(B)$$
+
+Aus dem Multiplikationssatz wird dann
+
+$$P(A \cap B)=P(A) \cdot P(B|A)=P(A) \cdot P(B)$$
+
+Wir können also definieren das zwei Ereignisse stochastisch unabhängig sind wenn 
+
+$$P(A \cap B)= P(A) \cdot P(B)$$
+
+??? ad-example "Beispiel stochastische unabhängige Münzenwurfe"
+	
+	Eine Münze wird 3x geworfen und wir betrachten die folgende Ereignisse:
+	- $A=$ Zahl beim 1. Wurf
+	- $B=$ Zahl beim 2. Wurf
+	- $C=$ Kopf beim 3. Wurf
+	Sie sind alle stochastisch unabhängig, den sie sind völlig unabhängig von einander.
+	
+--- admonition
+
+
 ## Mehrstufige Zufallsexperimente
 ## Totale Wahrscheinlichkeit
 ## Bayes' theorem
