@@ -46,7 +46,25 @@ Die Standardabweichung ist gegeben durch
 $$\sigma(X)=\sqrt{V(X)}$$
 
 ## Diskrete Verteilungen
+Diskret bedeutet, dass die Zufallsvariablen endlich viele oder abzählbar unendliche viele Werte annhemen kann. Z.B. Ergebnisse beim Würfeln, Anzahl Münzwurfe bis zum ersten Mal Kopf etc.
 ### Binomialverteilung 
+Die Binomialvereteilung der Zufallsvariable $X$ ist die Anzahl Treffer bei der $n$-maligen unabhängigen Durchführung eines Experiments mit 2 Elementarereignisse, Treffer und kein Treffer wobei $p$ die Wahrscheinlichkeit für ein Treffer ist.
+
+Wir schreiben also $X \sim Bin(n,p)$
+Dichte von $X$: $f(k)=\binom{n}{k}p^k(1-p)^{n-k}$ wobei $k$ die Anzahl benötigter treffer ist.
+In Matlab haben wir die Funktionen:
+- Dichte: `binopdf(k,n,p)` pdf steht für probability density function
+- Verteilungsfunktion `binocdf(k,n,p)` cdf steht für cumalitive distribution function
+
+??? ad-example "Beispiel Binomial-Verteilung"
+	
+	Ein Multiple Choice Test besteht aus 12 Fragen mit je 4 möglichen Antworten wovon genau 1 richtig ist. Der Test wird durch Erraten ausgefüllt. Wie gross ist die Wahrscheinlichkeit für mehr als 8 richtige Antworten?
+	
+	$X \sim Bin(12,1\over 4)$
+	Mit $P(X \geq 9) = P(X=9)+...+P(X=12)=1 - P(x \leq 8)$
+	Und somit dann $1-binocdf(8,12,1\over 4)$
+	
+--- admonition
 ### Bernoulli-Verteilung
 ### Geometrische Verteilung
 ### Hypergeometrische Verteilung
