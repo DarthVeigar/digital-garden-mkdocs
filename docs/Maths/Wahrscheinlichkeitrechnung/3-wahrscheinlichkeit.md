@@ -159,6 +159,59 @@ $$P(A \cap B)= P(A) \cdot P(B)$$
 
 
 ## Mehrstufige Zufallsexperimente
+Bei einem Mehrstufige Zufallsexperimente werden mehrere Zufallsexperimente nacheinander ausgeführt. Diese werden oftmals durch Baumdiagramme (Ereignisbaum) dargestellt. Dabei wird zwischen Endergebnisse und Zwischenergebnisse unterscheidet.
+
+Wir definiren noch folgende Regeln:
+1. Die Wahrscheinlichkeiten entlang eines Pfades werden miteinander multipliziert.
+2. Führen mehrere Pfade zum gleichen Endergebnis, so addiert man ihre Wahrscheinlichkeiten.
+
+??? ad-example "Beispiel Mehrstufiges Zufallsexperiment"
+	
+	In einer Urne befinden sich 6 Kugeln, 2 weiss und 4 schwarz. Wir entnehmen nacheinander ganz zufällig 2 Kugeln ohne zurücklegen, somit 2 Stufen und stellen uns die Frage mit welcher Wahrscheinlichkeit erhalten wir 2 gleichfarbige $A$ oder 2 verschiedenfarbige Kugeln $B$?
+	
+	**1. Stufe:**
+	- $P(W) = {2 \over 6} = {1 \over 3}$
+	- $P(S) = {4 \over 6} = {2 \over 3}$
+	
+	**2. Stufe:**
+	Nach der 1. Ziehung sind nurnoch 5 Kugeln in der Urne, entweder wurde eine schwarze oder eine weisse entzogen.
+	Falls es eine Weisse war haben wir:
+	- $P(W|W) = {1 \over 5}$
+	- $P(S|W) = {4 \over 5}$
+	Falls es ein Schwarze war haben wir:
+	- $P(W|S) = {2 \over 5}$
+	- $P(S|S) = {3 \over 5}$
+	
+	Somit ergeben sich follgende Resultate:
+	
+	Die Pfade wo es gleichfarbige Kugeln sind $P(A)=P(WW) + P(SS) = {1 \over 3} \cdot {1 \over 5} + {2 \over 3} \cdot {2 \over 5} = {7 \over 15}$
+	
+	Die Pfade wo es verschiedenfarbige Kugeln sind $P(A)=P(WS) + P(SW) = {1 \over 3} \cdot {4 \over 5} + {2 \over 3} \cdot {2 \over 5} = {8 \over 15}$
+	
+	![mehrfacheZufallsexperimente](mehrfacheZufallsexperimente.png)
+	
+--- admonition
+
 ## Totale Wahrscheinlichkeit
+Die **totale Wahrscheinlichkeit** für das eintreten des Ereignisses $B$ wobei $A_i$ die möglichen Zwischenereignisse auf dem weg zum Ereignis $B$ sind so ist
+
+$$P(B)= \sum_{i=1}^{n}{P(A_i)\cdot P(B|A_i)}$$
+
 ## Bayes' theorem
+Unter der Voraussetzung, dass das Ereignis $B$ bereits eingetreten ist, gilt dann für die Wahrscheinlichkeit, dass dieses Ereignis über das Zwischenereignis $A_j$ die Bayessche Formel
+
+$$P(A_j|B)= {P(A_j \cup B) \over P(B)} = {P(A_j) \cdot P(B | A_j) \over P(B)}$$
 ## Geburtstagsparadox
+ Das Geburtstagsparadox ist ein Beispiel dafür, dass bestimmte Wahrscheinlichkeiten intuitiv häufig falsch geschätzt werden.
+ 
+ Wir stellen uns die Frage "Was ist die Wahrscheinlichkeit, dass mindestens zwei Personen am selben Tag Geburtstag haben in einer Gruppe von $k$ personen?".
+ 
+ Um dieses Problem anzugehen schauen wir zuerst an was die Wahrscheinlichkeit ist, dass die personen **nicht** am selben Tag geburtstag haben:
+ 
+ Bei 2 Leuten: ${365 \over 365} \cdot {364 \over 365}$
+ Bei 3 Leuten: ${365 \over 365} \cdot {364 \over 365}\cdot {363 \over 365}$
+  etc.
+  Diese Zahl wird näher zu 0 und nun können wir unsere Frage beantworten
+  
+  $${P(gleich)=1-P(ungleich)} \Leftrightarrow {P(A)=1-{{365 \cdot (365-1)\cdot ... \cdot (365-n+1)} \over 365^n}}$$
+ 
