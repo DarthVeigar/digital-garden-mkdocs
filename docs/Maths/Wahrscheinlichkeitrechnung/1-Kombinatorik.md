@@ -31,7 +31,7 @@ Das **Pascalsche Dreieck** ist eine Form der grafischen Darstellung der Binomial
 
 ![PascalsTriangleFrom](pascalsTriangleForm.jpg)
 
-![PascalsTriangleNumbers](pascalsTriangle.jpg)
+![pascalsCoolTriangle](pascalsCoolTriangle.jpg)
 
 Die Herleitung kommt von der Gleichung
 
