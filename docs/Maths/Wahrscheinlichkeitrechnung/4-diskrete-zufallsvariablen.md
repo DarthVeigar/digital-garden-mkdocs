@@ -70,6 +70,7 @@ In Matlab haben wir die Funktionen:
 	Und somit dann $1-binocdf(8,12,1/4)$
 	
 --- admonition
+
 ### Bernoulli-Verteilung
 Die Bernoulli-Verteilung ist eine spezielle Form der Binomialverteilung mit $n=1$
 
@@ -79,5 +80,26 @@ Die Bernoulli-Verteilung ist eine spezielle Form der Binomialverteilung mit $n=1
 - $V(X) = p \cdot (1-p)$
 
 ### Geometrische Verteilung
+Die Binomialvereteilung der Zufallsvariable $X$ ist die Anzahl der Versuche bis zum ersten Treffer bei der wiederholten unabhängigen Durchführung eines Experiments mit 2 Elementarereignisse, Treffer und kein Treffer wobei $p$ die Wahrscheinlichkeit für ein Treffer ist.
+
+- Wir schreiben also $X \sim Geo(p)$
+- Dichte von $X$: $f(k)=\binom{n}{k}p\cdot (1-p)^{k-1}$ wobei $k$ bedeutet, dass die erste $k-1$ Versuche keine Treffer waren aber der $k$-te Versuch ein Treffer war.
+- $E(X) = {1 \over p}$
+- $V(X) = {{1-p}\over p^2}$
+
+
+In Matlab haben wir die Funktionen:
+- Dichte: `geopdf(k-1,p)` pdf steht für probability density function
+- Verteilungsfunktion `binocdf(k-1,p)` cdf steht für cumalitive distribution function
+- 
+??? ad-example "Beispiel Binomial-Verteilung"
+	
+	Wir würfeln solange bis eine sechs kommt. Wie hoch ist die Wahrscheinlichkeit, dass dies im zehnten Versuch passiert?
+	
+	$X \sim Geo(1/6)$
+	Mit $P(X = 10) = (5\over 6)^9 \cdot 1\over 6 = geopdf(9,1/6) \approx 3.2%$
+	
+--- admonition
+
 ### Hypergeometrische Verteilung
 ### Poisson-Verteilung
