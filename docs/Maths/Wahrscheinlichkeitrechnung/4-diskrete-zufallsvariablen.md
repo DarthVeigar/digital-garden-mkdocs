@@ -51,7 +51,9 @@ Diskret bedeutet, dass die Zufallsvariablen endlich viele oder abzählbar unendl
 Die Binomialvereteilung der Zufallsvariable $X$ ist die Anzahl Treffer bei der $n$-maligen unabhängigen Durchführung eines Experiments mit 2 Elementarereignisse, Treffer und kein Treffer wobei $p$ die Wahrscheinlichkeit für ein Treffer ist.
 
 Wir schreiben also $X \sim Bin(n,p)$
+
 Dichte von $X$: $f(k)=\binom{n}{k}p^k(1-p)^{n-k}$ wobei $k$ die Anzahl benötigter treffer ist.
+
 In Matlab haben wir die Funktionen:
 - Dichte: `binopdf(k,n,p)` pdf steht für probability density function
 - Verteilungsfunktion `binocdf(k,n,p)` cdf steht für cumalitive distribution function
