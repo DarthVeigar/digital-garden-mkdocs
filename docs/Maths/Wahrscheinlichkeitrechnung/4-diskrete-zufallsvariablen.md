@@ -58,6 +58,7 @@ Die Binomialvereteilung der Zufallsvariable $X$ ist die Anzahl Treffer bei der $
 
 
 In Matlab haben wir die Funktionen:
+
 - Dichte: `binopdf(k,n,p)` pdf steht für probability density function
 - Verteilungsfunktion `binocdf(k,n,p)` cdf steht für cumalitive distribution function
 
@@ -91,15 +92,17 @@ Die Binomialvereteilung der Zufallsvariable $X$ ist die Anzahl der Versuche bis 
 
 
 In Matlab haben wir die Funktionen:
+
 - Dichte: `geopdf(k-1,p)` pdf steht für probability density function
 - Verteilungsfunktion `binocdf(k-1,p)` cdf steht für cumalitive distribution function
-- 
+
+
 ??? ad-example "Beispiel Binomial-Verteilung"
 	
 	Wir würfeln solange bis eine sechs kommt. Wie hoch ist die Wahrscheinlichkeit, dass dies im zehnten Versuch passiert?
 	
 	$X \sim Geo(1/6)$
-	Mit $P(X = 10) = (5\over 6)^9 \cdot 1\over 6 = geopdf(9,1/6) \approx 3.2%$
+	Mit $P(X = 10) = ({5\over 6})^9 \cdot {1\over 6} = geopdf(9,1/6) \approx 3.2%$
 	
 --- admonition
 
