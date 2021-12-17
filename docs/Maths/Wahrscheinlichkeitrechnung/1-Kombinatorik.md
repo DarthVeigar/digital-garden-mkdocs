@@ -30,12 +30,15 @@ $$(x + y)^n = \sum^{n}_{k=0}{\binom{n}{k}x^{n-k}y^k}$$
 Das **Pascalsche Dreieck** ist eine Form der grafischen Darstellung der Binomialkoeffizienten, welches auch eine einfache Berechnung erlaubt. Dabei zeichnet man ein Dreieck wo die variable $n$ dem Zeilenindex und $k$ dem Spaltenindex entspricht.
 
 ![PascalsTriangleFrom](pascalsTriangleForm.jpg)
-![PascalsTriangle](pascalsTriangle.jpg)
-![PascalsTriangleAnimated](pascalsTriangleAnimated.gif)
+
+![PascalsTriangleNumbers](pascalsTriangle.jpg)
 
 Die Herleitung kommt von der Gleichung
+
 $$\binom{n+1}{k+1}=\binom{n}{k} + \binom{n}{k+1}$$
 Was darauf leitet das jede Zahl die Summe der Zahlen genau über sich sind. Dabei müssen wir aber den Rand des Dreiecks mit 1 füllen.
+
+![PascalsTriangleAnimated](pascalsTriangleAnimated.gif)
 
 ## Urnenmodel
 Das Urnenmodel ist eine verbreite Veranschaulichung um viele Probleme in der Wahrscheinlickeitsrechnung zu lösen. Dafür stellen wir uns vor wir haben eine Urne mit $n$ **verschiedene** Kugeln, die sich z.B. in ihrer Farbe unterscheiden und ziehen dann davon $k$ Kugeln. Oftmals wird auch das zufällige ziehen der Kugeln **Stichprobe** genannt.
