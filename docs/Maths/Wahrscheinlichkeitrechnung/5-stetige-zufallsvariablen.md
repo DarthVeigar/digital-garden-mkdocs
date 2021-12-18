@@ -51,8 +51,8 @@ Die **Stetige Gleichverteilung** wird auch oft **Uniformverteilung** genannt. Si
 
 In Matlab haben wir die Funktionen:
 
-- Dichte: `unifpdf(x,a,b)` pdf steht für probability density function
-- Verteilungsfunktion `unifcdf(x,a,b)` cdf steht für cumalitive distribution function
+- Dichte: $unifpdf(x,a,b)$ pdf steht für probability density function
+- Verteilungsfunktion $unifcdf(x,a,b)$ cdf steht für cumalitive distribution function
 
 ??? ad-example "Beispiel stetige Gleichverteilung"
 	
@@ -110,7 +110,7 @@ $$Z=\frac{X-(\mu(X)}{\sigma(X)}$$
 Z.B. können wir nun $X \sim N(\mu,\sigma)$ zu $Z \sim N(0,1)$ umwandelen mit $Z = \frac{X-\mu(X)}{\sigma(X)}$
 
 ### Quantile
-Oftmals haben wir einen Wert $\alpha \in (0,1)$ gegeben. Und wir suchen nun den Wert $z_\alpha$ wofür $P(X \leq $z_\alpha$)=\alpha$.
+Oftmals haben wir einen Wert $\alpha \in (0,1)$ gegeben. Und wir suchen nun den Wert $z_\alpha$ wofür $P(X \leq z_\alpha)=\alpha$.
 
 - Wenn $\alpha = 0.5$ dann reden wir vom Median, auch Zentralwert, **Erwartungswert** und der Modus. Eine Kennzahl dafür, wo sich die "Mitte" einer Wahrscheinlichkeitsverteilung befindet.
 - Wenn $\alpha = 0.25 \text{oder} 0.75$ reden wir von einem Qurtil
@@ -122,7 +122,7 @@ In Matlab haben wir die Funktionen:
 
 ![quantileGraph](quantileGraph.png)
 
-??? ad-example "Beispiel Quantiley"
+??? ad-example "Beispiel Quantile"
 	
 	Der Intelligenzquotient (IQ) ist normalverteilt und so festgelegt, dass $\mu=100$ und $\sigma=15$. Eine gewisse Schulform ist für die tiefsten 5% gedacht. Ab welchem IQ sollte man an diese Schule gehen?
 	

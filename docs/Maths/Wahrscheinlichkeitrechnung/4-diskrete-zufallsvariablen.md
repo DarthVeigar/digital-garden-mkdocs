@@ -59,8 +59,8 @@ Die Binomialvereteilung der Zufallsvariable $X$ ist die Anzahl Treffer bei der $
 
 In Matlab haben wir die Funktionen:
 
-- Dichte: `binopdf(k,n,p)` pdf steht für probability density function
-- Verteilungsfunktion `binocdf(k,n,p)` cdf steht für cumalitive distribution function
+- Dichte: $binopdf(k,n,p)$ pdf steht für probability density function
+- Verteilungsfunktion $binocdf(k,n,p)$ cdf steht für cumalitive distribution function
 
 ??? ad-example "Beispiel Binomialverteilung"
 	
@@ -93,8 +93,8 @@ Die Binomialvereteilung der Zufallsvariable $X$ ist die Anzahl der Versuche bis 
 
 In Matlab haben wir die Funktionen:
 
-- Dichte: `geopdf(k-1,p)` pdf steht für probability density function
-- Verteilungsfunktion `geoocdf(k-1,p)` cdf steht für cumalitive distribution function
+- Dichte: $geopdf(k-1,p)$ pdf steht für probability density function
+- Verteilungsfunktion $geoocdf(k-1,p)$ cdf steht für cumalitive distribution function
 
 
 ??? ad-example "Beispiel Geometrische Verteilung"
@@ -117,8 +117,8 @@ Die Verteilung der Zufallsvariable $X$, die beim $n$-maligen Ziehen ohne Zurück
 
 In Matlab haben wir die Funktionen:
 
-- Dichte: `hygepdf(k,N,M,n)` pdf steht für probability density function
-- Verteilungsfunktion `hygecdf(k,N,M,n)` cdf steht für cumalitive distribution function
+- Dichte: $hygepdf(k,N,M,n)$ pdf steht für probability density function
+- Verteilungsfunktion $hygecdf(k,N,M,n)$ cdf steht für cumalitive distribution function
 
 ### Poisson-Verteilung
 Die Poisson-Verteilung kommt bei Zufallsvariablen zum Einsatz, welche die Anzahl der Ereignisse einer bestimmten Art in einem Zeit- und/oder Ortsintervall beschreiben die Anzahl entspricht $\lambda$. Diese Ereignisse sind oftmals "seltene" Ereignisse z.B.
