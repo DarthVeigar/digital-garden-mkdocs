@@ -150,5 +150,3 @@ In Matlab haben wir die Funktionen:
 	- $P(X=2)=poisspdf(2,0.4)=5.36$%
 	
 --- admonition
-
-## Eigenschaften von Erwartungswerte und Varianz
