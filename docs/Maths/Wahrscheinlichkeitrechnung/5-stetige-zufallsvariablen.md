@@ -8,7 +8,7 @@ Diese Wahrscheinlichkeiten werden durch die Fläche unter der Dichtefunktion $f(
 
 $$P(a \leq X \leq b) = \int_{a}^{b}{f(x) dx}$$
 
-![stetigeDichte](stetigeDichte.png)
+![stetigeDichtefunktion](stetigeDichtefunktion.png)
 
 Die Gesamtfläche unter der Dichtefunktion muss gleich 1 sein
 
@@ -78,7 +78,7 @@ Die Normalverteilung besteht aus 2 Parameter, der Erwartungswert $\mu$ und Stand
 - $E(X) = \mu$
 - $V(X) = \sigma^2$
 
-![normalVerteilung](normalVerteilung.png)
+![normalVerteilungGraph](normalVerteilungGraph.png)
 
 In Matlab haben wir die Funktionen:
 
@@ -120,7 +120,7 @@ In Matlab haben wir die Funktionen:
 
 - $norminv(\alpha,\mu,\sigma)$
 
-![quantile](quantile.png)
+![quantileGraph](quantileGraph.png)
 
 ??? ad-example "Beispiel Quantiley"
 	
@@ -143,6 +143,6 @@ Für $X \sim N(\mu,\sigma)$ gilt
 
 Was bedeutet, dass ein Wert einer normalverteilten Zufallsvariable mit der Wahrscheinlichkeit 68% maximal um $\pm \sigma$ vom Erwartungswert $\mu$ abweicht.
 
-![sigmaRegeln](sigmaRegeln.png)
+![sigmaRegelnGraph](sigmaRegelnGraph.png)
 
 ## Exponentialverteilung
