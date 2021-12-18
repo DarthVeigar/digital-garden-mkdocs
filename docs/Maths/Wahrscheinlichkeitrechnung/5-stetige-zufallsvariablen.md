@@ -114,7 +114,7 @@ Oftmals haben wir einen Wert $\alpha \in (0,1)$ gegeben. Und wir suchen nun den 
 
 - Wenn $\alpha = 0.5$ dann reden wir vom Median, auch Zentralwert, **Erwartungswert** und der Modus. Eine Kennzahl dafür, wo sich die "Mitte" einer Wahrscheinlichkeitsverteilung befindet.
 - Wenn $\alpha = 0.25 \text{oder} 0.75$ reden wir von einem Qurtil
-- Mit dem Perzentil schneiden wir denn $(0,1)$ in 100 Teile was equivalen ist zu Prozentanzahle.
+- Mit dem Perzentil schneiden wir denn $(0,1)$ in 100 Teile was equivalent ist zu Prozentanzahle.
 
 In Matlab haben wir die Funktionen:
 
