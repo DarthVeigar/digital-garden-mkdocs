@@ -180,5 +180,5 @@ Die Exponential-Verteilung hat die spezielle Eigenschaft, dass sie kein Gedächt
 
 Was so viel heisst, wie wenn ein Gerät mit einer exponential verteilten Lebensdauer $X$ während $t$ Stunden gelaufen ist, so ist die Wahrscheinlichkeit, dass es weitere $h$ Stunden läuft gleich gross, wie wenn ein neues Gerät $h$ Stunden läuft.
 
-$$P(X \geq t + h | X \geq t) = \frac{P(X \geq t + h \cup X \geq t)}{X \geq t} = \frac{P(X \geq t + h)}{X \geq t} \\
-=P(X \geq h)=\frac{e^{-\lambda (t+h)}}{e^{-\lambda t}}=e^{-\lambda h}=P(X \geq h)$$
+$$P(X \geq t + h | X \geq t) = \frac{P(X \geq t + h \cup X \geq t)}{X \geq t} = \frac{P(X \geq t + h)}{X \geq t}$$
+$$=P(X \geq h)=\frac{e^{-\lambda (t+h)}}{e^{-\lambda t}}=e^{-\lambda h}=P(X \geq h)$$
