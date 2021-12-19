@@ -172,3 +172,10 @@ In Matlab haben wir die Funktionen:
 	2. Wie hoch ist die Wahrscheinlichkeit, dass man weniger als 5 Minuten auf den ersten Kunden warten muss? $T \sim Exp(20),\,P(T \leq \frac{1}{12})=expcdf(1/12,1/20)$
 	
 --- admonition
+
+### Gedächtnislosigkeit
+Die Exponential-Verteilung hat die spezielle Eigenschaft, dass sie kein Gedächtnis hat.
+
+Was so viel heisst, wie wenn ein Gerät mit einer exponential verteilten Lebensdauer $X$ während $t$ Stunden gelaufen ist, so ist die Wahrscheinlichkeit, dass es weitere $h$ Stunden läuft gleich gross, wie wenn ein neues Gerät $h$ Stunden läuft.
+
+$$P(X \geq t + h | X \geq t) = \frac{P(X \geq t + h \cup X \geq t)}{X \geq t} = \frac{P(X \geq t + h)}{X \geq t}=P(X \geq h)=\frac{e^{-\lambda (t+h)}}{e^{-\lambda t}}=e^{-\lambda h}=P(X \geq h)$$
