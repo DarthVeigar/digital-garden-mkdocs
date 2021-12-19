@@ -128,7 +128,7 @@ In Matlab haben wir die Funktionen:
 	
 	$X \sim N(100,16)$
 	
-	Wir suchen also $z_\alpha$ mit $P(X leq z_\alpha) = 0.05$
+	Wir suchen also $z_\alpha$ mit $P(X \leq z_\alpha) = 0.05$
 	
 	Dies bekommen wir mit der Matlab funktion $norminv(0.05,100,15)=75.33$
 	
@@ -168,7 +168,9 @@ In Matlab haben wir die Funktionen:
 ??? ad-example "Beispiel Exponential-Verteilung"
 	
 	In einem Geschäft kommen im Schnitt 20 Kunden pro Stunde.
+	
 	1. Wie hoch ist die Wahrscheinlichkeit, dass mehr als 30 Kunden in einer Stunde kommen? $X \sim Poi(20),\,P(X > 30)=1-poisscdf(30,20)$
+	
 	2. Wie hoch ist die Wahrscheinlichkeit, dass man weniger als 5 Minuten auf den ersten Kunden warten muss? $T \sim Exp(20),\,P(T \leq \frac{1}{12})=expcdf(1/12,1/20)$
 	
 --- admonition
@@ -178,4 +180,5 @@ Die Exponential-Verteilung hat die spezielle Eigenschaft, dass sie kein Gedächt
 
 Was so viel heisst, wie wenn ein Gerät mit einer exponential verteilten Lebensdauer $X$ während $t$ Stunden gelaufen ist, so ist die Wahrscheinlichkeit, dass es weitere $h$ Stunden läuft gleich gross, wie wenn ein neues Gerät $h$ Stunden läuft.
 
-$$P(X \geq t + h | X \geq t) = \frac{P(X \geq t + h \cup X \geq t)}{X \geq t} = \frac{P(X \geq t + h)}{X \geq t}=P(X \geq h)=\frac{e^{-\lambda (t+h)}}{e^{-\lambda t}}=e^{-\lambda h}=P(X \geq h)$$
+$$P(X \geq t + h | X \geq t) = \frac{P(X \geq t + h \cup X \geq t)}{X \geq t} = \frac{P(X \geq t + h)}{X \geq t} \\
+=P(X \geq h)=\frac{e^{-\lambda (t+h)}}{e^{-\lambda t}}=e^{-\lambda h}=P(X \geq h)$$
