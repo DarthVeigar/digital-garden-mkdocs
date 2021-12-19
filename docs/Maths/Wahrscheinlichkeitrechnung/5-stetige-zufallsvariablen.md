@@ -146,3 +146,29 @@ Was bedeutet, dass ein Wert einer normalverteilten Zufallsvariable mit der Wahrs
 ![sigmaRegelnGraph](sigmaRegelnGraph.png)
 
 ## Exponentialverteilung
+Die Exponentialverteilung beschreibt zufällige Lebensdauern von Geräten oder Wartezeiten auf zufällige Ereignisse.
+- Lebensdauer einer Glühbirne
+- Wartezeit auf nächstes Erdbeben
+
+Die Exponentialverteilung und Poisson-Verteilung haben eine enge Beziehung mit einander. 
+
+$$Anzahl \sim Poi(\lambda) \leftrightarrow Zwischenankunftszeit Exp(\lambda)$$
+
+- Wir schreiben also $X \sim Exp[\lambda]$
+- Dichte von $X$: $F'(x))= \lambda e^{-\lambda x}$
+- Verteilung von $X$: $F(x)= 1 - e^{-\lambda x}$
+- $E(X) = \frac{1}{\lambda}$
+- $V(X) = \frac{1}{\lambda^2}$
+
+In Matlab haben wir die Funktionen:
+
+- Dichte: $exppdf(x,1/\lambda)$ pdf steht für probability density function
+- Verteilungsfunktion $expcdf(x,1/\lambda)$ cdf steht für cumalitive distribution function
+
+??? ad-example "Beispiel Exponential-Verteilung"
+	
+	In einem Geschäft kommen im Schnitt 20 Kunden pro Stunde.
+	1. Wie hoch ist die Wahrscheinlichkeit, dass mehr als 30 Kunden in einer Stunde kommen? $X \sim Poi(20),\,P(X > 30)=1-poisscdf(30,20)$
+	2. Wie hoch ist die Wahrscheinlichkeit, dass man weniger als 5 Minuten auf den ersten Kunden warten muss? $T \sim Exp(20),\,P(T \leq \frac{1}{12})=expcdf(1/12,1/20)$
+	
+--- admonition
