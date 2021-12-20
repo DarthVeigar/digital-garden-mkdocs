@@ -70,4 +70,4 @@ Es seien $X_1, X_2,...,X_n$ unabhängige, normal verteilte Zufallsvariablen eine
 
 $$Y=a_i X_1 + a_2 X_2 +...+a_n X_n$$
 
-mit dem Erwartungswert $a_i \mu + a_2 \mu +...+a_n \mu$ und die Varianz  $a_i^2 \sigma + a_2^2 \sigma +...+a_n^2 \sigma$
+mit dem Erwartungswert $a_i \mu + a_2 \mu +...+a_n \mu$ und die Varianz  $a_i^2 \sigma^2 + a_2^2 \sigma^2 +...+a_n^2 \sigma^2$

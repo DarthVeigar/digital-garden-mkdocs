@@ -9,16 +9,16 @@ Zum Beispiel ist $5!=5\cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120$
 Die einzige Ausnahme ist $0! = 1$.
 
 ## Binomialkoeffizient
-$$\binom{n}{k}={n! \over {k!(n-k)!}}$$
+$$\binom{n}{k}=\frac{n!}{k!(n-k)!}$$
 ### Für Wahrscheinlichkeiten
-Der Binomialkoeffizient ist eine mathematische Funktion, welche angibt, auf wie viele verschiedene Arten man $k$ Objekte aus einer Menge von $n$ verschiedenen Objekten auswählen kann (ohne Zurücklegen, ohne Beachtung der Reihenfolge). Der Binomialkoeffizient ist also die Anzahl der $k$-elementigen Teilmengen einer $n$-elementigen Menge.
+Der Binomialkoeffizient ist eine mathematische Funktion, welche angibt, auf wie viele verschiedene Arten man $k$ Objekte aus einer Menge von $n$ verschiedenen Objekten auswählen kann (ohne Zurücklegen und ohne die Reihenfolge zu beachten). Der Binomialkoeffizient ist also die Anzahl der $k$-elementigen Teilmengen einer $n$-elementigen Menge.
 
-Die englische Abkürzung **nCr** steht für **n choose r** findet sich als Beschriftung auf Taschenrechnern.
+Die englische Abkürzung **nCr**, welche für **n choose r**  steht findet man oft auf Taschenrechnern.
 
-### Für Binome
-Bei einem Binomischen Term der Form $(x + y)^n , n \in \mathbb{N}$ geben die Binomialkoeffizienten die Koeffizienten der Ausmultiplikation an mit der Folgenden Formel
+### Für Binomische Terme
+Bei einem binomischen Term der Form $(x + y)^n , n \in \mathbb{N}$ geben die Binomialkoeffizienten die Koeffizienten der Ausmultiplikation an. Dazu verwendet man die folgende Formel
 
-$$(x + y)^n = \sum^{n}_{k=0}{\binom{n}{k}x^{n-k}y^k}$$
+$$(x + y)^n = \sum_{k=0}^{n}{\binom{n}{k}x^{n-k}y^k}$$
 
 ??? ad-example "Beispiel Binom Koeffizienten mit Binomialkoeffizienten"
 	
@@ -27,7 +27,7 @@ $$(x + y)^n = \sum^{n}_{k=0}{\binom{n}{k}x^{n-k}y^k}$$
 --- admonition
 
 ### Pascalsches Dreieck
-Das **Pascalsche Dreieck** ist eine Form der grafischen Darstellung der Binomialkoeffizienten, welches auch eine einfache Berechnung erlaubt. Dabei zeichnet man ein Dreieck wo die variable $n$ dem Zeilenindex und $k$ dem Spaltenindex entspricht.
+Das **Pascalsche Dreieck** ist eine grafische Darstellung der Binomialkoeffizienten, welches auch eine einfache Berechnung erlaubt. Dabei zeichnet man ein Dreieck wo die variable $n$ dem Zeilenindex und $k$ dem Spaltenindex entspricht.
 
 ![PascalsTriangle](pascalsTriangle.png)
 
@@ -35,8 +35,14 @@ Die Herleitung kommt von der Gleichung
 
 $$\binom{n+1}{k+1}=\binom{n}{k} + \binom{n}{k+1}$$
 
-Was darauf leitet das jede Zahl die Summe der Zahlen genau über sich sind. Dabei müssen wir aber den Rand des Dreiecks mit 1 füllen.
+??? ad-example "Beispiel für Pascalsches Dreieck Herleitung"
+	
+	Wir nehmen den Wert in der dritten Reihe in der Mitte $\binom{2}{1}$
+	
+--- admonition
 
+Was dazu leitet, dass jede Zahl die Summe der Zahlen genau über sich sind. Dabei setzt man zuerst für alle Elemente am Rand des Dreiecks eine 1 ein, weil ein Binom mit $0$ oder $n$ im unteren Teil lässt sich auflösen zu 1.
+ 
 ![PascalsTriangleAnimated](pascalsTriangleAnimated.gif)
 
 ## Urnenmodel
