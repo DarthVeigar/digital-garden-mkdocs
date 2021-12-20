@@ -44,7 +44,7 @@ $$\binom{n+1}{k+1}=\binom{n}{k} + \binom{n}{k+1}$$
   \frac{2!}{1!(2-1)!} &= \frac{1!}{0!(1-0)!} + \frac{1!}{1!(1-1)!} \\
   \frac{2}{1!1!} &= \frac{1}{1!} + \frac{1}{1!0!} \\
   \frac{2}{1} &= \frac{1}{1} + \frac{1}{1} \\
-  2 &= 1 + 1 \\
+  2 &= 1 + 1
   \end{align}$$
   
     Daraus können wir sehen, dassy die Herleitung oben stimmt.
