@@ -38,8 +38,6 @@ plugins:
           theme: 'dark'
 
 markdown_extensions:
-  - toc:
-        permalink: "#"
   - admonition
   - pymdownx.details
   - pymdownx.highlight
