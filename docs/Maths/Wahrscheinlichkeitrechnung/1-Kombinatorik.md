@@ -51,6 +51,18 @@ $$\binom{n+1}{k+1}=\binom{n}{k} + \binom{n}{k+1}$$
 	
 --- admonition
 
+???+ ad-example "Union examples"
+	
+	Some simple examples:
+	
+	$$\begin{align*}
+	\{1,2\} \cup \{1,2\} &= \{1,2\} \\
+	\{1,2\} \cup \{2,3\} &= \{1,2,3\} \\
+	\{1,2,3\} \cup \{3,4,5\} &= \{1,2,3,4,5\}
+	\end{align*}$$
+		
+--- admonition
+
 Diese Herleitung führt dazu, dass jede Zahl die Summe der Zahlen genau über sich sind. Dabei setzt man zuerst für alle Elemente am Rand des Dreiecks eine 1 ein, weil ein Binom mit $0$ oder $n$ im unteren Teil lässt sich auflösen zu 1.
  
 ![PascalsTriangleAnimated](pascalsTriangleAnimated.gif)
