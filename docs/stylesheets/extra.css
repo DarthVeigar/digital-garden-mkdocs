@@ -57,7 +57,6 @@ body {
 }
 
 a, .md-typeset a, md-nav__link, md-nav__link:hover {
-    text-decoration: underline;
     color: #ececec;
 }
 
