@@ -55,19 +55,25 @@ Diese Herleitung führt dazu, dass jede Zahl die Summe der Zahlen genau über si
 ![PascalsTriangleAnimated](pascalsTriangleAnimated.gif)
 
 ## Urnenmodel
-Das Urnenmodel ist eine verbreite Veranschaulichung um viele Probleme in der Wahrscheinlickeitsrechnung zu lösen. Dafür stellen wir uns vor wir haben eine Urne mit $n$ **verschiedene** Kugeln, die sich z.B. in ihrer Farbe unterscheiden und ziehen dann davon $k$ Kugeln. Oftmals wird auch das zufällige ziehen der Kugeln **Stichprobe** genannt.
+Das Urnenmodel ist eine verbreite Veranschaulichung um viele Probleme der Wahrscheinlickeitsrechnung zu lösen. Dafür stellen wir uns vor wir haben eine Urne mit $n$ **verschiedene** Kugeln, die sich z.B. in ihrer Farbe oder einer Beschriftung unterscheiden und ziehen dann davon $k$ Kugeln. Dabei wird noch unterschieden ob wir nach dem Ziehen einer Kugel, die Kugel wieder zurücklegen oder nicht. 
 
-Dabei wird noch unterschieden ob wir nach dem Ziehen einer Kugel die Kugel wirder zurücklegen oder nicht. 
+Oftmals wird auch das zufällige ziehen der Kugeln eine **Stichprobe** genannt.
+
+![urnenModell](urnenModell.png)
 
 ## Permutation
-Jede mögliche **Anordnung** von $n$ Kugeln heisst eine **Permutation** der $n$ Kugeln. Die Anzahl der Permutationen hängt noch davon ab, ob alle Kugeln verschieden sind, oder ob es gewisse Kugeln mehrmals hat. Der Grund dafür ist, das die Permutationen nicht verschieden sind wenn man die Kugeln die gleich sind vertauscht.
+Jede mögliche **Anordnung** von $n$ Kugeln heisst eine **Permutation** der $n$ Kugeln. Die Anzahl der Permutationen hängt noch davon ab, ob alle Kugeln verschieden sind (Ohne Wiederholung), oder ob es gewisse Kugeln mehrmals hat (Mit Wiederholung). Diese Unterscheidung macht man, weil die Permutationen nicht verschieden sind wenn man die Kugeln die gleich sind vertauscht.
 
-### Alles verschiedene Kugeln
-Sind alle Kugeln verschieden, dann ist die Anzahl der verschiedenen Permutationen, und somit Anordnungen
+![permutationMitWiederholung](permutationMitWiederholung.png)
+
+### Ohne Wiederholung
+Sind alle Kugeln verschieden, also gibt es keine Wiederholungen, dann ist die Anzahl der verschiedenen möglichen Permutationen, und somit auch Anordnungen
 
 $$Per(n)=n!$$
 
-Das liegt daran, das wir $n$ Kugeln in der Urne haben und auch $n$ Kugeln heraus ziehen, also können wir uns vorstellen wir haben $n$ Plätze die Kugel hinzustellen. Am Anfang haben wir für den ersten Platz $n$ mögliche Kugeln. Danach für den zweiten Platz nurnoch $n-1$ mögliche Kugeln da wir schon eine aus der Urne genommen haben usw. Am Schluss werden die dann multipliziert was dann $n \cdot (n-1) \cdot (n-2)\cdot ... \cdot 2 \cdot 1 = n!$ entspricht.
+Wir ziehen also aus einer Urne mit $n$ Kugeln $n$-mal eine Kugel daraus. Wir können uns also vorstellen das wir für den ersten Zug $n$ mögliche Kugeln, weil sich noch alle in der Urne befinden. Danach für den zweiten Zug gibt es nurnoch $n-1$ mögliche Kugeln die wir aus der Urne ziehen können, weil wir eine schone herausgenommen haben. Das geht weiter so bis keine Kugel mehr in der Urne sind. Am Schluss wird dann alles multipliziert was dann $n \cdot (n-1) \cdot (n-2)\cdot ... \cdot 2 \cdot 1 = n!$ ergibt.
+
+Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/permutation-ohne-wiederholung-1071)
 
 ??? ad-example "Beispiel Permutation mit verschiedenen Kugeln"
 	
@@ -78,7 +84,7 @@ Das liegt daran, das wir $n$ Kugeln in der Urne haben und auch $n$ Kugeln heraus
 	
 --- admonition
 
-### Gleiche Kugeln
+### Mit Wiederholung
 
 Wenn sich unter den Kugeln $n_1,n_2,...,n_k$ gleiche Kugeln befinden, so ist die Anzahl der verschiedenen Anordnungsmöglichkeiten
 
