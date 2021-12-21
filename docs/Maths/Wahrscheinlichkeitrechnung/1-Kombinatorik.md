@@ -75,7 +75,7 @@ Wir ziehen also aus einer Urne mit $n$ Kugeln $n$-mal eine Kugel daraus. Wir kö
 
 Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/permutation-ohne-wiederholung-1071)
 
-??? ad-example "Beispiel Permutation mit verschiedenen Kugeln"
+??? ad-example "Beispiel Permutation ohne Wiederholung"
 	
 	Auf einem Regal sollen 3 verschiedene Bücher($b_1,b_2,b_3$) angeordnet werden. 
 	
@@ -86,11 +86,13 @@ Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statist
 
 ### Mit Wiederholung
 
-Wenn sich unter den Kugeln $n_1,n_2,...,n_k$ gleiche Kugeln befinden, so ist die Anzahl der verschiedenen Anordnungsmöglichkeiten
+Wenn sich unter den Kugeln $n_1,n_2,...,n_k$ gleiche Kugeln befinden, also es Wiederholungen hat, so ist die Anzahl der verschiedenen Anordnungsmöglichkeiten
 
 $${Per(n;n_1,n_2,...,n_k)} = {n! \over {n_1!n_2!...n_k!}}$$
 
-??? ad-example "Beispiel Permutation mit gleichen Kugeln"
+Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/permutation-mit-wiederholung-1070)
+
+??? ad-example "Beispiel Permutation mit Wiederholung"
 	
 	In einer Urne befinden sich 6 Kugeln, darunter sind 3 weisse, 2 graue und 1 schwarz. Die gleichfarbigen Kugeln sind nicht von einander unterscheidbar. 
 	
