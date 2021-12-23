@@ -1,4 +1,5 @@
 # Diskrete Zufallsvariablen
+
 ## Zufallsvariable
 Eine Zufallsvariable $X$ ist eine Funktion welche jedem Elementarereignis $\omega \in \Omega$ genau eine reele Zahl zuordnet. Wir unterscheiden noch dabei ob eine Zufallsvariable **diskret** oder **stetig** ist. 
 

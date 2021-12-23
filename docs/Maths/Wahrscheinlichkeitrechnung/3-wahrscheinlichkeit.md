@@ -9,7 +9,7 @@ $$P(\{\omega_i\}) = p(\omega_i)= \frac{1}{m} \text{ mit }i=1,2,...,m$$
 
 Das heisst die Wahrscheinlickeit für ein Ereignis $A$ ist dann durch die Gleichung
 
-$$P(A) = \sum_{i}{p(\omega_i)} = |A| \cdot \frac{1}{m} = \frac{|A|}{m}$$
+$$P(A) = \sum_{\omega_i \in A}{p(\omega_i)} = |A| \cdot \frac{1}{m} = \frac{|A|}{m}$$
 
 definiert. Man kann es auch ein wenig ausführlicher definieren als
 
@@ -93,6 +93,7 @@ Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statist
 ??? ad-example "Beispiel bedingte Wahrscheinlichkeit würfeln"
 	
 	Wir würfeln mit 2 Würfeln und intressieren uns für die Würfe wo die Augensumme 8 ist. Die Frage die wir uns nun stellen ist was die Wahrscheinlichkeit, bei so einem Wurf ist, dass beide Augenzahlen gerade sind.
+	
 	- $A = \text{Die Augensumme ist 8}$
 	- $B = \text{Die Augenzahlen beider Würfel sind gerade}$
 	
@@ -154,9 +155,11 @@ $$P(A \cap B)= P(A) \cdot P(B)$$
 ??? ad-example "Beispiel stochastische unabhängige Münzenwurfe"
 	
 	Eine Münze wird 3x geworfen und wir betrachten die folgende Ereignisse:
+	
 	- $A=$ Zahl beim 1. Wurf
 	- $B=$ Zahl beim 2. Wurf
 	- $C=$ Kopf beim 3. Wurf
+	
 	Sie sind alle stochastisch unabhängig, den sie sind völlig unabhängig von einander.
 	
 --- admonition
@@ -194,7 +197,7 @@ Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statist
 	
 	Die Pfade wo es verschiedenfarbige Kugeln sind $P(A)=P(WS) + P(SW) = {1 \over 3} \cdot {4 \over 5} + {2 \over 3} \cdot {2 \over 5} = {8 \over 15}$
 	
-	![mehrfacheZufallsexperimente](mehrfacheZufallsexperimente.png)
+	![mehrfacheZufallsExperimente](mehrfacheZufallsExperimente.png)
 	
 --- admonition
 
@@ -225,9 +228,10 @@ und [hier](https://www.youtube.com/watch?v=wUDxQFbXqjA)
   etc.
   Diese Zahl wird näher zu 0 und nun können wir unsere Frage beantworten
   
-  $${P(gleich)=1-P(ungleich)} \Leftrightarrow {P(A)=1-{{365 \cdot (365-1)\cdot ... \cdot (365-n+1)} \over 365^n}}$$
+  $${P(gleich)=1-P(ungleich)} \Leftrightarrow {P(A)=1-{{365 \cdot (365-1)\cdot
+ ... \cdot (365-n+1)} \over 365^n}}$$
   
-  ## Bernoulli-Experiment
+ ## Bernoulli-Experiment
  Ein Bernoulli-Experiment ist ein Zufallsexperiment mit genau 2 möglichen Ergebnisse, Treffer oder nicht Treffer.
  
  Ein häufiges Beispiel dafür ist das Werfen eines Würfels. Wir intressieren uns nur ob wir eine 6 bekommen beim Würfeln. Das heisst wenn wir eine 6 würfeln betrachten wir es als ein Treffer alle andere Ergebnisse fassen wir zusammen als kein Treffer.
