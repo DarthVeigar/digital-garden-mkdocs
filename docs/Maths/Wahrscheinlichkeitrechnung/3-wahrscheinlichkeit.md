@@ -234,10 +234,7 @@ und [hier](https://www.youtube.com/watch?v=wUDxQFbXqjA)
   etc.
   Diese Zahl wird näher zu 0 und nun können wir unsere Frage beantworten
   
-$$
-{P(gleich)=1-P(ungleich)} \Leftrightarrow {P(A)=1- \frac{365 \cdot (365-1)\cdot
-... \cdot (365-n+1)}{365^n}
-$$
+$$P(gleich)=1-P(ungleich) \Leftrightarrow P(A)=1- \frac{365 \cdot (365-1)\cdot...\cdot (365-n+1)}{365^n}$$
   
 ## Bernoulli-Experiment
  Ein Bernoulli-Experiment ist ein Zufallsexperiment mit genau 2 möglichen Ergebnisse, Treffer oder nicht Treffer.
