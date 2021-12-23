@@ -88,7 +88,7 @@ Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statist
 
 Wenn sich unter den Kugeln $n_1,n_2,...,n_k$ gleiche Kugeln befinden, also es Wiederholungen hat, so ist die Anzahl der verschiedenen Anordnungsmöglichkeiten
 
-$${Per(n;n_1,n_2,...,n_k)} = {n! \over {n_1!n_2!...n_k!}}$$
+$$Per(n;n_1,n_2,...,n_k) = \frac{n!}{n_1!n_2!...n_k!}$$
 
 Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/permutation-mit-wiederholung-1070)
 
@@ -96,24 +96,26 @@ Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statist
 	
 	In einer Urne befinden sich 6 Kugeln, darunter sind 3 weisse, 2 graue und 1 schwarz. Die gleichfarbigen Kugeln sind nicht von einander unterscheidbar. 
 	
-	Es gibt dann ${6! \over {3!2!1!}} = {6! \over {3!2!}} = 60$ verschieden Anordnungsmöglichkeiten.
+	Es gibt dann $\frac{6!}{3!2!1!} = \frac{6!}{3!2!} = 60$ verschieden Anordnungsmöglichkeiten.
 	
 --- admonition
 
 ## Kombination
-Bei der **Kombination** werden nacheinander $k$ Kugeln aus der Urne mit $n$ Kugeln gezogen. Dabei schauen wir nicht auf die Reihenfolge in der sie wir ziehen, also wenn wir 2 Kugeln ziehen und wir zuerst eine Schwarze und dann eine Weisse ziehen ist gleiche wie wenn wir zuerst eine Weisse und dann eine Schwarze geziehen hätten.
+Bei der **Kombination** werden nacheinander $k$ Kugeln aus einer Urne mit $n$ Kugeln gezogen. Dabei schauen wir nicht auf die Reihenfolge in der wir die Kugeln ziehen, dass heisst wenn wir 2 Kugeln ziehen und wir zuerst eine Schwarze und dann eine Weisse ziehen zählen wir als das selbe Resultate wie wenn wir zuerst eine Weisse und dann eine Schwarze gezogen hätten.
 
-Hier gibt es auch wieder 2 Fälle, zwar kommt es darauf an ob wir nach dem ziehen die Zahl wieder zurücklegen oder nicht.
+Hier unterscheiden wir auch wieder zwischen 2 Fälle, ob wir nach dem Ziehen die Kugel wieder in die Urne zurücklegen oder nicht.
 
 ### Ohne Zurücklegen
-Hier lautet also die genaue Fragestellung "Auf weiviele verschieden Arten können wir $k$ Kugeln aus einer Urne mit $n$ verschiedenen Kugeln, ohne sie nach dem ziehen Zurückzulegen und ohne die Reihenfolge zu beachten."
+Hier lautet also die genaue Fragestellung "Auf weiviele verschieden Arten können wir $k$ Kugeln aus einer Urne mit $n$ verschiedenen Kugeln ziehen, ohne sie nach dem Ziehen zurückzulegen und ohne die Reihenfolge in der wir die Kugeln ziehen, zu beachten."
 
-Dieses Problem lässt sich ziemlich gut zu einer Permutation umzuwandeln. Wir können uns vorstellen das wir jede gezogene Kugel als 1 markieren und die anderen als 0. Somit haben wir dann $k$ mal eine 0 und $n-k$ mal eine 1.
-Wir können uns die Frage also stellen, wieviele verschiedene Anordnungens möglichkeiten gibt es für die $n$ Zahlen mit $k$ und $n-k$ gleiche Zahlen.
+Dieses Problem lässt sich ziemlich gut zu einer Permutation umwandeln. Wir können uns vorstellen das wir jede gezogene Kugel als 1 markieren und die anderen als 0. So bekommen wir zum Schluss eine Binärezahl mit $k$ mal eine 0 und $n-k$ mal eine 1.
+Wir können uns nun die Frage stellen, wieviele verschiedene Anordnungsmöglichkeiten gibt es für die $n$ Zahlen mit $k$ und $n-k$ gleiche Zahlen.
 
-$${C(n;k)} = {n! \over {k!(n-k)!}} = \binom{n}{k}$$
+$$C(n;k) = Per(n;k,(n-k)) = \frac{n!}{k!(n-k)!} = \binom{n}{k}$$
 
 Was genau dem Binomialkoeffizient entspricht.
+
+Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/ziehen-ohne-zuruecklegen-1077)
 
 ??? ad-example "Beispiel Kombination ohne zurücklegen"
 	
@@ -125,7 +127,7 @@ Was genau dem Binomialkoeffizient entspricht.
 
 ??? ad-example "Enigma Beispiel Kombination ohne zurücklegen"
 	
-	Um eine Enigma maschine zu betätigen müssen 3 Rotoren von 5 ausgewählt weden. Das Militär hat sogar 8 Rotoren zur Verfügung.
+	Um eine Enigma maschine zu betätigen müssen 3 Rotoren von 5 ausgewählt weden. Das Militär hat sogar 8 Rotoren zur Auswahl.
 	
 	$\binom{5}{3}=10$ verschiedene Kombinationen
 	<br>
@@ -136,15 +138,25 @@ Was genau dem Binomialkoeffizient entspricht.
 --- admonition
 
 ### Mit Zurücklegen
-Wenn wir nach dem ziehen die Kugeln wieder zurücklegen dann kann es sein, dass eine Kugel mehrmals verwendet wird. Dabei kommen wir auf
+Wenn wir nach dem ziehen die Kugeln wieder zurücklegen, dann kann es sein, dass eine Kugel mehrmals verwendet wird. Dabei kommen wir auf
 
-$${C_w(n;k)} = {{(n+k-1)!} \over {k!(n-k)!}} = \binom{n+k-1}{k}$$
+$$C_w(n;k) = \frac{(n+k-1)!}{k!(n-k)!} = \binom{n+k-1}{k}$$
 
 ??? ad-example "Beispiel Kombination mit zurücklegen"
 	
+	Wie viele Kombinationsmöglichkeiten gibt es beim dreimaligen Würfeln?
+
+	Vergleicht man die drei Würfe mit der Anzahl der zu ziehenden Kugeln $k$ und die sechs möglichen Ergebnisse, nämlich die Würfelaugen 1 bis 6, mit der Gesamtzahl der Kugeln $n$, erhält man folgende Anzahl möglicher Ergebnisse:
+	
+	$$\binom{6+3-1}{3}=\binom{8}{3}=56$$
+	
+--- admonition
+
+??? ad-example "Gummibärchen-Orakel Beispiel Kombination mit zurücklegen"
+	
 	Beim sogenannten Gummibärchen-Orakel haben wir eine Tüte mit Gummibärchen. Wir wissen nicht die Anzahl der Gummibärchen aber das es sie in 5 verschiedene Farben gibt. Wir nehmen aus der Tüte 5 Gummibärchen. Die Frage ist demnach wieviele Farbkombinationen kann man ziehen.
 	
-	$\binom{5+5-1}{5}=\binom{9}{5}=126$ verschiedene Kombinationen
+	$$\binom{5+5-1}{5}=\binom{9}{5}=126$$
 	
 --- admonition
 
