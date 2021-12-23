@@ -142,6 +142,8 @@ Wenn wir nach dem ziehen die Kugeln wieder zurücklegen, dann kann es sein, dass
 
 $$C_w(n;k) = \frac{(n+k-1)!}{k!(n-k)!} = \binom{n+k-1}{k}$$
 
+Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/ziehen-mit-zurucklegen-ohne-reihenfolge-1074)
+
 ??? ad-example "Beispiel Kombination mit zurücklegen"
 	
 	Wie viele Kombinationsmöglichkeiten gibt es beim dreimaligen Würfeln?
@@ -169,6 +171,8 @@ Da wir $k$-mal aus einer Urne mit $n$ Kugeln ziehen und sie nicht zurücklegen h
 
 $$V(n;k) = k! \cdot C(n;k) = k! \cdot \frac{n!}{k!(n-k)!} = \frac{n!}{(n-k)!}$$
 
+Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/ziehen-ohne-zurucklegen-mit-reihenfolge-1073)
+
 ??? ad-example "Beispiel Variation ohne zurücklegen"
 	
 	Beim Pferdewetten muss in der sogenannten "Dreierwette" die Reihenfolge der ersten 3 Pferde die ins Ziel laufen korrekt angegeben werden. Die Frage ist nun wieviele Dreierwetten gibt es wenn das Rennen 10 Pferde hat.
@@ -182,8 +186,14 @@ Da wir $k$-mal ziehen können wir uns vorstellen, dass wir $k$ Stellen haben und
 
 $${V_w(n;k)} = {n \cdot n ... \cdot n = n^k}$$
 
+Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/ziehen-mit-zurucklegen-mit-reihenfolge-1072)
+
 ??? ad-example "Beispiel Variation mit zurücklegen"
 	
 	Bei einem Zahlenschloss hat es vier Ringe die je Zehn Ziffern haben. So gibt es $10^4=10000$ verschiedene Variationen, die Zahlen 0000 bis 9999.
 	
 --- admonition
+
+
+## Zusammenfassung
+![kombinatorikUebersicht](kombinatorikUebersicht.png)
