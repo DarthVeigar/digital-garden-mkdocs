@@ -235,8 +235,7 @@ und [hier](https://www.youtube.com/watch?v=wUDxQFbXqjA)
   Diese Zahl wird näher zu 0 und nun können wir unsere Frage beantworten
   
   $${P(gleich)=1-P(ungleich)} \Leftrightarrow {P(A)=1-{{365 \cdot (365-1)\cdot
- ... \cdot (365-n+1)} \over 365^n}}
- $$
+ ... \cdot (365-n+1)} \over 365^n}}$$
   
   
  ## Bernoulli-Experiment
