@@ -163,11 +163,13 @@ $$P(A \cap B)= P(A) \cdot P(B)$$
 
 
 ## Mehrstufige Zufallsexperimente
-Bei einem Mehrstufige Zufallsexperimente werden mehrere Zufallsexperimente nacheinander ausgeführt. Diese werden oftmals durch Baumdiagramme (Ereignisbaum) dargestellt. Dabei wird zwischen Endergebnisse und Zwischenergebnisse unterscheidet.
+Bei einem Mehrstufige Zufallsexperimente werden mehrere Zufallsexperimente nacheinander ausgeführt. Diese werden oftmals durch Baumdiagramme (Ereignisbäume) dargestellt. Dabei unterscheidet man zwischen Endergebnisse und Zwischenergebnisse.
 
 Wir definiren noch folgende Regeln:
 1. Die Wahrscheinlichkeiten entlang eines Pfades werden miteinander multipliziert.
 2. Führen mehrere Pfade zum gleichen Endergebnis, so addiert man ihre Wahrscheinlichkeiten.
+
+Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/baumdiagramm-1107)
 
 ??? ad-example "Beispiel Mehrstufiges Zufallsexperiment"
 	
@@ -197,7 +199,9 @@ Wir definiren noch folgende Regeln:
 --- admonition
 
 ## Totale Wahrscheinlichkeit
-Die **totale Wahrscheinlichkeit** für das eintreten des Ereignisses $B$ wobei $A_i$ die möglichen Zwischenereignisse auf dem weg zum Ereignis $B$ sind so ist
+Die **totale Wahrscheinlichkeit** für das eintreten des Ereignisses $B$ wobei $A_i$ die möglichen Zwischenereignisse auf dem weg zum Ereignis $B$ ist
+
+Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/satz-der-totalen-wahrscheinlichkeit-1111) und [hier](https://www.youtube.com/watch?v=0iJSW0VNddo)
 
 $$P(B)= \sum_{i=1}^{n}{P(A_i)\cdot P(B|A_i)}$$
 
@@ -205,6 +209,10 @@ $$P(B)= \sum_{i=1}^{n}{P(A_i)\cdot P(B|A_i)}$$
 Unter der Voraussetzung, dass das Ereignis $B$ bereits eingetreten ist, gilt dann für die Wahrscheinlichkeit, dass dieses Ereignis über das Zwischenereignis $A_j$ die Bayessche Formel
 
 $$P(A_j|B)= {P(A_j \cup B) \over P(B)} = {P(A_j) \cdot P(B | A_j) \over P(B)}$$
+
+Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/satz-von-bayes-1113)
+und [hier](https://www.youtube.com/watch?v=wUDxQFbXqjA)
+
 ## Geburtstagsparadox
  Das Geburtstagsparadox ist ein Beispiel dafür, dass bestimmte Wahrscheinlichkeiten intuitiv häufig falsch geschätzt werden.
  
@@ -220,5 +228,8 @@ $$P(A_j|B)= {P(A_j \cup B) \over P(B)} = {P(A_j) \cdot P(B | A_j) \over P(B)}$$
   $${P(gleich)=1-P(ungleich)} \Leftrightarrow {P(A)=1-{{365 \cdot (365-1)\cdot ... \cdot (365-n+1)} \over 365^n}}$$
   
   ## Bernoulli-Experiment
+ Ein Bernoulli-Experiment ist ein Zufallsexperiment mit genau 2 möglichen Ergebnisse, Treffer oder nicht Treffer.
  
+ Ein häufiges Beispiel dafür ist das Werfen eines Würfels. Wir intressieren uns nur ob wir eine 6 bekommen beim Würfeln. Das heisst wenn wir eine 6 würfeln betrachten wir es als ein Treffer alle andere Ergebnisse fassen wir zusammen als kein Treffer.
  
+ Anders wie bei einem Laplace-Experiment müssen wie man oben sieht die Wahrscheinlichkeiten der Ergebnisse gleich sein. Im obigen Beispiel ist die Wahrscheinlichkeit für ein Treffer $\frac{1}{6}$.
