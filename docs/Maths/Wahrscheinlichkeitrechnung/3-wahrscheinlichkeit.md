@@ -24,6 +24,7 @@ Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statist
 	Für jedes Elementarereignis gilt also $p(\omega_i) = \frac{1}{6}$
 	
 	Für das Ereignis "gerade Augenzahl" also $A = \{2,4,6\}$ ist die Wahrscheinlichkeit somit 
+	
 	$$P(A)=\frac{3}{6} = \frac{1}{2} = 50%$$
 	
 --- admonition
@@ -98,6 +99,7 @@ Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statist
 	- $B = \text{Die Augenzahlen beider Würfel sind gerade}$
 	
 	**1. Lösungsweg ohne Formel**
+	
 	Das Ereignis $A$ wird durch die 5 Elementarereignisse $(2,6),(3,5),(4,4),(5,3),(6,2)$ gegeben.
 	Daraus sehen wir, dass bei 3 beide Zahlen gerade sind. Also haben wir 
 	
@@ -105,6 +107,7 @@ Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statist
 	
 	
 	**2. Lösungsweg mit Formel**
+	
 	Wir wissen das es 36 gleichmögliche Elementarereignisse gibt. Daraus können wir zählen, dass $P(A)= {5 \over 36}$ und $P(A \cap B)={3 \over 36}$.
 	
 	$$P(B | A) ={{3 \over 36} \over {5 \over 36}} = {3 \over 5}$$
@@ -185,9 +188,12 @@ Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statist
 	**2. Stufe:**
 	Nach der 1. Ziehung sind nurnoch 5 Kugeln in der Urne, entweder wurde eine schwarze oder eine weisse entzogen.
 	Falls es eine Weisse war haben wir:
+	
 	- $P(W|W) = {1 \over 5}$
 	- $P(S|W) = {4 \over 5}$
+	
 	Falls es ein Schwarze war haben wir:
+	
 	- $P(W|S) = {2 \over 5}$
 	- $P(S|S) = {3 \over 5}$
 	
@@ -197,7 +203,7 @@ Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statist
 	
 	Die Pfade wo es verschiedenfarbige Kugeln sind $P(A)=P(WS) + P(SW) = {1 \over 3} \cdot {4 \over 5} + {2 \over 3} \cdot {2 \over 5} = {8 \over 15}$
 	
-	![mehrfacheZufallsExperimente](mehrfacheZufallsExperimente.png)
+	![mehrstufigeZufallsexperimente](mehrstufigeZufallsexperimente.png)
 	
 --- admonition
 
