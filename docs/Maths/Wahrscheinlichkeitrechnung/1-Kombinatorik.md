@@ -162,28 +162,28 @@ $$C_w(n;k) = \frac{(n+k-1)!}{k!(n-k)!} = \binom{n+k-1}{k}$$
 
 
 ## Variation
-Bei der **Variation** haben wir genau die gleiche Überlegungen wie bei der kombination, nur berücksichtigen wir jetzt die Reihenfolge. 
+Bei der **Variation** haben wir genau die gleiche Überlegungen wie bei der Kombination, nur berücksichtigen wir jetzt die Reihenfolge in der wir die Kugeln ziehen. 
 
 ### Ohne Zurücklegen
-Da wir $k$-mal aus einer Urne mit $n$ Kugeln ziehen und sie nicht zurücklegen haben wir eigentlich eine Kombination. Nur berücksichtigen wir jetzt die Reihenfolge. Also kommt die Frage noch auf wieviele Arten können wit $k$ Kugeln anordenen, eine Permutation mit $k!$ Anordnungen. Somit kommen wir auf
+Da wir $k$-mal aus einer Urne mit $n$ Kugeln ziehen und sie nicht zurücklegen haben wir eigentlich eine Kombination. Nur berücksichtigen wir jetzt die Reihenfolge. Also kommt die Frage noch auf wieviele Arten können wit $k$ Kugeln anordenen, eine Permutation mit $k!$  verschiedene Anordnungen. Somit kommen wir auf
 
-$${V(n;k)} = {k! \cdot C(n;k)} = {k! \cdot {n! \over{k!(n-k)!}}} = {n! \over{(n-k)!}}$$
+$$V(n;k) = k! \cdot C(n;k) = k! \cdot \frac{n!}{k!(n-k)!} = \frac{n!}{(n-k)!}$$
 
 ??? ad-example "Beispiel Variation ohne zurücklegen"
 	
-	Beim Pferdewetten muss in der sogenannten "Dreierwette" die Reihenfolge der ersten 3 Pferde die ins Ziel laufen angegeben werden. Die Frage ist nun wieviele Dreierwetten gibt es wenn das Rennen 10 Pferde hat.
+	Beim Pferdewetten muss in der sogenannten "Dreierwette" die Reihenfolge der ersten 3 Pferde die ins Ziel laufen korrekt angegeben werden. Die Frage ist nun wieviele Dreierwetten gibt es wenn das Rennen 10 Pferde hat.
 	
-	Es gitb also ${10! \over {(10-3)!}} = {10! \over{7!}} = {8 \cdot 9 \cdot 10} = 720$ verschiedene Dreierwetten.
+	Es gitb also $\frac{10!}{(10-3)!} = \frac{10!}{7!} = 8 \cdot 9 \cdot 10 = 720$ verschiedene Dreierwetten.
 	
 --- admonition
 
 ### Mit Zurücklegen
-Da wir $k$-mal ziehen haben wir $k$ Stellen und weil wir nach jeder Ziehung die Kugel wieder in die Urne legen haben wie bei jeder Ziehung $n$ mögliche Kugeln zu ziehen. Daraus lässt sich folgen das
+Da wir $k$-mal ziehen können wir uns vorstellen, dass wir $k$ Stellen haben und weil wir nach jeder Ziehung die Kugel wieder in die Urne legen haben wie bei jeder Ziehung $n$ mögliche Kugeln die wir ziehen könnten. Daraus lässt sich folgen
 
 $${V_w(n;k)} = {n \cdot n ... \cdot n = n^k}$$
 
-??? ad-example "Passwort Beispiel Variation mit zurücklegen"
+??? ad-example "Beispiel Variation mit zurücklegen"
 	
-	Bei einem Zahlenschloss hat es vier Ringe die je Zehn Ziffern haben. So gibt es $10^4=10000$ verschiedene Variationen. Die Zahlen 0000 bis 9999
+	Bei einem Zahlenschloss hat es vier Ringe die je Zehn Ziffern haben. So gibt es $10^4=10000$ verschiedene Variationen, die Zahlen 0000 bis 9999.
 	
 --- admonition
