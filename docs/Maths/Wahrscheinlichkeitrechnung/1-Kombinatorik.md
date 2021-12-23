@@ -10,6 +10,7 @@ Die einzige Ausnahme ist $0! = 1$.
 
 ## Binomialkoeffizient
 $$\binom{n}{k}=\frac{n!}{k!(n-k)!}$$
+
 ### Für Wahrscheinlichkeiten
 Der Binomialkoeffizient ist eine mathematische Funktion, welche angibt, auf wie viele verschiedene Arten man $k$ Objekte aus einer Menge von $n$ verschiedenen Objekten auswählen kann (ohne Zurücklegen und ohne die Reihenfolge zu beachten). Der Binomialkoeffizient ist also die Anzahl der $k$-elementigen Teilmengen einer $n$-elementigen Menge.
 

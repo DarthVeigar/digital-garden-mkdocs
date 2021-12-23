@@ -1,35 +1,35 @@
 # Wahrscheinlichkeit
+
 ## Laplace-Experimente
 Wenn bei einem Zufallsexperiment alle Elementarereignisse die gleiche Wahrscheinlichkeit haben einzutreten, also das alle **gleichmöglich** sind reden wir von einem Laplace-Experiment. Man redet hier auch oft von einer Gleichverteilung. 
 
-Bei einer Ergebnismenge $|\Omega|=m$ also mit $m$ gleichmöglichen Elementarereignisse redet man auch oft von einem **Laplace-Raum**. Dabei haben alle Elementarereignisse $\omega_i$ die gleiche Wahrscheinlichkeit (sogenannte **Zähldichte**).
+Bei einer Ergebnismenge $|\Omega|=m$ also mit $m$ gleichmöglichen Elementarereignisse redet man von einem **Laplace-Raum**. Dabei haben alle Elementarereignisse $\omega_i$ die gleiche Wahrscheinlichkeit, sogenannte **Zähldichte**.
 
-$$P(\{\omega_i\}) = p(\omega_i)= {1 \over m} \text{ mit }i=1,2,...,m$$
-
-
+$$P(\{\omega_i\}) = p(\omega_i)= \frac{1}{m} \text{ mit }i=1,2,...,m$$
 
 Das heisst die Wahrscheinlickeit für ein Ereignis $A$ ist dann durch die Gleichung
 
-$$P(A) = \sum_{i}{p(\omega_i)} = |A| \cdot {1 \over m} = {|A| \over m}$$
+$$P(A) = \sum_{i}{p(\omega_i)} = |A| \cdot \frac{1}{m} = \frac{|A|}{m}$$
 
-definiert auch definiert als
+definiert. Man kann es auch ein wenig ausführlicher definieren als
 
-$$P(A) = {|A| \over |\Omega| } = {\text{Anzahl Ergebnisse wo A eintritt} \over \text{Anzal aller möglichen Ergebnisse}}$$
+$$P(A) = \frac{|A|}{|\Omega|} = \frac{\text{Anzahl Ergebnisse wo A eintritt}}{\text{Anzal aller möglichen Ergebnisse}}$$
 
+Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/laplace-experiment-1109)
 
 ??? ad-example "Beispiel Laplace-Experiment würfeln"
 	
 	Beim Wurf eines Würfels haben alle 6 Augenzahlen die gleiche Wahrscheinlichkeit somit handelt es sich um ein Laplace-Experiment. 
 	
-	Für jedes Elementarereignis gilt also $p(\omega_i)= 1 \over 6$
+	Für jedes Elementarereignis gilt also $p(\omega_i) = \frac{1}{6}$
 	
 	Für das Ereignis "gerade Augenzahl" also $A = \{2,4,6\}$ ist die Wahrscheinlichkeit somit 
-	$$P(A)=3\over 6 = 1 \over 2 = 50%$$
+	$$P(A)=\frac{3}{6} = \frac{1}{2} = 50%$$
 	
 --- admonition
 
 ## Wahrscheinlichkeitsaxiome von Kolmogoroff
-Wir definieren nun den Begriff Wahrscheinlichkeit ein wenig deutlicher dazu verwenden wir Axiome (Grundsätze). Die Wahrscheinlichkeit ist eine Funktion $P$ welches jedem Ereignis $E \subseteq \Omega$ eine Zahl $P(E) \in [0,1]$ zuorndet.
+Wir definieren nun den Begriff Wahrscheinlichkeit ein wenig genauer, dazu verwenden wir ein paar Axiome (Grundsätze). Die Wahrscheinlichkeit ist eine Funktion $P$ welches jedem Ereignis $E \subseteq \Omega$ eine Zahl $P(E) \in [0,1]$ zuorndet.
 
 $$P: 2^{\Omega} \mapsto [0,1]$$
 
@@ -46,45 +46,49 @@ $$P(\Omega)=1$$
 ### Axiom 3
 Für paarweise sich gegenseitig ausschliessende Ereignisse $A_1,A_2,A_3,...$ z.B. die Elementarereignisse gilt
 
-$$P(A_1\cup A_2 \cup A_3, ...) = P(A_1)+P(A_2)+P(A_3)+ ...$$
+$$P(A_1 \cup A_2 \cup A_3, ...) = P(A_1)+P(A_2)+P(A_3)+ ...$$
 
 auch der sogenannte Additionsatz für sich gegenseitig ausschliessende Ereignisse.
 
 ## Folgerungen aus den Wahrscheinlichkeitsaxiome
 
-Für das unmögliche Ereignis, $\emptyset$ gilt
-
-$$P(\emptyset)=0$$
-
 Für das zu $A$ komplementäre Ereignis $\overline{A}$ gilt
 
 $$P(\overline{A})= 1-P(A)$$
 
+Für das unmögliche Ereignis, $\emptyset$ gilt
+
+$$P(\emptyset)=0$$
+
+weil es das komplementäre Ereignis zum sicheren Ereignis $\Omega$ ist.
+ 
 Für sich 2 gegenseitig ausschliessende Ereignisse $A$ und $B$ gilt
 
 $$P(A \cup B)= P(A) + P(B)$$
 
 ## Additionssatz
-Für sich 2 gegenseitig ausschliessende Ereignisse $A$ und $B$ gilt gilt anhand des 3. Axiom 
+Für sich 2 gegenseitig ausschliessende Ereignisse $A$ und $B$ gilt anhand des 3. Axiom 
 
 $$P(A \cup B)= P(A) + P(B)$$
 
 Somit haben wir die Wahrscheinlichkeit für wenn $A$ oder $B$ eintritt, da sie nicht gleichzeitig eintreten können weil sie sich gegenseitig ausschliessen.
 
-Sind aber $A \cup B \neq \emptyset$ dann gilt der folgende allgemeine Additionssatz
+Sind aber $A \cup B \neq \emptyset$, also schliessen sie sich nicht gegenseitig aus, dann gilt der folgende allgemeine Additionssatz
 
 $$P(A \cup B)= P(A) + P(B) - P(A \cap B)$$
 
 Dieser kann auch für sich gegenseitig ausschliessende Ereignisse verwendet werden da dann $P(A \cap B) = P(\emptyset)= 0$ und wir somit 0 subtrahieren.
 
 ## Bedingte Wahrscheinlichkeit
-Oftmals intressiert und sie die Wahrscheinlichkeit für das eintreten des Ereignisses $B$ unter der **Voraussetzung** oder **Bedingung**, dass $A$ bereits eingetreten ist.
+Oftmals intressiert uns die Wahrscheinlichkeit für das Eintreten des Ereignisses $B$ unter der **Voraussetzung** oder **Bedingung**, dass $A$ bereits eingetreten ist.
 
 Wir nennen diese Wahrscheinlichkeit die **bedingte Wahrscheinlichkeit von B unter (Der Bedingung) A** und definieren sie als 
 
 $$P(B | A)= {P(A \cap B) \over P(A)}$$
 
 wobei $P(A) \neq 0$
+
+Eine gute Video Erklärung dazu gibt es auch [hier](https://studyflix.de/statistik/bedingte-wahrscheinlichkeit-1110)
 
 ??? ad-example "Beispiel bedingte Wahrscheinlichkeit würfeln"
 	
@@ -133,9 +137,9 @@ $$P(A) \cdot P(B|A) = P(B) \cdot P(A|B)$$
 
 
 ## Stochastische unabhängigkeit
-Es kann sein, dass die Wahrscheinlichkeit eines Ereignisses $B$ vom eintreten eines anderen Ereignis $A$ abhängen kann. Dies führte uns zu der bedingten Wahrscheinlichkeit.
+Es kann sein, dass die Wahrscheinlichkeit eines Ereignisses $B$ von einem anderen Ereignis $A$ abhängen kann. Dies führte uns zu der bedingten Wahrscheinlichkeit.
 
-Wenn dies jedoch nicht der Fall ist dann bezeichnen wir solche Ereignisse als **stochastisch unabhängig** und somit gelten
+Wenn dies jedoch nicht der Fall ist, also wenn die Ereignisse nicht von einander abhängen, dann bezeichnen wir solche Ereignisse als **stochastisch unabhängig** und somit gilten dann
 
 $$P(A | B) = P(A) \text{und} P(B | A) = P(B)$$
 

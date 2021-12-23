@@ -46,9 +46,9 @@ Ein **Ereignis** ist eine Zusammenfassung von Elementarereignisse. Anderst gesag
 	
 	Wir haben festgelegt das beim würfeln eines sechseitigen Würfels $\Omega = \{1,2,3,4,5,6\}$ ist. Wir können nun z.B. foglende Teilmenegen konstruieren.
 	
-	- Würfeln einer geraden Zahl $A={2,4,6}$
-	- Würfeln einer durch 3 teilbare Zahl $B={3,6}$
-	- Würfeln einer Zahl grösser als 2 $C={3,4,5,6}$
+	- Würfeln einer geraden Zahl: $A=\{2,4,6\}$
+	- Würfeln einer durch 3 teilbare Zahl: $B=\{3,6\}$
+	- Würfeln einer Zahl grösser als 2: $C=\{3,4,5,6\}$
 	
 --- admonition
 
@@ -75,8 +75,14 @@ Das Kompliment zu $A$ also $A^c$ was aber auch oftmals als $\overline{A}$ geschr
 	Wenn wir beim würfeln sagen, dass wir die Ereignisse "würfeln einer geraden Zahl" und "würfeln einer ungeraden Zahl" haben, also
 	$A=\{2,4,6\}, B=\{1,3,5\}.
 	
-	Wir können nun also sagen $\overline{A}=B$, $\overline{B}=A$, 
-	$A \cup B = \Omega$ und $A \cap B = \emptyset$. Was auch alles Sin macht wenn man es sich überlegt.
+	Wir können nun also sagen 
+	
+	- $\overline{A}=B$
+	- $\overline{B}=A$
+	- $A \cup B = \Omega$
+	- $A \cap B = \emptyset$
+	
+	Was auch alles Sin macht wenn man es sich überlegt.
 	
 --- admonition
 
