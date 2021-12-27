@@ -7,7 +7,7 @@ Bei einer Ergebnismenge $|\Omega|=m$ also mit $m$ gleichmöglichen Elementarerei
 
 $$P(\{\omega_i\}) = p(\omega_i)= \frac{1}{m} \text{ mit }i=1,2,...,m$$
 
-Das heisst die Wahrscheinlickeit für ein Ereignis $A$ ist dann durch die Gleichung
+Das heisst die Wahrscheinlichkeit für ein Ereignis $A$ ist dann durch die Gleichung
 
 $$P(A) = \sum_{\omega_i \in A}{p(\omega_i)} = |A| \cdot \frac{1}{m} = \frac{|A|}{m}$$
 
