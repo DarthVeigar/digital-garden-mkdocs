@@ -143,24 +143,24 @@ In Matlab haben wir die Funktionen:
 --- admonition
 
 ### Poisson-Verteilung
-Die Poisson-Verteilung kommt bei Zufallsvariablen zum Einsatz, welche die Anzahl der Ereignisse einer bestimmten Art in einem Zeit- und/oder Ortsintervall beschreiben die Anzahl entspricht $\lambda$. Diese Ereignisse sind oftmals "seltene" Ereignisse z.B.
+Die Poisson-Verteilung kommt bei Zufallsvariablen zum Einsatz, welche die Anzahl der Ereignisse einer bestimmten Art in einem Zeit- und/oder Ortsintervall beschreiben die Anzahl dieses Ereignisses entspricht $\lambda$. Diese Ereignisse sind oftmals "seltene" Ereignisse z.B.
 
 - $X$ Anzahl Druckfehler auf einer Seite eines Buchs
 - $X$ Anzahl Unfälle an einem Wochenende in einem Skigebiet
 - $X$ Anzahl falsch gewählter Telefon-Nummern an einem Tag
 - $X$ Anzahl Erdbeben in einem Jahr in einer bestimmten Region.
 
-Wir definieren die Poisson-Verteilung wie gefolgt
+Dies sind nur ein paar Beispiele der Poisson-Verteilung, sie ist einer der wichtigsten Verteilungen die wir kennen.
 
-- Wir schreiben also $X \sim Poi(\lambda)$
-- Dichte von $X$: $f(k)={{\lambda^k}\over{k!}} \cdot e^{-\lambda}$
+- Wir schreiben dann $X \sim Poi(\lambda)$
+- Die Dichtefunktion von $X$ ist$f(k)=\frac{\lambda^k}{k!} \cdot e^{-\lambda}$
 - $E(X) = \lambda$
 - $V(X) =\lambda$
 
 In Matlab haben wir die Funktionen:
 
-- Dichte: poisspdf(k,$\lambda$) pdf steht für probability density function
-- Verteilungsfunktion poisscdf(k,$\lambda$) cdf steht für cumalitive distribution function
+- Dichtefunktion: poisspdf(k,$\lambda$) 
+- Verteilungsfunktion poisscdf(k,$\lambda$)
 
 ??? ad-example "Beispiel Poisson-Verteilung"
 	
