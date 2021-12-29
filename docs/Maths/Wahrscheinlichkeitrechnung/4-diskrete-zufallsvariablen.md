@@ -32,6 +32,8 @@ Die Wahrscheinlichkeit bei einer diskreten Zufallsvariable $P(a < X \leq b)$ ist
 
 ![verteilungsFunktion](verteilungsFunktion.png)
 
+mehr dazu findest du [hier](https://studyflix.de/statistik/diskrete-dichte-und-verteilungsfunktion-1115)
+
 ## Erwartungswert
 Der Erwartungwert ist der Wert den wir im Durchschnitt erwarten können und ist definiert als
 
@@ -75,6 +77,8 @@ In Matlab haben wir die Funktionen:
 - Dichtefunktion $binopdf(k,n,p)$ wobei $pdf$ English ist und für "probability density function" steht
 - Verteilungsfunktion $binocdf(k,n,p)$ wobei $cdf$ English ist und für "cumalitive distribution function" steht
 
+mehr dazu findest du [hier](https://studyflix.de/statistik/binomialverteilung-1118)
+
 ??? ad-example "Beispiel Binomialverteilung"
 	
 	Ein Multiple Choice Test besteht aus 12 Fragen mit je 4 möglichen Antworten wovon genau 1 richtig ist. Der Test wird durch Erraten ausgefüllt. Wie gross ist die Wahrscheinlichkeit für mehr als 8 richtige Antworten?
@@ -95,6 +99,8 @@ Die Bernoulli-Verteilung ist eine spezielle Form der Binomialverteilung wobei $n
 - $E(X) = p$
 - $V(X) = p \cdot (1-p)$
 
+mehr dazu findest du [hier](https://studyflix.de/statistik/bernoulliverteilung-1117)
+
 ### Geometrische Verteilung
 Die Geometrische Verteilung der Zufallsvariable $X$ ist die Anzahl der Versuche bis zum ersten Treffer bei der wiederholten unabhängigen Durchführung eines Experiments mit 2 Elementarereignisse, Treffer und kein Treffer wobei $p$ die Wahrscheinlichkeit für ein Treffer ist.
 
@@ -109,6 +115,7 @@ In Matlab haben wir die Funktionen:
 - Dichtefunktion: $geopdf(k-1,p)$ 
 - Verteilungsfunktion $geoocdf(k-1,p)$ 
 
+mehr dazu findest du [hier](https://studyflix.de/statistik/geometrische-verteilung-1120)
 
 ??? ad-example "Beispiel Geometrische Verteilung"
 	
@@ -132,6 +139,8 @@ In Matlab haben wir die Funktionen:
 
 - Dichtefunktion: $hygepdf(k,N,M,n)$
 - Verteilungsfunktion $hygecdf(k,N,M,n)$
+
+mehr dazu findest du [hier](https://www.youtube.com/watch?v=BoPYslAe8sg)
 
 ??? ad-example "Beispiel Hypergeometrische Verteilung"
 	
@@ -161,6 +170,8 @@ In Matlab haben wir die Funktionen:
 
 - Dichtefunktion: poisspdf(k,$\lambda$) 
 - Verteilungsfunktion poisscdf(k,$\lambda$)
+
+mehr dazu findest du [hier](https://studyflix.de/statistik/poissonverteilung-1121)
 
 ??? ad-example "Beispiel Poisson-Verteilung"
 	
