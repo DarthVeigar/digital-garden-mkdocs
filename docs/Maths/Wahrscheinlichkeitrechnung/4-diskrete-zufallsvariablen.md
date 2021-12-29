@@ -115,23 +115,32 @@ In Matlab haben wir die Funktionen:
 	Wir würfeln solange bis eine sechs kommt. Wie hoch ist die Wahrscheinlichkeit, dass dies im zehnten Versuch passiert?
 	
 	$X \sim Geo(1/6)$
-	Mit $P(X = 10) = ({5\over 6})^9 \cdot {1\over 6} = geopdf(9,1/6) \approx 3.2$%
+	Mit $P(X = 10) = (\frac{5}{6})^9 \cdot \frac{1}{6} = geopdf(9,1/6) \approx 3.2$%
 	
 --- admonition
 
 ### Hypergeometrische Verteilung
-Die Verteilung der Zufallsvariable $X$, die beim $n$-maligen Ziehen ohne Zurücklegen aus einer Urne mit $N$ Kugeln, von denen $M$ eine bestimmte Eigenschaft haben und wo die Anzahl der gezogenen Kugeln mit dieser Eigenschaft zählt heisst hypergeometrsiche Verteilung.
+Die Hypergeometrische Verteilung der Zufallsvariable $X$ ist die Verteilung, die beim $n$-maligen Ziehen ohne Zurücklegen und ohne Reihenfolge aus einer Urne mit $N$ Kugeln, von denen $M$ eine spezielle Eigenschaft haben und wo die Anzahl der gezogenen Kugeln mit dieser speziellen Eigenschaft gezählt werden.
 
-- Wir schreiben also $X \sim Hyp(N,M,n)$
-- Dichte von $X$: $f(k)={{\binom{M}{k} \cdot \binom{N-M}{n-k}}\over \binom{N}{n}}$ wobei $N$ die Gesamtanzahl der Kugeln ist, $M$ die Anzahl mit der Eingschaft $y$, $n$ Umfang der Stichprobe also Anzahl der entnohmen Kugeln und $k$ die Anzahl angestrebte Kugeln mit Eigenschaft $y$
-- $E(X) = n \cdot {M \over N}$
-- $V(X) = n \cdot {M \over N} \cdot (1 - {M \over N}) \cdot {{N-n}\over{N-1}}$
+- Wir schreiben dann $X \sim Hyp(N,M,n)$
+- Die Dichtefunktion von $X$ ist $f(k)=\binom{M}{k} \cdot \frac{\binom{N-M}{n-k}}{ \binom{N}{n}}$ wobei $N$ die Gesamtanzahl der Kugeln ist, $M$ die Anzahl mit der speziellen Eigenschaft. $n$ ist dann der Umfang der Stichprobe also die Anzahl der entnommenen Kugeln und $k$ die Anzahl angestrebte Kugeln mit der speziellen Eigenschaft.
+- $E(X) = n \cdot \frac{M}{N}$
+- $V(X) = n \cdot \frac{M}{N} \cdot (1 - \frac{M}{N}) \cdot \frac{N-n}{N-1}$
 
 
 In Matlab haben wir die Funktionen:
 
-- Dichte: $hygepdf(k,N,M,n)$ pdf steht für probability density function
-- Verteilungsfunktion $hygecdf(k,N,M,n)$ cdf steht für cumalitive distribution function
+- Dichtefunktion: $hygepdf(k,N,M,n)$
+- Verteilungsfunktion $hygecdf(k,N,M,n)$
+
+??? ad-example "Beispiel Hypergeometrische Verteilung"
+	
+	Das perfekte Beiepiel dafür ist Lotto, wobei wir 49 nummerierte Kugeln haben, 6 davon werden gezogen, welche in diesem Falle unsere spezielle Kugeln sind. Wir dürfen 6 Zahlen aufschreiben, also sind das unsere Kugeln die wir herausnehmen ohne zurücklegen oder die Reihenfolge zu beachten. Was ist nun die Wahrscheinlichkeit das wir 4 von den 6 richtig haben?
+	
+	$X \sim Hyp(49,6,6)$
+	$hygepdf(4,49,6,6) = \frac{645}{665896} \approx 0.09686$%
+	
+--- admonition
 
 ### Poisson-Verteilung
 Die Poisson-Verteilung kommt bei Zufallsvariablen zum Einsatz, welche die Anzahl der Ereignisse einer bestimmten Art in einem Zeit- und/oder Ortsintervall beschreiben die Anzahl entspricht $\lambda$. Diese Ereignisse sind oftmals "seltene" Ereignisse z.B.
