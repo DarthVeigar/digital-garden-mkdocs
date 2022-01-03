@@ -73,17 +73,63 @@ Wir definieren die komplexe Zahl $z$ wie gefolgt
 
 $$z=a+bi \text{ mit } a,b \in \mathbb{R}$$
 
-wir bezeichnen $a$ als Realteil und $bi$ als Imaginärteil. Die Menge der komplexen Zahlen wird wie gefolgt definiert
+wir bezeichnen $a$ als Realteil und $b$ als Imaginärteil. Die Menge der komplexen Zahlen wird wie gefolgt definiert
 
 $$\mathbb{C}=\{z|z=a+bi \text{ mit } a,b \in \mathbb{R}\}$$
 
 Die Menge der komplexen Zahlen enthält immernoch die Menge der reelen Zahlen. Dies ist einfach zu sehen, da sich jede reele Zahl $r$ als komplexe Zahl $z = r + 0i$ schreiben lässt somit ist $\mathbb{R} \subset \mathbb{C}$
 
 ### Gleichheit von Komplexe Zahlen
+Zwei komplexe Zahlen $z_1 = a + bi$ und $z_2 = c + bi$ mit $a, b, c, d \in \mathbb{R}$ sind genau dann gleich, wenn ihre Real- und Imaginärteile übereinstimmen.
+
+$$a+bi=c+di \iff a=c \land b=d$$
 
 ### Komplexe Zahlen addieren und subtrahieren
+Beginnen wir mal mit der Addition und betrachten wir alle Variablen als reele Zahlen.
+
+$$s=z_1 + z_2 = (a+bi) + (c+di)=(a+c)+i(b+d)$$
+
+Wir können also definieren, dass wir zwei komplexe Zahlen addieren/subtrahieren, indem wir ihre Real- und Imaginärteile addieren/subtrahieren.
+
+$$(a+bi)\pm (c+di)=(a \pm c) + i(c\pm d)$$
+
+??? ad-example "Beispiel komplexe Zahlen addieren/subtrahieren"
+
+	$$\begin{align*}
+	(1+2i) + (4+5i) &= (1+4) + i(2+5) = 5 + 7i \\
+	(1-2i) + (-4 + 5i) &= (1-4)+i(-2+5)=-3 + 3i \\
+	(1+2i)-(4+5i) &= (1-4) + i(2-5) = -3 -3i
+	\end{align*}$$
+
+--- admonition
 
 ### Komplexe Zahlen multiplizieren
+Bei der Multiplikation gehen wir genau gleich vor
+
+$$
+\begin{align*}
+	z_1 \cdot z_2 &= (a + bi)(c+di)= ac + adi + bci +i^2bd
+	(\text{weil } i^2=-1) &= ac + adi + bci -bd
+	&= (ac - bd) + i(ad + bc)
+\end{align*}
+$$
+
+so können wir die Multiplikation von zwei komplexe Zahlen wie gefolgt definieren
+
+$$(a+bi)(c+di)=(ac-bd) + i(ad+bc)$$
+
+??? ad-example "Beispiel komplexe Zahlen multiplizieren"
+
+	$$\begin{align*}
+	(1 + 2i)(3 − 4i)&=((1 \cdot 3)−(2 \cdot (−4)))+i((1 \cdot (−4))+(2 \cdot 3))
+	&= 11 + 2i
+	(7 + 0i)(−8 + 0i)&=((7 \cdot(−8)) − (0 \cdot 0)) + i((7 \cdot 0) + (0 \cdot (−8)))
+	&= −56 + 0i
+	(a + ib)(a − ib) &= a^2 − i^2b^2 + i(a \cdot(−b) + ab) 
+	&= a^2 + b^2
+	\end{align*}$$
+
+--- admonition
 
 ### Komplexe Zahlen potenzieren
 
