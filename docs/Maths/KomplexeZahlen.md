@@ -73,11 +73,13 @@ Wir definieren die komplexe Zahl $z$ wie gefolgt
 
 $$z=a+bi \text{ mit } a,b \in \mathbb{R}$$
 
-wir bezeichnen $a$ als Realteil und $b$ als Imaginärteil. Die Menge der komplexen Zahlen wird wie gefolgt definiert
+wir bezeichnen $a$ als Realteil und $b$ als Imaginärteil. Oftamls wird diese Schreibform als kartesische Form oder algebraische Form. Die Menge der komplexen Zahlen wird wie gefolgt definiert
 
 $$\mathbb{C}=\{z|z=a+bi \text{ mit } a,b \in \mathbb{R}\}$$
 
 Die Menge der komplexen Zahlen enthält immernoch die Menge der reelen Zahlen. Dies ist einfach zu sehen, da sich jede reele Zahl $r$ als komplexe Zahl $z = r + 0i$ schreiben lässt somit ist $\mathbb{R} \subset \mathbb{C}$
+
+Eine gute Zusammefassung zu komplexen Zahlen und ihre Operationen findets du [hier](https://www.youtube.com/watch?v=zB2VwWzpYx4)
 
 ### Gleichheit von Komplexe Zahlen
 Zwei komplexe Zahlen $z_1 = a + bi$ und $z_2 = c + bi$ mit $a, b, c, d \in \mathbb{R}$ sind genau dann gleich, wenn ihre Real- und Imaginärteile übereinstimmen.
@@ -132,14 +134,53 @@ $$(a+bi)(c+di)=(ac-bd) + i(ad+bc)$$
 --- admonition
 
 ### Komplexe Zahlen potenzieren
+Weil wir schon wissen wir wir komplexe Zahlen multiplizieren können, können wir sie auch potenzieren mit der allgemeinen binomische Formel
+
+$$(a +bi)^n = \sum_{k=0}^{n}{\binom{n}{k} a^{n-k}(bi)^k}$$
+
+??? ad-example "Beispiel komplexe Zahlen multiplizieren"
+
+	$$\begin{align*}
+	(1+2i)^5 &= \sum_{k=0}^{5}{\binom{5}{k}1^{5-k}(2i)^k} \\
+	&= 1+5(2i)+10(2i)^2+10(2i)^3+5(2i)^4+(2i)^5
+	\text{ersetzen mit potenzwerte} &= 1+10i-40-80i+80+32i
+	&= 41 -38i
+	\end{align*}$$
+
+--- admonition
 
 ### Komplexe Konjugation
+Zwei komplexe Zahlen die sich nur im Vorzeichen im Imaginärenteil unterscheiden, nennt man konjugiert komplex. Wir schrieben dies wie gefolgt
+
+$$
+\begin{align*}
+	z = (a + bi) \\
+	z \text{ komplex konjugiert} = \overline{z} = (a-bi)
+\end{align*}
+$$
 
 ### Komplexe Zahlen dividieren
+Bei der Division haben wir einen imaginären Teil im Nenner, dies wollen wir aber nicht. dank dem 3-ten Binom lässt sich jedoch der Nenner reel machen. Damit wir im Nenner ein 3-tes Binom haben erweitern wir den Bruch im Nenner und Zähler mit dem Nenner komplex konjugiert.
+
+$$
+\begin{align*}
+	\frac{z_1}{z_2}&=\frac{z_1\overline{z_2}}{z_2\overline{z_2}} \\
+	\text{Als Erweiterung}&=\frac{a+bi}{c+di} = \frac{a+bi}{c+di}\frac{c-di}{c-di}=\frac{(ac+bd)+i(bc-ad)}{c^2+d^2} \\
+	\text{Als Formel}&= \frac{ac+bd}{c^2+d^2} +i \frac{bc-ad}{c^2+d^2}
+\end{align*}
+$$
+
+??? ad-example "Beispiel komplexe Zahlen dividieren"
+
+	Als Formel:
+
+	Als Erweiterung:
+
+--- admonition
 
 ## Gauss'sche Zahlenebene
 
-### Komplexe Zahlen im Kartesischem Koordinatensystem
+### Komplexe Zahlen in Kartesischer Form
 
 ### Komplexe Zahlen im Polarkoordinatensystem
 
