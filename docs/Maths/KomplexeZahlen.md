@@ -69,6 +69,15 @@ somit könnn wir z.B für $i^{69}=i^{1+68}=i^{1+4\cdot17}=i$
 --- admonition
 
 ## Komplexe Zahlen
+Wir definieren die komplexe Zahl $z$ wie gefolgt
+
+$$z=a+bi \text{ mit } a,b \in \mathbb{R}$$
+
+wir bezeichnen $a$ als Realteil und $bi$ als Imaginärteil. Die Menge der komplexen Zahlen wird wie gefolgt definiert
+
+$$\mathbb{C}=\{z|z=a+bi \text{ mit } a,b \in \mathbb{R}\}$$
+
+Die Menge der komplexen Zahlen enthält immernoch die Menge der reelen Zahlen. Dies ist einfach zu sehen, da sich jede reele Zahl $r$ als komplexe Zahl $z = r + 0i$ schreiben lässt somit ist $\mathbb{R} \subset \mathbb{C}$
 
 ### Gleichheit von Komplexe Zahlen
 
