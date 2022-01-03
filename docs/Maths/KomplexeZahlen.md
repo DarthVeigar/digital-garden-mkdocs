@@ -121,12 +121,12 @@ $$(a+bi)(c+di)=(ac-bd) + i(ad+bc)$$
 ??? ad-example "Beispiel komplexe Zahlen multiplizieren"
 
 	$$\begin{align*}
-	(1 + 2i)(3 − 4i)&=((1 \cdot 3)−(2 \cdot (−4)))+i((1 \cdot (−4))+(2 \cdot 3))
-	&= 11 + 2i
-	(7 + 0i)(−8 + 0i)&=((7 \cdot(−8)) − (0 \cdot 0)) + i((7 \cdot 0) + (0 \cdot (−8)))
-	&= −56 + 0i
-	(a + ib)(a − ib) &= a^2 − i^2b^2 + i(a \cdot(−b) + ab) 
-	&= a^2 + b^2
+	(1 + 2i)(3 − 4i)&=((1 \cdot 3)−(2 \cdot (−4)))+i((1 \cdot (−4))+(2 \cdot 3)) \\
+	&= 11 + 2i \\
+	(7 + 0i)(−8 + 0i)&=((7 \cdot(−8)) − (0 \cdot 0)) + i((7 \cdot 0) + (0 \cdot (−8))) \\
+	&= −56 + 0i \\
+	(a + ib)(a − ib) &= a^2 − i^2b^2 + i(a \cdot(−b) + ab) \\
+	&= a^2 + b^2 \\
 	\end{align*}$$
 
 --- admonition
