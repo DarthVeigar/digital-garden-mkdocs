@@ -9,7 +9,7 @@ Es seien $X,Y$ Zufallsvariablen und $a,c \in \mathbb{R}$ dann gilt
 - $V(X+c) = V(X)$
 - $V(aX)=a^2V(X)$
 
-??? ad-example "Beispiel Erwartungswert Summieren"
+??? ad-example "Beispiel Erwartungswerte Summieren"
 	
 	Wir werfen eine Münze, solange bis zum ersten Mal Kopf, dann würfeln wir Solange, bis eine 6 kommt.
 	
@@ -62,7 +62,7 @@ $$X\sim Bin(n_1,p), Y \sim Bin(n_2,p) = X+Y \sim Bin(n_1+n_2,p)$$
 
 #### Stetige Zufallsvariablen
 
-$$f_{X+Y}(z)=\int_{x_i=-\infty}^{\infty}{f_X(x_i) \cdot f_y(z-x_i dx}$$
+$$f_{X+Y}(z)=\int_{x_i=-\infty}^{\infty}{f_X(x_i) \cdot f_y(z-x_i) dx}$$
 
 ##### Additionstheorem Normalverteilung
 
