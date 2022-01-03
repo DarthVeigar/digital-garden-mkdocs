@@ -47,21 +47,23 @@ somit könnn wir z.B für $i^{69}=i^{1+68}=i^{1+4\cdot17}=i$
 ??? ad-example "Beispiel Gleichungen mit komplexe Zahlen lösen 1"
 
 	$$\begin{align*}
-	x^2 + 4 = 0
-	x^2 = -4
-	x_{1,2}=\pm \sqrt{-4} = \pm \sqrt{4} \sqrt{-1} = \pm 2i
+	x^2 + 4 = 0 \\
+	x^2 = -4 \\
+	x_{1,2}=\pm \sqrt{-4} = \pm \sqrt{4} \sqrt{-1} = \pm 2i \\
 	\end{align*}$$
 
 --- admonition
 
-??? ad-example "Beispiel Gleichungen mit komplexe Zahlen lösen 1"
+??? ad-example "Beispiel Gleichungen mit komplexe Zahlen lösen 2"
 
 	$$\begin{align*}
-	x^2 + x + 1 = 0
-	(x+\frac{1}{2})(x+\frac{1}{2}) + \frac{3}{4} = 0
-	(x + \frac{1}{2})^2 = -\frac{3}{4}
-	x + \frac{1}{2} = \pm \sqrt{-\frac{3}{4}}
-	x_{1,2}=-\frac{1}{2} \pm \sqrt{\frac{3}{4}}
+	x^2 + x + 1 = 0 \\
+	(x+\frac{1}{2})(x+\frac{1}{2}) + \frac{3}{4} = 0 \\
+	(x + \frac{1}{2})^2 = -\frac{3}{4} \\
+	x + \frac{1}{2} = \pm \sqrt{-\frac{3}{4}} \\
+	x = -\frac{1}{2} \pm \sqrt{-\frac{3}{4}} \\
+	x = -\frac{1}{2} \pm \sqrt{\frac{3}{4}}\sqrt{-1}
+	x_{1,2} = -\frac{1}{2} \pm \frac{\sqrt{3}}{2}i
 	\end{align*}$$
 
 --- admonition
