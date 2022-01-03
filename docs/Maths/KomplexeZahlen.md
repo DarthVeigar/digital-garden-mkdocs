@@ -44,26 +44,24 @@ $$i^{k+4n}=i^k, \forall k,n \in \mathbb{Z}$$
 
 somit könnn wir z.B für $i^{69}=i^{1+68}=i^{1+4\cdot17}=i$
 
-??? ad-example "Beispiel komplexe Zahlen mit Potenzen vereinfachen 1"
+??? ad-example "Beispiel Gleichungen mit komplexe Zahlen lösen 1"
 
 	$$\begin{align*}
-	i   &= \sqrt{-1} \\
-	i^2 &= (\sqrt{-1})^2 =-1 \\
-	i^3 &= i^2i=(-1)i = -i \\
-	i^4 &= i^2i^2 = (-1)(-1)=1 \\
-	i^5 &= i^4i=i
+	x^2 + 4 = 0
+	x^2 = -4
+	x_{1,2}=\pm \sqrt{-4} = \pm \sqrt{4} \sqrt{-1} = \pm 2i
 	\end{align*}$$
 
 --- admonition
 
-??? ad-example "Beispiel komplexe Zahlen mit Potenzen vereinfachen 2"
+??? ad-example "Beispiel Gleichungen mit komplexe Zahlen lösen 1"
 
 	$$\begin{align*}
-	i   &= \sqrt{-1} \\
-	i^2 &= (\sqrt{-1})^2 =-1 \\
-	i^3 &= i^2i=(-1)i = -i \\
-	i^4 &= i^2i^2 = (-1)(-1)=1 \\
-	i^5 &= i^4i=i
+	x^2 + x + 1 = 0
+	(x+\frac{1}{2})(x+\frac{1}{2}) + \frac{3}{4} = 0
+	(x + \frac{1}{2})^2 = -\frac{3}{4}
+	x + \frac{1}{2} = \pm \sqrt{-\frac{3}{4}}
+	x_{1,2}=-\frac{1}{2} \pm \sqrt{\frac{3}{4}}
 	\end{align*}$$
 
 --- admonition
