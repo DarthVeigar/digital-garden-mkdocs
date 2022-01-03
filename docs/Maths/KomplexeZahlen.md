@@ -73,7 +73,7 @@ Wir definieren die komplexe Zahl $z$ wie gefolgt
 
 $$z=a+bi \text{ mit } a,b \in \mathbb{R}$$
 
-wir bezeichnen $a$ als Realteil und $b$ als Imaginärteil. Oftamls wird diese Schreibform als kartesische Form oder algebraische Form. Die Menge der komplexen Zahlen wird wie gefolgt definiert
+wir bezeichnen $a$ als Realteil und $b$ als Imaginärteil. Oftamls wird diese Schreibform als kartesische Form, arithmetische Form oder algebraische Form. Die Menge der komplexen Zahlen wird wie gefolgt definiert
 
 $$\mathbb{C}=\{z|z=a+bi \text{ mit } a,b \in \mathbb{R}\}$$
 
@@ -150,7 +150,7 @@ $$(a +bi)^n = \sum_{k=0}^{n}{\binom{n}{k} a^{n-k}(bi)^k}$$
 --- admonition
 
 ### Komplexe Konjugation
-Zwei komplexe Zahlen die sich nur im Vorzeichen im Imaginärenteil unterscheiden, nennt man konjugiert komplex. Wir schrieben dies wie gefolgt
+Zwei komplexe Zahlen die sich nur im Vorzeichen im Imaginärteil unterscheiden, nennt man konjugiert komplex. Wir schrieben dies wie gefolgt
 
 $$
 \begin{align*}
@@ -171,10 +171,13 @@ $$
 $$
 
 ??? ad-example "Beispiel komplexe Zahlen dividieren"
+	Wir wollen $\frac{1+2i}{3-4i}$ berechnen
 
-	Als Formel:
-
-	Als Erweiterung:
+	$$\begin{align*}
+		\frac{1+2i}{3-4i &= \frac{(1\cdot 3 +2\cdot (-4))+i(2\cdot 3 - 1
+		\cdot (-4))}{3^2+(-4)^2} \\
+		&= \frac{-5 + i(10)}{25} = -\frac{1}{5} + i \frac{2}{5}
+		\end{align*}$$
 
 --- admonition
 
