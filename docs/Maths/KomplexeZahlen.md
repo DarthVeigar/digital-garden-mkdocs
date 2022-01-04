@@ -79,7 +79,7 @@ $$\mathbb{C}=\{z|z=a+bi \text{ mit } a,b \in \mathbb{R}\}$$
 
 Die Menge der komplexen Zahlen enthält immer noch die Menge der reelen Zahlen. Dies ist einfach zu sehen, da sich jede reele Zahl $r$ als komplexe Zahl $z = r + 0i$ schreiben lässt somit ist $\mathbb{R} \subset \mathbb{C}$
 
-Eine gute Zusammenfassung zu komplexen Zahlen und ihre Operationen findets du [hier](https://www.youtube.com/watch?v=zB2VwWzpYx4)
+Eine gute Zusammenfassung zu komplexen Zahlen und ihre Operationen findets du [hier](https://www.youtube.com/watch?v=zB2VwWzpYx4) und [hier](https://www.youtube.com/watch?v=TSeC_2D8xNs&t=12s)
 
 ### Gleichheit von Komplexe Zahlen
 Zwei komplexe Zahlen $z_1 = a + bi$ und $z_2 = c + bi$ mit $a, b, c, d \in \mathbb{R}$ sind genau dann gleich, wenn ihre Real- und Imaginärteile übereinstimmen.
@@ -217,3 +217,93 @@ Koordinatensystem sein. Wir können auch polare Koordinaten verwenden, wir müss
 ![komplexeZahlenebenePolar](komplexeZahlenebenePolar.jpg)
 
 ### Goniometrische Darstellung
+Aus der Umrechnung von kartesische Koordinaten zu polare Koordinaten sehen wir, dass wir jede komplexe Zahl auch eindeutig schreiben können als
+
+$$z=r(\cos(\varphi) + i \sin(\varphi)) = r \text{ cis}(\varphi)$$
+
+wobei $r=|z| \in \mathbb{R}_0^+$ und $\varphi=\arg(z) \in [0,2\pi)$. Dies nennen wir die goniometrsiche Form.
+
+??? ad-example "Beispiel Goniometrische Darstellung einer komplexen Zahlen"
+
+	$$\begin{align*}
+	z &= 1 + \sqrt{3}i \\
+	&\Rightarrow r=|z|=2, \varphi=\arg(z)=\frac{\pi}{3} \\
+	&\Rightarrow z=2(\cos(\frac{\pi}{3})+i \sin(\frac{\pi}{3})) = 2 \text{cis}(\frac{\pi}{3})
+	\end{align*}$$
+
+--- admonition
+
+## Rechenoperationen in der Gauss’schen Zahlenebene
+Schauen wir uns nun an wie die oben schon definierten Rechenoperationen von komplexen Zahlen auf der Gauss'schen Zahlenebene aussehen und ob wir sie vielleicht verbessern können.
+
+### Komplexe Konjugation und Negation
+Schauen wir uns zuerst einmal die Komplexe Konjugation und Negation an.
+![komplexeKonjugation](komplexeKonjugation.png)
+
+Wir sehen, dass die komplexe Konjugation eine Spiegelung an der x-Achse bewirkt. Wir sehen auch, dass eine negation eine Spiegelung an der y-Achse bewirkt.
+
+### Addieren/subtrahieren
+Die Addition/Subtraktion von zwei komplexen Zahlen lässt sich wie die Addition zweier Vektoren interpretieren. Achtung sie sind aber nicht Vektoren sondern Zeiger!
+![komplexeZahlenAddieren](komplexeZahlenAddieren.png)
+![komplexeZahlenSubtrahieren](komplexeZahlenAddierenSubtrahieren.jpg)
+
+Die Berechnung der Summe ist immer am einfachsten in der arithmetische Form die goniometrische Form eignet sich nicht dafür.
+
+### Multiplizieren
+Wenn wir mit in der goniometrischer Darstellungsform eine Multiplikation probieren können wir auf folgendes stossen mit ein wenig komplizierter Auflösungen
+
+$$
+\begin{align*}
+	z_1 \cdot z_2 &= (r_1(\cos(\varphi_1) + i \sin(\varphi_1)))(r_2(\cos (\varphi_2) + i \sin (\varphi_2))) \\
+	&= r_1 \cdot r_2(\cos(\varphi_1)\cos(\varphi_2)−\sin(\varphi_1)\sin (\varphi_22)) \\
+	&\hspace{1cm} + i(\cos(\varphi_1)\sin(\varphi_2)+\sin(\varphi_1)\cos (\varphi_2)) \\
+	&= r_1 \cdot r_2(\cos(\varphi_1 + \varphi_2) + i \sin(\varphi_1 + \varphi_2)) \\
+	&= r_1 \cdot r_2 \text{cis}(\varphi_1 + \varphi_2)
+\end{align*}
+$$
+
+Wir können als mit der goniometrischer Darstellungsform viel einfacher und schneller multiplizieren wenn wir die folgender Formel verwenden
+
+$$z_1 \cdot z_2 = (r_1 \text{cis}(\varphi_1))(r_2 \text{cis}(\varphi_2))=r_1r_2\text{cis}(\varphi_1 + \varphi_2)$$
+
+Wird die komplexe Zahl $z_1 = a + ib = r \text{cis}(\varphi)$ als Zeiger in der
+Gauss’schen Zahlenebene interpretiert, so bewirkt die Multiplikation von $z_1$ mit der
+komplexen Zahl $z_2 = s \text{ cis} (\alpha)$ eine Drehstreckung des Zeigers $z_1$. Der Zeiger wird dabei um den Faktor $s$ gestreckt und um den Winkel $\alpha$ (im gegenuhrzeigersinn) gedreht!
+
+![komplexeZahlenMutiplikation](komplexeZahlenMutiplikation.png)
+
+???+ ad-example "Interessante Beispiele bei der Multiplikation"
+
+	Das Produkt der beiden komplexen Zahlen $z_1 = a + bi = r \text{cis}(\varphi)$ und $z_2 = \overline{z_1} = a − bi = r cis (−\varphi)$ ergibt
+
+	$$z_1z_2 =r \text{cis}(\varphi) \cdot r \text{cis}(−\varphi)= r\cdot r \text{cis}(\varphi − \varphi) = r^2 \text{cis}(0) = r^2$$
+
+	Das Produkt der beiden komplexen Zahlen $z_1 = a + bi = r \text{cis}(\varphi)$ und $z_2 = 1 \text{cis}(\alpha)$ ergibt
+
+	$$z1_z2 = r \text{cis}(\varphi) 1 \cdot \text{cis}(\alpha) = r \text{cis}(\varphi + \alpha)$$
+
+	Was auf der Gauss’schen Zahlenebene nur eine Drehung des Zeigers bewirkt.
+--- admonition
+
+### Division
+Wenn wir mit in der goniometrischer Darstellungsform eine Division probieren so sehen wir, dass es sehr viel einfacher und kürzer ist als in der algebraischen Form.
+
+$$\frac{z_1}{z_2}=\frac{r_1 \text{cis}(\varphi_1)}{r_2 \text{cis}(\varphi_2)}=\frac{r_1}{r_2} \text{cis}(\varphi_1 - \varphi_2)$$
+
+Der Betrag der Division ist also gleich der Division der Beträge und das Argument der Division entspricht der Differenz der Argumente.
+
+![komplexeZahlenDividieren](komplexeZahlenDividieren.png)
+
+### Sätze von Moivre
+
+#### Satz von Moivre 1, potenzieren
+
+#### Satz von Moivre 2, radizieren (wurzelziehen)
+
+## Exponentialform
+
+### Euler'sche Formel
+
+### Logarithmieren
+
+## Übersicht Berechnungen in verschiedenen Darstellungsformen
