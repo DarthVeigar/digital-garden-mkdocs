@@ -328,7 +328,7 @@ wobei $k=0,1,...n-1$
 
 mehr dazu findest du [hier](https://www.youtube.com/watch?v=BKdqTn2iO4s)
 
-???+ ad-example "Beispiel komplexe Zahlen radizieren"
+??? ad-example "Beispiel komplexe Zahlen radizieren"
 
 	$$\begin{align*}
 	z^2 &= i = 0 + 1i = 1 \text{ cis}(\frac{\pi}{2}) \iff z=\sqrt{i} =
@@ -353,5 +353,40 @@ Somit können wir dann komplexe Zahlen darstellen
 $$z=re^{i\varphi}$$
 
 ### Logarithmieren
+Mit der exponentialform können wir nun logarithmieren. 
 
-## Übersicht Berechnungen in verschiedenen Darstellungsformen
+Wenn $z=-5+5i=5\sqrt{2}\text{ cis}(\frac{3\pi}{4})=5\sqrt{2}e^{i\frac{3\pi}{4}}$. Dann wollen wir folgendes ausrechnen
+
+$$
+\begin{align*}
+	\ln(z)&=\ln(5\sqrt{2}e^{i\frac{3\pi}{4}}) \\
+	&= \ln(5\sqrt{2})+\ln(e^{i\frac{3\pi}{4}}) \\
+	&= \ln(5\sqrt{2})+i\frac{3\pi}{4}
+\end{align*}
+$$
+
+Wir sehen, dass Der Logarithmus einer komplexen Zahl $z \neq 0$   ist wieder eine
+komplexe Zahl. Dabei ist der Realteil des Resultats gleich dem Logarithmus des Betrags und der Imaginärteil gleich dem Exponenten (plus ein ganzzahliges Vielfaches von 2$\pi$ wegen der Periodizität).
+
+$$\ln(z)=\ln(re^{i\varphi})=\ln(r)+i\varphi$$
+
+???+ ad-example "Beispiel logarithmieren mit Basiswechsel"
+
+	Wir wollen $\log_2(\sqrt{2}-\sqrt{2}i)$ berechnen dafür verwandeln wir wieder die Zahl zuerst in die Exponentialform $\sqrt{2}-\sqrt{2}i=2e^{i\frac{7\pi}{4}}$
+
+	$$\log_2(2e^{i\frac{7\pi}{4}})=\frac{\ln(2e^{i\frac{7\pi}{4}})}{\ln(2)}=1+i\frac{\frac{7\pi}{4}}{ln(2)}$$
+	
+--- admonition
+
+???+ ad-example "Beispiel negative Zahlen logarithmieren"
+
+	Wir wollen $\ln(-1)$ berechnen, mit reelen Zahlen ist es nicht möglich aber vielleicht ist es mit komplexen Zahlen möglich. Dafür müssen wir die Zahl zuerst in die Exponentialform umwandeln $-1=-1+0i=e^{i\pi}$
+
+	$$\ln(-1)=\ln(e^{i\pi}) = i\pi$$
+	
+--- admonition
+
+### Komplexe Zahlen im Exponenten
+
+## Übersicht rechnen mit komplexen Zahlen
+
