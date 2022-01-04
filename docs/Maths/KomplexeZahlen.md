@@ -185,6 +185,12 @@ Der Betrag einer komplexen Zahl $z = a + bi \in \mathbb{C}$ entspricht der Entfe
 
 $$|z|=|a+bi|=\sqrt{a^2+b^2}$$
 
+??? ad-example "Beispiel Betrag einer komplexen Zahlen"
+
+	$$|1-2i|=\sqrt{1^2+(-2)^2}=\sqrt{1+4}=\sqrt{5}$$
+
+--- admonition
+
 ### Argument einer komplexen Zahl
 Das Argument, Winkel oder Phasenwinkel einer komplexen Zahl $z = a + bi \in \mathbb{C}$ entspricht dem Winkel gegenüber der x-Achse. Wir definieren das Argument $\arg(z)$ wie gefolgt
 
@@ -198,10 +204,16 @@ $$\arg(z)=\arg(a+bi)=
      \end{cases}
 $$
 
+??? ad-example "Beispiel Argument einer komplexen Zahlen"
+
+	$$\arg(1-2i)=\arctan(\frac{-2}{1}) = -1.1071rad = -1.1071rad \cdot \frac{180}{/pi} = \ang{-63.4321575} $$
+
+--- admonition
+
 ### Komplexe Zahlen im Polarkoordinatensystem
 Punkte in einem Koordinatensystem müssen nicht unbedingt im kartesischen
 Koordinatensystem sein. Wir können auch polare Koordinaten verwenden, wir müssen es dann nur Umwandeln. Dafür verwenden wir Betrag: $r=|z|$ und Argument: $\varphi=\arg(z)$ der komplexen Zahl.
 
 ![komplexeZahlenebenePolar](komplexeZahlenebenePolar.jpg)
 
-## Goniometrische Darstellung
+### Goniometrische Darstellung
