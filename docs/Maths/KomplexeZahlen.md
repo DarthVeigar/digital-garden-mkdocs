@@ -228,7 +228,7 @@ wobei $r=|z| \in \mathbb{R}_0^+$ und $\varphi=\arg(z) \in [0,2\pi)$. Dies nennen
 	$$\begin{align*}
 	z &= 1 + \sqrt{3}i \\
 	&\Rightarrow r=|z|=2, \varphi=\arg(z)=\frac{\pi}{3} \\
-	&\Rightarrow z=2(\cos(\frac{\pi}{3})+i \sin(\frac{\pi}{3})) = 2 \text{cis}(\frac{\pi}{3})
+	&\Rightarrow z=2(\cos(\frac{\pi}{3})+i \sin(\frac{\pi}{3})) = 2 \text{ cis}(\frac{\pi}{3})
 	\end{align*}$$
 
 --- admonition
@@ -266,7 +266,7 @@ Wir können als mit der goniometrischer Darstellungsform viel einfacher und schn
 
 $$z_1 \cdot z_2 = (r_1 \text{cis}(\varphi_1))(r_2 \text{cis}(\varphi_2))=r_1r_2\text{cis}(\varphi_1 + \varphi_2)$$
 
-Wird die komplexe Zahl $z_1 = a + ib = r \text{cis}(\varphi)$ als Zeiger in der
+Wird die komplexe Zahl $z_1 = a + ib = r \text{ cis}(\varphi)$ als Zeiger in der
 Gauss’schen Zahlenebene interpretiert, so bewirkt die Multiplikation von $z_1$ mit der
 komplexen Zahl $z_2 = s \text{ cis} (\alpha)$ eine Drehstreckung des Zeigers $z_1$. Der Zeiger wird dabei um den Faktor $s$ gestreckt und um den Winkel $\alpha$ (im gegenuhrzeigersinn) gedreht!
 
@@ -276,11 +276,11 @@ komplexen Zahl $z_2 = s \text{ cis} (\alpha)$ eine Drehstreckung des Zeigers $z_
 
 	Das Produkt der beiden komplexen Zahlen $z_1 = a + bi = r \text{cis}(\varphi)$ und $z_2 = \overline{z_1} = a − bi = r cis (−\varphi)$ ergibt
 
-	$$z_1z_2 =r \text{cis}(\varphi) \cdot r \text{cis}(−\varphi)= r\cdot r \text{cis}(\varphi − \varphi) = r^2 \text{cis}(0) = r^2$$
+	$$z_1z_2 =r \text{ cis}(\varphi) \cdot r \text{ cis}(−\varphi)= r\cdot r \text{ cis}(\varphi − \varphi) = r^2 \text{ cis}(0) = r^2$$
 
 	Das Produkt der beiden komplexen Zahlen $z_1 = a + bi = r \text{cis}(\varphi)$ und $z_2 = 1 \text{cis}(\alpha)$ ergibt
 
-	$$z1_z2 = r \text{cis}(\varphi) 1 \cdot \text{cis}(\alpha) = r \text{cis}(\varphi + \alpha)$$
+	$$z1_z2 = r \text{ cis}(\varphi) 1 \cdot \text{ cis}(\alpha) = r \text{ cis}(\varphi + \alpha)$$
 
 	Was auf der Gauss’schen Zahlenebene nur eine Drehung des Zeigers bewirkt.
 --- admonition
@@ -391,7 +391,7 @@ Neben dem Logarithmieren liefert die Exponentialform eine Möglichkeit des Poten
 
 $$e^z=e^{a+bi}=e^a e^{bi}= e^a \text{ cis}(b)$$
 
-???+ ad-example "Interessante Beispiele"
+???+ ad-example "Beispiel komplexe Zahl im Exponenten"
 
 	$$e^{1+i\pi}=e \text{ cis}(\pi)=-e$$
 
