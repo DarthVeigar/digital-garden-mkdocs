@@ -294,13 +294,49 @@ Der Betrag der Division ist also gleich der Division der Beträge und das Argume
 
 ![komplexeZahlenDividieren](komplexeZahlenDividieren.png)
 
-### Sätze von Moivre
+### Satz von Moivre
+Als nächstes wollen wir die Operationen Potenzieren und Radizieren betrachten. Dafür werden wir den Satz von Moivre verwenden.
 
-#### Satz von Moivre 1, potenzieren
+#### Satz von Moivre Teil 1, potenzieren
+Weil die Multiplikation in der goniometrischen Darstellung einfacher zu berechnen
+ist als in der algebraischen Form, wollen wir die Potenzen ebenfalls in goniometrischer Darstellung definieren. 
 
-#### Satz von Moivre 2, radizieren (wurzelziehen)
+$$
+\begin{align*}
+z^2 &= (r \text{ cis}(\varphi))^2=(r \text{ cis}(\varphi))(r \text{ cis}(\varphi)) = r \cdot r \text{ cis}(\varphi + \varphi)
+&= r^2 \text{ cis}(2\varphi)
+\end{align*}
+$$
 
-## Exponentialform
+Daraus können wir dann die folgende Formel bauen für ganzzählige Potenzen $n \in \mathbb{Z}$
+
+$$z^n= (r \text{ cis}(\varphi))^n=r^n \text{ cis}(n\varphi)$$
+
+#### Satz von Moivre Teil 2, radizieren (wurzelziehen)
+In der reelen Zahlenmenge hat die Rechnung $x^4=1$ nur zwei Resultate $x_{1,2}=\pm1$. Jedoch gibt es in der komplexen Zahlenmenge für diese Rechnung 4 Resultate zwar $1,-1,i$ und $-i$. Dies gibt uns ein kleines Problem weil wir nicht mehr einfach $\pm$ hinschrieben können wenn wir die Wurzel ziehen. Damit wir alle Lösungen bekommen müssen wir die Periodizität ausnutzen. Wir wollen also folgendes problem lösen
+
+$$z^n= a + bi = r \text{ cis}(\varphi) \iff z=\sqrt[n]{r \text{ cis}(\varphi)}$$
+
+Wir wissen, dass das radizieren eine spezielle Form von potenzieren ist mit Dezimalzahlen
+$\sqrt[3]{x}=(x)^{\frac{1}{3}}$ nun müssen wir noch die Periodizität einbringen dann bekommen wir die folgende Formel
+
+$$z^n= r \text{ cis}(\varphi) \iff z_k=\sqrt[n]{r} \text{ cis}(\varphi + 2\pi k)^{\frac{1}{n}}=\sqrt[n]{r} \text{ cis}(\frac{\varphi}{n} + \frac{2\pi}{n} k)$$
+
+wobei $k=0,1,...n-1$
+
+???+ ad-example "Beispiel komplexe Zahlen radizieren"
+
+	$$\begin{align*}
+	z^2 &= i = 0 + 1i = 1 \text{ cis}(\frac{\pi}{2}) \iff z=\sqrt{i} =
+	\sqrt{1 \text{ cis}(\frac{\pi}{2})} \\
+	&\Rightarrow z_0 =  1 \text{ cis}(\frac{\pi}{4}) \\
+	&\Rightarrow z_1 =  1 \text{ cis}(\frac{\pi}{4}+\frac{2\pi}{2})= 1
+	\text{ cis}(\frac{5\pi}{4}) \\
+	\end{align*}$$
+	
+--- admonition
+
+## Exponential-/Euler-form
 
 ### Euler'sche Formel
 
