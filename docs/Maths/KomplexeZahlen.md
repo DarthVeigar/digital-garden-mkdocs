@@ -73,20 +73,21 @@ Wir definieren die komplexe Zahl $z$ wie gefolgt
 
 $$z=a+bi \text{ mit } a,b \in \mathbb{R}$$
 
-wir bezeichnen $a$ als Realteil und $b$ als Imaginärteil. Oftamls wird diese Schreibform als kartesische Form, arithmetische Form oder algebraische Form. Die Menge der komplexen Zahlen wird wie gefolgt definiert
+wir bezeichnen $a$ als Realteil und $b$ als Imaginärteil. Oftmals wird diese Schreibform als kartesische Form, arithmetische Form oder algebraische Form. Oftmals begegnet man auch die folgende Schreibweise für den Realteil: $a=Re(z)=\Re(z)$ und für den Imaginärteil: $b=Im(z)=\Im(z)$. Die Menge der komplexen Zahlen wird wie gefolgt definiert
 
 $$\mathbb{C}=\{z|z=a+bi \text{ mit } a,b \in \mathbb{R}\}$$
 
-Die Menge der komplexen Zahlen enthält immernoch die Menge der reelen Zahlen. Dies ist einfach zu sehen, da sich jede reele Zahl $r$ als komplexe Zahl $z = r + 0i$ schreiben lässt somit ist $\mathbb{R} \subset \mathbb{C}$
+Die Menge der komplexen Zahlen enthält immer noch die Menge der reelen Zahlen. Dies ist einfach zu sehen, da sich jede reele Zahl $r$ als komplexe Zahl $z = r + 0i$ schreiben lässt somit ist $\mathbb{R} \subset \mathbb{C}$
 
-Eine gute Zusammefassung zu komplexen Zahlen und ihre Operationen findets du [hier](https://www.youtube.com/watch?v=zB2VwWzpYx4)
+Eine gute Zusammenfassung zu komplexen Zahlen und ihre Operationen findets du [hier](https://www.youtube.com/watch?v=zB2VwWzpYx4)
 
 ### Gleichheit von Komplexe Zahlen
 Zwei komplexe Zahlen $z_1 = a + bi$ und $z_2 = c + bi$ mit $a, b, c, d \in \mathbb{R}$ sind genau dann gleich, wenn ihre Real- und Imaginärteile übereinstimmen.
 
 $$a+bi=c+di \iff a=c \land b=d$$
 
-### Komplexe Zahlen addieren und subtrahieren
+### Operationen mit Komplexen Zahlen 
+#### Addieren und subtrahieren
 Beginnen wir mal mit der Addition und betrachten wir alle Variablen als reele Zahlen.
 
 $$s=z_1 + z_2 = (a+bi) + (c+di)=(a+c)+i(b+d)$$
@@ -105,7 +106,7 @@ $$(a+bi)\pm (c+di)=(a \pm c) + i(c\pm d)$$
 
 --- admonition
 
-### Komplexe Zahlen multiplizieren
+#### Multiplizieren
 Bei der Multiplikation gehen wir genau gleich vor
 
 $$
@@ -133,7 +134,7 @@ $$(a+bi)(c+di)=(ac-bd) + i(ad+bc)$$
 
 --- admonition
 
-### Komplexe Zahlen potenzieren
+### Potenzieren
 Weil wir schon wissen wir wir komplexe Zahlen multiplizieren können, können wir sie auch potenzieren mit der allgemeinen binomische Formel
 
 $$(a +bi)^n = \sum_{k=0}^{n}{\binom{n}{k} a^{n-k}(bi)^k}$$
@@ -159,7 +160,7 @@ $$
 \end{align*}
 $$
 
-### Komplexe Zahlen dividieren
+### Dividieren
 Bei der Division haben wir einen imaginären Teil im Nenner, dies wollen wir aber nicht. dank dem 3-ten Binom lässt sich jedoch der Nenner reel machen. Damit wir im Nenner ein 3-tes Binom haben erweitern wir den Bruch im Nenner und Zähler mit dem Nenner komplex konjugiert.
 
 $$
@@ -170,25 +171,37 @@ $$
 \end{align*}
 $$
 
-??? ad-example "Beispiel komplexe Zahlen dividieren"
-	Wir wollen $\frac{1+2i}{3-4i}$ berechnen
-
-	$$\begin{align*}
-		\frac{1+2i}{3-4i &= \frac{(1\cdot 3 +2\cdot (-4))+i(2\cdot 3 - 1
-		\cdot (-4))}{3^2+(-4)^2} \\
-		&= \frac{-5 + i(10)}{25} = -\frac{1}{5} + i \frac{2}{5}
-		\end{align*}$$
-
---- admonition
-
 ## Gauss'sche Zahlenebene
+Wir können jede komplexe Zahl $z=a +bi$ mit $a,b \in \mathbb{R}$ eindeutig identifizieren. Wir können jetzt auch jeder komplexe Zahl ein geordnetes Zahlenpaar $(a,b) \in \mathbb{R}^2$ zuweisen, was dann einem Punkt im kartesischen Koordinatensystem entspricht wenn man $a=x$ und $b=y$ . So haben wir eine Möglichkeit komplexe Zahlen im zweidimensionalen, reellen Raum darzustellen. Wir haben also
 
-### Komplexe Zahlen in Kartesischer Form
+$$f: \mathbb{C} \to \mathbb{R}^2, a+bi \mapsto (a,b)$$
 
-### Komplexe Zahlen im Polarkoordinatensystem
+Diese Abbildung nennt man Komplexe oder Gauss'sche Zahlenebene. **Achtung!!!** wenn wir komplexe Zahlen darstellen dann werden oft Zeiger verwendet welche nicht mit Vektoren zu verwirren sind da auf Vektoren andere Operationen definiert sind auch wenn sie sehr ähnlich sind und oftmals auch sehr ähnlich funktionieren.
+
+![komplexeZahlenebeneKartesisch](komplexeZahlenebeneKartesisch.png)
 
 ### Betrag einer komplexen Zahl
+Der Betrag einer komplexen Zahl $z = a + bi \in \mathbb{C}$ entspricht der Entfernung des Punktes $(a,b) \in \mathbb{R}^2$ vom Ursprung oder die Länge des Zeigers. Dies können wir so berechnen $|z|=\sqrt{z \overline{z}}=\sqrt{a^+b^2} \in \mathbb{R}$ oder mit der Formel
+
+$$|z|=|a+bi|=\sqrt{a^2+b^2}$$
 
 ### Argument einer komplexen Zahl
+Das Argument, Winkel oder Phasenwinkel einer komplexen Zahl $z = a + bi \in \mathbb{C}$ entspricht dem Winkel gegenüber der x-Achse. Wir definieren das Argument $\arg(z)$ wie gefolgt
+
+$$\arg(z)=\arg(a+bi)=
+	\begin{cases}
+	\arctan(\frac{b}{a}) &a > 0 \\
+	\pi + \arctan(\frac{b}{a}) &a < 0 \\
+	\frac{\pi}{2} &a=0,b > 0 \\
+	-\frac{\pi}{2} &a=0,b < 0 \\
+	\text{undefined} &a=0,b=0 
+     \end{cases}
+$$
+
+### Komplexe Zahlen im Polarkoordinatensystem
+Punkte in einem Koordinatensystem müssen nicht unbedingt im kartesischen
+Koordinatensystem sein. Wir können auch polare Koordinaten verwenden, wir müssen es dann nur Umwandeln. Dafür verwenden wir Betrag: $r=|z|$ und Argument: $\varphi=\arg(z)$ der komplexen Zahl.
+
+![komplexeZahlenebenePolar](komplexeZahlenebenePolar.jpg)
 
 ## Goniometrische Darstellung
