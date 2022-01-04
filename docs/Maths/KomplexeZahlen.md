@@ -206,7 +206,7 @@ $$
 
 ??? ad-example "Beispiel Argument einer komplexen Zahlen"
 
-	$$\arg(1-2i)=\arctan(\frac{-2}{1}) = -1.1071rad = -1.1071rad \cdot \frac{180}{/pi} = \ang{-63.4321575} $$
+	$$\arg(1-2i)=\arctan(\frac{-2}{1}) = -1.1071rad = -1.1071rad \cdot \frac{180}{/pi} = -63.4321575^{\circ}$$
 
 --- admonition
 
