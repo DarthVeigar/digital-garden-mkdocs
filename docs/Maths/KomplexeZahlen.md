@@ -387,6 +387,18 @@ $$\ln(z)=\ln(re^{i\varphi})=\ln(r)+i\varphi$$
 --- admonition
 
 ### Komplexe Zahlen im Exponenten
+Neben dem Logarithmieren liefert die Exponentialform eine Möglichkeit des Potenzierens mit der komplexen Zahl im Exponenten.
+
+$$e^z=e^{a+bi}=e^a e^{bi}= e^a \text{ cis}(b)$$
+
+???+ ad-example "Interessante Beispiele"
+
+	$$e^{1+i\pi}=e \text{ cis}(\pi)=-e$$
+
+	$$2^i=e^{\ln(2^i)}=e^{i \ln(2)}=\text{cis}(\ln(2))$$
+	
+--- admonition
 
 ## Übersicht rechnen mit komplexen Zahlen
+
 
