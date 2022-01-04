@@ -312,6 +312,8 @@ Daraus können wir dann die folgende Formel bauen für ganzzählige Potenzen $n 
 
 $$z^n= (r \text{ cis}(\varphi))^n=r^n \text{ cis}(n\varphi)$$
 
+mehr dazu findest du [hier](https://www.youtube.com/watch?v=G_FRNyHpzrk)
+
 #### Satz von Moivre Teil 2, radizieren (wurzelziehen)
 In der reelen Zahlenmenge hat die Rechnung $x^4=1$ nur zwei Resultate $x_{1,2}=\pm1$. Jedoch gibt es in der komplexen Zahlenmenge für diese Rechnung 4 Resultate zwar $1,-1,i$ und $-i$. Dies gibt uns ein kleines Problem weil wir nicht mehr einfach $\pm$ hinschrieben können wenn wir die Wurzel ziehen. Damit wir alle Lösungen bekommen müssen wir die Periodizität ausnutzen. Wir wollen also folgendes problem lösen
 
@@ -323,6 +325,8 @@ $\sqrt[3]{x}=(x)^{\frac{1}{3}}$ nun müssen wir noch die Periodizität einbringe
 $$z^n= r \text{ cis}(\varphi) \iff z_k=\sqrt[n]{r} \text{ cis}(\varphi + 2\pi k)^{\frac{1}{n}}=\sqrt[n]{r} \text{ cis}(\frac{\varphi}{n} + \frac{2\pi}{n} k)$$
 
 wobei $k=0,1,...n-1$
+
+mehr dazu findest du [hier](https://www.youtube.com/watch?v=BKdqTn2iO4s)
 
 ???+ ad-example "Beispiel komplexe Zahlen radizieren"
 
@@ -337,8 +341,16 @@ wobei $k=0,1,...n-1$
 --- admonition
 
 ## Exponential-/Euler-form
+Bevor wir mit dem Logarithmieren starten können benötigen wir noch eine weitere Darstellungsform für die komplexen Zahlen. Dies ist die sogenannte Exponentialform auch oft Eulerform gennant. Um diese Darstellungsform herzuleiten arbeiten wir mit Potenzreihen.
+
+Ein gutes Video findest du auch [hier](https://www.youtube.com/watch?v=TGJHnQY9cjA)
 
 ### Euler'sche Formel
+$$e^{ix}=\cos(x)+i\sin(x)=\text{cis}(x)$$
+
+Somit können wir dann komplexe Zahlen darstellen
+
+$$z=re^{i\varphi}$$
 
 ### Logarithmieren
 
