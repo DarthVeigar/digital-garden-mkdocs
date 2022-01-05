@@ -81,7 +81,7 @@ Die Menge der komplexen Zahlen enthält immer noch die Menge der reelen Zahlen. 
 
 Eine gute Zusammenfassung zu komplexen Zahlen und ihre Operationen findets du [hier](https://www.youtube.com/watch?v=zB2VwWzpYx4) und [hier](https://www.youtube.com/watch?v=TSeC_2D8xNs&t=12s)
 
-### Gleichheit von Komplexe Zahlen
+### Gleichheit von Komplexen Zahlen
 Zwei komplexe Zahlen $z_1 = a + bi$ und $z_2 = c + bi$ mit $a, b, c, d \in \mathbb{R}$ sind genau dann gleich, wenn ihre Real- und Imaginärteile übereinstimmen.
 
 $$a+bi=c+di \iff a=c \land b=d$$
@@ -203,6 +203,14 @@ $$\arg(z)=\arg(a+bi)=
 	\text{undefined} &a=0,b=0 
      \end{cases}
 $$
+
+Oder auch kürzer aber weniger verbreitet
+
+$$\varphi=arg(z)=\arg(a+bi)=
+	\begin{cases}
+	\arccos(\frac{a}{r}) &\text{für } b \geq 0 \\
+	-\arccos(\frac{a}{r}) &\text{für } b < 0 
+	\end{cases}$$
 
 ??? ad-example "Beispiel Argument einer komplexen Zahlen"
 
@@ -340,7 +348,7 @@ mehr dazu findest du [hier](https://www.youtube.com/watch?v=BKdqTn2iO4s)
 	
 --- admonition
 
-## Exponential-/Euler-form
+## Exponential/Euler Form
 Bevor wir mit dem Logarithmieren starten können benötigen wir noch eine weitere Darstellungsform für die komplexen Zahlen. Dies ist die sogenannte Exponentialform auch oft Eulerform gennant. Um diese Darstellungsform herzuleiten arbeiten wir mit Potenzreihen.
 
 Ein gutes Video findest du auch [hier](https://www.youtube.com/watch?v=TGJHnQY9cjA)
@@ -400,5 +408,51 @@ $$e^z=e^{a+bi}=e^a e^{bi}= e^a \text{ cis}(b)$$
 --- admonition
 
 ## Übersicht rechnen mit komplexen Zahlen
+**Imaginäre Einheit:** $i=\sqrt{-1}, i^2=-1, i^3=-i, i^4=1, i^5=i, i^{k+4n}=i^k$.
+
+**Kartesische Form/arithmetische Form/algebraische Form:** $z=a+bi$ mit $a,b \in \mathbb{R}$. Besteht aus dem Realteil, $a=Re(z)=\Re(z)$ und dem Imaginärteil, $b=Im(z)=\Im(z)$.
+
+**Menge der komplexen Zahlen:** $\mathbb{C}=\{z|z=a+bi$ mit $a,b \in \mathbb{R}\}$.
+
+**Gleichheit von komplexen Zahlen:** Komplexe Zahlen sind genau dann gleich, wenn ihre Real- und Imaginärteile gleich sind $a+bi=c+di \iff a=c \land b=d$.
+
+**Komplexe/Gauss'sche Zahlenebene:** Eindeutige Abbildung und Identifikation von komplexen Zahlen als Punkt, $f: \mathbb{C} \to \mathbb{R}^2, a+bi \mapsto (a,b)$.
+
+**Betrag einer komplexe Zahl:** Die Entfernung des Punktes vom Ursprung/Länge des Zeigers. $r=|z|=|a+bi|=\sqrt{z\overline{z}}=\sqrt{a^2+b^2}$.
+
+**Argument einer komplexen Zahl:** Winkel des Zeigers gegenüber der x-Achse.
+
+$$\varphi=\arg(z)=\arg(a+bi)=
+	\begin{cases}
+	\arctan(\frac{b}{a}) &a > 0 \\
+	\pi + \arctan(\frac{b}{a}) &a < 0 \\
+	\frac{\pi}{2} &a=0,b > 0 \\
+	-\frac{\pi}{2} &a=0,b < 0 \\
+	\text{undefined} &a=0,b=0 
+	\end{cases}$$
+	
+Oder auch kürzer aber weniger verbreitet
+
+$$\varphi=arg(z)=\arg(a+bi)=
+	\begin{cases}
+	\arccos(\frac{a}{r}) &\text{für } b \geq 0 \\
+	-\arccos(\frac{a}{r}) &\text{für } b < 0 
+	\end{cases}$$
+
+**Polarform:** Mit dem Betrag und dem Argument kann eine komplexe Zahl auch im Polar Koordinatensystem angezeigt werden.
+
+**Goniometrische Form:** Aus der Umrechnung vom kartesischen ins polare bemerkten wir, dass wir auch anders komplexe Zahlen eindeutig schreiben und identifizieren können, $z=r(\cos(\varphi) + i \sin(\varphi))=r \text{ cis}(\varphi)$, wobei $r=|z| \in \mathbb{R}_0^+$ und $\varphi=\arg(z) \in [0,2\pi)$.
+
+**Exponential/Euler Form:** Aus den Potenzreihen von $e^x,\sin(x)$und$\cos(x)$ konnte die eulersche Form gebildet werden, $e^{ix}=\cos(x)+i\sin(x)=\text{cis}(x)$.
+
+**Negation:**
+**Komplexe Konjugation:**
+**Addition/Subtraktion:**
+**Multiplikation:**
+**Potenzieren:**
+**Division:**
+**Radizieren:**
+**Logarithmieren:**
+
 
 
