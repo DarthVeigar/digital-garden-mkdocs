@@ -1,4 +1,6 @@
-### The type of personal information we collect
+# Privacy Policy
+
+## The type of personal information we collect
 
 We use [Google Analytics](https://support.google.com/analytics/topic/2919631) to collect 
 information about how you use this website and how the website performs during your visit. 
@@ -17,13 +19,13 @@ We do not store your personal information through Google Analytics (for example 
 We will not identify you through analytics information, and we will not combine analytics 
 information with other data sets in a way that would identify who you are.
 
-### Our legal basis for processing your data
+## Our legal basis for processing your data
 
 The legal basis for processing anonymised data for Google Analytics is your consent. You may withdraw 
 your consent by updating your cookie settings using the button below and unticking the option 
 for Google Analytics cookies.
 
-### How we store your information
+## How we store your information
 
 For more details, please see the 
 "[Data privacy and security](https://support.google.com/analytics/topic/2919631?hl=en&ref_topic=1008008)" 
