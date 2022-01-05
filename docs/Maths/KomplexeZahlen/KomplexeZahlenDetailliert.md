@@ -1,4 +1,4 @@
-# Komplexe Zahlen
+# Komplexe Zahlen detailliert
 ## Motivation
 In der Menge der natürlichen Zahlen $\mathbb{N}= \{1, 2, 3, . . .\}$ sind die Operationen subtrahieren wie multiplizieren abgeschlossen. Das heisst zwei natürliche
 Zahlen addiert oder multipliziert ergeben wieder eine natürliche Zahl. 
