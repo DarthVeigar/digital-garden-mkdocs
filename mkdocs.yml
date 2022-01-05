@@ -18,6 +18,9 @@ theme:
 copyright: "Did my notes help you or did you enjoy one of my recipes? Then feel free to buy me a coffee :) ⇨ ⇨ ⇨"
 
 extra:
+  analytics:
+    provider: google
+    property: G-QXV43425YB
   generator: false
   social:
     - icon: fontawesome/solid/coffee
