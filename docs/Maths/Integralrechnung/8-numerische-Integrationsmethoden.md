@@ -44,5 +44,5 @@ Mehr dazu kann man auch [hier](https://www.youtube.com/watch?v=BZbzdsvpc3c) find
 
 
 ## Simpsonsche Formel
-https://www.youtube.com/watch?v=N0kFSTDvDcw
-https://www.youtube.com/watch?v=VDfWERtVN9Y
+[link](https://www.youtube.com/watch?v=N0kFSTDvDcw)
+[link](https://www.youtube.com/watch?v=VDfWERtVN9Y)
