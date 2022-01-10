@@ -23,7 +23,9 @@ $$
 \end{align*}
 $$
 
-Mit dieser Formel kann man Integrationen integrieren wenn man $u(x)$ ableitet und $v(x)$ integriert.
+Mit dieser Formel kann man dann die Integration lösen wenn man $u(x)$ ableitet und $v(x)$ integriert.
+
+Mehr dazu findest du auch [hier](https://studyflix.de/mathematik/partielle-integration-1862)
 
 ??? ad-example "Beispiel Partielle Integration"
 
