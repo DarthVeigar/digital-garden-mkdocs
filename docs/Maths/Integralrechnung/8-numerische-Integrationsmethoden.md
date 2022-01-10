@@ -40,5 +40,9 @@ und $\sum{}_2=$ Die Summe der inneren Stützwerte $(y_2,...y_{n-1})$.
 
 Wenn $n \to \infty$ dann liefert die Trapezformel den exakten Integralwert.
 
+Mehr dazu kann man auch [hier](https://www.youtube.com/watch?v=BZbzdsvpc3c) finden.
+
 
 ## Simpsonsche Formel
+https://www.youtube.com/watch?v=N0kFSTDvDcw
+https://www.youtube.com/watch?v=VDfWERtVN9Y
