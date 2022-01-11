@@ -21,7 +21,7 @@ Mit der Formel für den Flächeninhalt eines geometrischen Trapez $A=\frac{a+b}{
 
 $$A_n=\frac{y_{n-1}+y_n}{2}h$$
 
-![trapezFlaeche](trapezFlaeche.png)
+![trapezFlaecheFormel](trapezFlaecheFormel.png)
 ![trapezFormel](trapezFormel.png)
 
 Die Summe aller Trapezflächen geben dann eine gute Näherung für den gesuchten Flächenwert. Welches zu einer ziemlich kurzen Formel zusammen gezogen werden kann indem man die Brüche gleichnamig macht und ein wenig ausklammert und faktorisiert.

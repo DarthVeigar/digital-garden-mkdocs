@@ -4,7 +4,7 @@ Integration durch Partialbruchzerlegung ist eine spezielle Integrationsmethode d
 
 Ein Video zu der Polynomdivision gibt es [hier](https://www.youtube.com/watch?v=j_f9itXqZHs)
 
-Ist der Grad $m$ des Nenners größer als der Grad $n$ des Zählers, so heißt die rationale Funktion $f(x) echt gebrochen.
+Ist der Grad $m$ des Nenners größer als der Grad $n$ des Zählers, so heißt die rationale Funktion $f(x)$ echt gebrochen.
 
 $$\text{echt gebrochene Funktion: }f(x)=\frac{x^3+x^2+x+1}{x^4+3x+3}$$
 

@@ -27,7 +27,7 @@ Mit dieser Formel kann man dann die Integration lösen wenn man $u(x)$ ableitet 
 
 Mehr dazu findest du auch [hier](https://studyflix.de/mathematik/partielle-integration-1862)
 
-??? ad-example "Beispiel Partielle Integration"
+???+ ad-example "Beispiel Partielle Integration"
 
 	Wir wollen das follgende Problem lösen
 
