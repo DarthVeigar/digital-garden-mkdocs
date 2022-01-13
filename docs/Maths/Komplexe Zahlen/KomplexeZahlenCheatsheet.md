@@ -91,7 +91,7 @@ Mit der allgemeinen binomischen Formel können wir mit der kartesischen Form seh
 ### Division
 Die Division geht auch in allen Formen aber wie bei der Multiplikation, macht man sie am besten nicht in der kartesischen Form.
 
-- Kartesische Form: $z^n=(a +bi)^n = \sum_{k=0}^{n}{\binom{n}{k} a^{n-k}(bi)^k}$
+- Kartesische Form: $\frac{z_1}{z_2}=\frac{a+bi}{c+di}=\frac{ac+bd}{c^2+d^2} +i \frac{bc-ad}{c^2+d^2}$
 - Goniometrische Form: $\frac{z_1}{z_2}=\frac{r_1 \text{cis}(\varphi_1)}{r_2 \text{cis}(\varphi_2)}=\frac{r_1}{r_2} \text{cis}(\varphi_1 - \varphi_2)$
 - Euler Form: $\frac{z_1}{z_2}=\frac{r_1 e^{i\varphi_1}}{r_2 e^{i\varphi_2}}=\frac{r_1}{r_2} e^{i(\varphi_1 - \varphi_2)}$
 
