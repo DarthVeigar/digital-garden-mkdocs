@@ -25,6 +25,10 @@ $$
 
 Mit dieser Formel kann man dann die Integration lösen wenn man $u(x)$ ableitet und $v(x)$ integriert.
 
+Genau so kann man auch vorgehen wenn es ein bestimmtes Integral ist nur ist es dann
+
+$$\int_a^b{u(x)\cdot v'(x)\,dx} = \Big|u(x)\cdot v(x)\Big|_a^b-\int_a^b{u'(x)\cdot v(x)\,dx} $$
+
 Mehr dazu findest du auch [hier](https://studyflix.de/mathematik/partielle-integration-1862)
 
 ???+ ad-example "Beispiel Partielle Integration"
