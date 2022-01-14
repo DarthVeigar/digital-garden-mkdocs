@@ -1,6 +1,6 @@
 # Fourier-Reihen
 ## Reele Darstellung
-### Mit Periode $2\pi$
+### Mit Periode 2 Pi
 Wir wollen eine periodische Funktion $f(x)$ mit der Periode $T=2\pi$ mit einer Überlagerung von trigonometrischen Funktionen annähern. Mit einer sog. Fourier-Reihe der folgenden Form
 
 $$\hat{f}(x)=\frac{a_0}{2}+\sum_{n=1}^{\infty}{a_n \cdot cos(nx)+b_n\cdot sin(nx)}$$
@@ -45,7 +45,7 @@ b_n &=\frac{1}{\pi}\cdot \int_0^{2\pi}{f(x)\cdot sin(nx)\,dx} \\
 \end{align*}
 $$
 
-### Mit Periode $T$
+### Mit Periode T
 Nicht immer ist unsere Periode $2\pi$ deshalb wollen wir eine allgemeine Formulierung für eine Periode mit dem Wert T. Wichtig ist hier das $T=\frac{2\pi}{\omega_0}$ und \omega_0 die sog. Kreisfrequenz der Schwingung ist.
 
 $$\hat{f}(x)=\frac{a_0}{2}+\sum_{n=1}^{\infty}{a_n \cdot cos(n\omega_0x)+b_n\cdot sin(n\omega_0x)}$$
@@ -64,7 +64,7 @@ $$
 Wichtig dabei ist zu beachten, dass das Integrationsinterval die Länge der Periode hat.
 
 ## Komplexe Darstellung
-### Mit Periode $2\pi$
+### Mit Periode 2 Pi
 Dank der Euler-Formel können wir die Fourier-Reihe auch in komplexer Form darstellen dafür müssen wir folgendes beachten
 
 $$cos(nx)=\frac{1}{2}(e^{inx}+e^{-inx})$$
@@ -81,7 +81,7 @@ n&=0,\pm 1,\pm 2,\pm 3,...
 \end{align*}
 $$
 
-### Mit Periode $T$
+### Mit Periode T
 Auch hier können wir die Formel umschreiben damit wir eine beliebige Periode $T$ verwenden können.
 
 $$
