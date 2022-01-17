@@ -1,5 +1,6 @@
-# Working with FileStreams
-using is the same as in Java try-with resources it automatically closes and disposes of the resource.
+# Filo I/O
+# Working with file streams
+Using is the same as in Java try-with resources it automatically closes and disposes of the resource.
 ```csharp
 using(varstream = new FileStream("test.txt", FileMode.Create))
 {
@@ -15,13 +16,13 @@ using(varstream = new FileStream("test.txt", FileMode.Create))
 
 # Reading and writing to .txt
 ```csharp
-using(varwriter = newStreamWriter("text.txt"))
+using(var writer = new StreamWriter("text.txt"))
 {
 	writer.WriteLine("First line.");
 	writer.WriteLine("Last line.");
 }
 
-using(varreader = newStreamReader("text.txt"))
+using(var reader = new StreamReader("text.txt"))
 {
 	Console.WriteLine(reader.ReadLine());
 	Console.WriteLine(reader.ReadLine());
