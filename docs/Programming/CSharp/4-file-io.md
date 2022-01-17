@@ -1,5 +1,5 @@
 # Filo I/O
-# Working with file streams
+## Working with file streams
 Using is the same as in Java try-with resources it automatically closes and disposes of the resource.
 ```csharp
 using(varstream = new FileStream("test.txt", FileMode.Create))
@@ -14,7 +14,7 @@ using(varstream = new FileStream("test.txt", FileMode.Create))
 }
 ```
 
-# Reading and writing to .txt
+## Reading and writing to .txt
 ```csharp
 using(var writer = new StreamWriter("text.txt"))
 {
@@ -25,6 +25,18 @@ using(var writer = new StreamWriter("text.txt"))
 using(var reader = new StreamReader("text.txt"))
 {
 	Console.WriteLine(reader.ReadLine());
-	Console.WriteLine(reader.ReadLine());
+	String line;
+    while ((line = streamReader.ReadLine()) != null)
+		Console.WriteLine(line)
+}
+```
+
+## Read all lines, line by line
+```csharp
+var lines = File.ReadLines(filename, Encoding.UTF8).ToList();  
+foreach (var line in lines)  
+{  
+    var tokens = line.Split(separator: "\t");  
+    personList.Add(new Person(tokens[0], tokens[1]));  
 }
 ```

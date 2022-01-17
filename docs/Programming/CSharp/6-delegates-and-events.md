@@ -1,4 +1,4 @@
-# Delegate
+# Delegates and events
 A delegate is an object that knows how to call a method.
 A delegate type defines the kind of method that delegate instances can call. Specifically, it defines the method’s return type and its parameter types.
 
@@ -93,9 +93,9 @@ private static void ShowMessage(string message)
 ### Func
 Generic delegate type for methods with any parameters and a return value.
 ```csharp
-delegateTResultFunc<outTResult> ();
-delegateTResultFunc<inT1, outTResult> (T1arg);
-delegateTResultFunc<inT1, inT2, outTResult> (T1arg1, T2arg2);
+delegate TResult Func<out TResult> ();
+delegate TResult Func<in T1, out TResult> (T1 arg);
+delegate TResult Func<in T1, in T2, out TResult> (T1 arg1, T2 arg2);
 
 public void FuncDelegateExample()
 {
@@ -137,20 +137,23 @@ public class PriceChangedEventArgs : EventArgs
 	
 	public PriceChangedEventArgs (decimal lastPrice, decimal newPrice)
 	{
-	LastPrice = lastPrice; NewPrice = newPrice;
+		LastPrice = lastPrice; NewPrice = newPrice;
 	}
 }
-
+public delegate void PriceChangedEvent(object source, PriceChangedEventArgs args);
 public class Stock
 {
 	string symbol;
 	decimal price;
-	public Stock (string symbol) => this.symbol = symbol;
-	public event EventHandler<PriceChangedEventArgs> PriceChanged;
-	protected virtual void OnPriceChanged (PriceChangedEventArgs e)
+	public Stock(string symbol) => this.symbol = symbol;
+
+	public event PriceChangedEvent PriceChanged;
+
+	protected virtual void OnPriceChanged(PriceChangedEventArgs e)
 	{
 		PriceChanged?.Invoke (this, e);
 	}
+
 	public decimal Price
 	{
 		get => price;
@@ -159,7 +162,7 @@ public class Stock
 			if (price == value) return;
 			decimal oldPrice = price;
 			price = value;
-			OnPriceChanged (new PriceChangedEventArgs (oldPrice, price));
+			OnPriceChanged(new PriceChangedEventArgs (oldPrice, price));
 		}
 	}
 }

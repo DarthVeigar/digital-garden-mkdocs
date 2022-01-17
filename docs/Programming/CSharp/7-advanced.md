@@ -1,4 +1,5 @@
-# Operator Overloading
+# Advanced
+## Operator Overloading
 Supported types for overloading:
 Unary operators: +, --, !, ~, ++,
 Binary operators: +, --, *, /, %, &, |, ^, <<,
@@ -6,7 +7,7 @@ Comparison operators: == , !=, <, >, <=,
 Implicit overloading: +=, --=, &&,
 Conversion operators: implicit, explicit
 
-If == and !=get are overriden then so should Equals and GetHashCode.
+If == and !=get are overloaded then so should Equals(object obj) and int GetHashCode.
 ```csharp
 public struct Rational
 {
@@ -36,8 +37,8 @@ public struct Rational
 }
 ```
 
-# Extension Methods
-Adding methods to existing types is hard and Subclassing is not always sensible which is why in c# you can use extension methods.
+## Extension Methods
+Adding methods to existing types is hard and Subclassing is not always sensible which is why in C# you can use extension methods.
 The old way:
 ```csharp
 public static class StringExtensions
@@ -53,7 +54,7 @@ Console.WriteLine(StringExtensions.Without(text, 'x'));
 ```
 Now with extension methods:
 ```csharp
-public static class String Extensions
+public static class StringExtensions
 {
 	// First param specifies which type you are extending
 	public static String Without(this string text, char ch) 
@@ -67,7 +68,7 @@ result = "Hexllxox".Without('x'
 );
 ```
 
-# Yield
+## Yield
 Just like generators in python.
 ```csharp
 public static IEnumerable<int> GenerateNumbers(int num)
