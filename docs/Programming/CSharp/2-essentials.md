@@ -46,6 +46,8 @@ C# provides a standard set of built-in types. These represent integers, floating
 ### Custom types
 You use the struct, class, interface, enum, and record constructs to create your own custom types.
 
+![csharpTypes](csharpTypes.png)
+
 ### Boxing
 Converting a value type into a reference type wraps up the value of intOne from the stack in to a heap object.
 ```csharp
