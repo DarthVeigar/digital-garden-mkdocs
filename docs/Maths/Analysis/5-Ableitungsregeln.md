@@ -64,8 +64,8 @@ $$f(x)=e^{g(x)} \Rightarrow f'(x)= g'(x)* e^{g(x)}$$
 ```
 
 ## Ableitung der Logarithmusfunktion
-$$f(x)=log_a(x) \Rightarrow f'(x)= 1 \over {x * ln(a)}$$
-wenn $f(x)=ln(x) \Rightarrow f'(x)= 1 \over x$
+$$f(x)=log_a(x) \Rightarrow f'(x)= \frac{1}{x * ln(a)}$$
+wenn $f(x)=ln(x) \Rightarrow f'(x)= \frac{1}{x}$
 
 ```ad-example
 ![[Pasted image 20211024171755.png|100]]
