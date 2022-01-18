@@ -37,6 +37,64 @@ public struct Rational
 }
 ```
 
+```csharp
+    public struct Complex : IEquatable<Complex>
+    {
+        public Complex(double re, double im)
+        {
+            this.Re = re;
+            this.Im = im;
+        }
+
+        public double Re { get; }
+        public double Im { get; }
+
+        public override string ToString() { 
+            return String.Format("({0,5:0.0},{1,5:0.0}i)", Re, Im); 
+        }
+
+        public static Complex operator +(Complex lh, Complex rh)
+        {
+            return new Complex(lh.Re + rh.Re, lh.Im + rh.Im);
+        }
+        
+        public static Complex operator -(Complex lh, Complex rh)
+        {
+            return new Complex(lh.Re - rh.Re, lh.Im - rh.Im);
+        }
+
+        public static bool operator ==(Complex lh, Complex rh)
+        {
+            return lh.Re.CompareTo(rh.Re) == 0 && lh.Im.CompareTo(rh.Im) == 0;
+        }
+        
+        public static bool operator !=(Complex lh, Complex rh)
+        {
+            return lh.Re.CompareTo(rh.Re) != 0 || lh.Im.CompareTo(rh.Im) != 0;
+        }
+
+        public static Complex operator ++(Complex complex)
+        {
+            return new Complex(complex.Re + 1, complex.Im + 1);
+        }
+
+        public bool Equals(Complex other)
+        {
+            return Re.Equals(other.Re) && Im.Equals(other.Im);
+        }
+
+        public override bool Equals(object obj)
+        {
+            return obj is Complex other && Equals(other);
+        }
+        
+        public override int GetHashCode()
+        {
+            return HashCode.Combine(Re, Im);
+        }
+    }
+```
+
 ## Extension Methods
 Adding methods to existing types is hard and Subclassing is not always sensible which is why in C# you can use extension methods.
 The old way:
