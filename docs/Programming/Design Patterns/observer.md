@@ -7,9 +7,7 @@ You can find a good detailed description [here](https://refactoring.guru/design-
 ```mermaid
 classDiagram
       Subject <|-- ConcreteSubject
-	  Subject --> Observer
 	  Observer <|-- ConcreteObserver
-	  ConcreteObserver --> ConcreteSubject
       class Subject{
 		  <<interface>>
           +registerObserver()
