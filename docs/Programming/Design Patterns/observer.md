@@ -8,11 +8,10 @@ You can find a good detailed description [here](https://refactoring.guru/design-
 ```mermaid
 classDiagram
   Subject <|-- ConcreteSubject
-  Subject --> "*" Observer : observers
+  Subject --> Observer
   Observer <|-- ConcreteObserver
   ConcreteObserver --> ConcreteSubject
   class Subject{
-	<<interface>>
     +registerObserver()
     +removeObserver()
 	+notifyObservers()
@@ -26,13 +25,11 @@ classDiagram
 	+setState()
   }
   class Observer{
-	<<interface>>
     +update()
   }
   class ConcreteObserver{
 	-observedObject
     +update()
-	// other methods
   }	
 ```
 
