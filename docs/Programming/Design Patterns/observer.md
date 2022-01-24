@@ -5,6 +5,7 @@ You can find a good detailed description [here](https://refactoring.guru/design-
 
 ## Structure
 ``` mermaid
+
 classDiagram
 	Subject <|-- ConcreteSubject
 	Subject --> "*" Observer : observers
@@ -33,6 +34,7 @@ classDiagram
         +update()
 		// other methods
     }
+	
 ```
 
 Often instead of a interface for subject abstract classes are used as the behaviour for the 3 functions is always the same and you can add the data structure for storing the observers.
