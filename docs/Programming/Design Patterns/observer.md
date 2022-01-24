@@ -4,7 +4,7 @@ The intent of the Observer Pattern is that there a dependant objects of another 
 You can find a good detailed description [here](https://refactoring.guru/design-patterns/observer)
 
 ## Structure
-```mermaid
+``` mermaid
 classDiagram
 	Subject <|-- ConcreteSubject
 	Subject --> "*" Observer : observers
