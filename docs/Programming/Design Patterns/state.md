@@ -4,18 +4,14 @@ The intent of the State Pattern is that we can alter a programs behaviour when i
 ## Structure
 
 ```mermaid
-
 classDiagram
-
-	State <-- Context
-	State <|-- ConcreteStateA
-	State <|-- ConcreteStateB
-	
+	State<<interface>> <-- Context
+	State<<interface>> <|-- ConcreteStateA
+	State<<interface>> <|-- ConcreteStateB
     class Context{
         request() = currentState.handle()
     }
-	class State{
-		<<interface>>
+	class State<<interface>>{
         handle()
     }
 	class ConcreteStateA{
@@ -23,11 +19,24 @@ classDiagram
     }
 	class ConcreteStateB{
 		handle()
-    }
-	
+    }	
 ```
 
 The hardest part of implementing the state Pattern is defining the State interface. The easiest way to do so is to draw a State Diagram of the system. All the actions are then the methods in the interface and all the states are the concreteStates.
+
+## Issues
+### State Transition
+There are a few ways how state transition can be done.
+
+Decentralized = may be initiated by state objects. For that the state must know its succesors, needs access to a state transition method in the context `context.setState(s);` or return the new state which is then set by the context.
+
+Parameterized = may be signaled by state, executed by context i.e by returning a key e.g a string or int. Association between, keys and states is held in the context.
+
+Centralized = initiated by the context, state should be informed if it is activated or deactivated.
+
+## Creation of state objects
+Created when needed = `c.setState(new StateB());` when state changes are rare.
+Creation ahead of time = `c.setState(c.STATE_B);` states have to be stored in context.
 
 ## Example
 An Example of the Context class and State interface.
