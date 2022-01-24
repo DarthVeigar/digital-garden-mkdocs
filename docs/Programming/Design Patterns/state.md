@@ -5,13 +5,13 @@ The intent of the State Pattern is that we can alter a programs behaviour when i
 
 ```mermaid
 classDiagram
-	State<<interface>> <-- Context
-	State<<interface>> <|-- ConcreteStateA
-	State<<interface>> <|-- ConcreteStateB
+	StateInterface <-- Context
+	StateInterface <|-- ConcreteStateA
+	StateInterface <|-- ConcreteStateB
     class Context{
         request() = currentState.handle()
     }
-	class State<<interface>>{
+	class StateInterface{
         handle()
     }
 	class ConcreteStateA{
