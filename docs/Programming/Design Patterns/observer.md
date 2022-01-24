@@ -12,6 +12,7 @@ classDiagram
   Observer <|-- ConcreteObserver
   ConcreteObserver --> ConcreteSubject
   class Subject{
+    <<interface>>
     +registerObserver()
     +removeObserver()
 	+notifyObservers()
@@ -25,6 +26,7 @@ classDiagram
 	+setState()
   }
   class Observer{
+     <<interface>>
     +update()
   }
   class ConcreteObserver{
