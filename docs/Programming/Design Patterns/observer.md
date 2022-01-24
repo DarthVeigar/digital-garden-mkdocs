@@ -5,37 +5,35 @@ You can find a good detailed description [here](https://refactoring.guru/design-
 
 ## Structure
 
-``` mermaid
-
+```mermaid
 classDiagram
-	Subject <|-- ConcreteSubject
-	Subject --> "*" Observer : observers
-	Observer <|-- ConcreteObserver
-	ConcreteObserver --> ConcreteSubject
-    class Subject{
-		<<interface>>
-        +registerObserver()
-        +removeObserver()
-		+notifyObservers()
-    }
-    class ConcreteSubject{
-		-state
-        +registerObserver()
-		+removeObserver()
-		+notifyObserver()
-		+getState()
-		+setState()
-    }
-	class Observer{
-		<<interface>>
-        +update()
-    }
-	class ConcreteObserver{
-		-observedObject
-        +update()
-		// other methods
-    }
-	
+  Subject <|-- ConcreteSubject
+  Subject --> "*" Observer : observers
+  Observer <|-- ConcreteObserver
+  ConcreteObserver --> ConcreteSubject
+  class Subject{
+	<<interface>>
+    +registerObserver()
+    +removeObserver()
+	+notifyObservers()
+  }
+  class ConcreteSubject{
+	-state
+    +registerObserver()
+	+removeObserver()
+	+notifyObserver()
+	+getState()
+	+setState()
+  }
+  class Observer{
+	<<interface>>
+    +update()
+  }
+  class ConcreteObserver{
+	-observedObject
+    +update()
+	// other methods
+  }	
 ```
 
 Often instead of a interface for subject abstract classes are used as the behaviour for the 3 functions is always the same and you can add the data structure for storing the observers.
