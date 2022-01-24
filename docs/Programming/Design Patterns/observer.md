@@ -7,12 +7,11 @@ You can find a good detailed description [here](https://refactoring.guru/design-
 
 ```mermaid
 classDiagram
-  Subject <|-- ConcreteSubject
-  Subject --> Observer
-  Observer <|-- ConcreteObserver
+  Subject<<Interface>> <|-- ConcreteSubject
+  Subject<<Interface>> --> Observer<<Interface>>
+  Observer<<Interface>> <|-- ConcreteObserver
   ConcreteObserver --> ConcreteSubject
-  class Subject{
-    <<interface>>
+  class Subject<<Interface>>{
     +registerObserver()
     +removeObserver()
 	+notifyObservers()
@@ -25,8 +24,7 @@ classDiagram
 	+getState()
 	+setState()
   }
-  class Observer{
-     <<interface>>
+  class Observer<<Interface>>{
     +update()
   }
   class ConcreteObserver{
