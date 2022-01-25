@@ -2,7 +2,6 @@
 The intent of the state pattern is that we can alter a programs behaviour (just like the strategy pattern) when its internal state changes and outsource the state-dependent behavior. A common example is some sort of dispenser machine that has multiple different states and depending on actions changes its state. For example a ticketmachine can be in the state "INIT" and when the action "enterMoney" is executed the machine changes to the state "MONEY_ENTERED".
 
 ## Structure
-
 ```mermaid
 classDiagram
 	StateInterface <-- Context
@@ -24,7 +23,7 @@ classDiagram
 
 The hardest part of implementing the state pattern is defining the state interface. The easiest way to do so is to draw a state diagram of the system. All the actions are then the methods in the interface and all the states are the concreteStates.
 
-## Issues
+## Things to be aware of
 ### State Transition
 There are a few ways how state transition can be done.
 

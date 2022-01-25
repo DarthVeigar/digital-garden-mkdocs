@@ -3,6 +3,7 @@ The intent of the strategy pattern is to be able to define a family of algorithm
 
 ## Structure
 We can see that the Class Diagram is very similiar to that of the state pattern. Importantly here is that the interface is powerful enough to support all current algorithms and also those in the future.
+
 ```mermaid
 classDiagram
 	StrategyInterface <--o Context

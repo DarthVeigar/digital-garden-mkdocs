@@ -36,7 +36,10 @@ Often instead of a interface for subject abstract classes are used as the behavi
 
 In java you can use the provided `java.util.Observable` and `java.util.Observer` but is often not recommended.
 
-## How to notify
+
+
+## Things to be aware of
+### How to notify
 There are a few ways to notify the observers. 
 
 Firstly there is the question of when to notify observers. Either they are notified when the `setState` function is called which is in most cases the way to go and the easiest to implement however it can lead to lots of updates. Or you can explicitly call the update function when you think it is needed, you just need to make sure you don't forget.
@@ -49,7 +52,7 @@ Or there is the push option where you tell the observer what and where has been 
 - `update(Subject s, Object args)` with sender and/or Object containing the the changes or the new state, as often seen in C#.
 - `update(Event e)` an event object that contains everything as seen in JavaFx or Swing.
 
-## Things to be aware of
+### Other small things
 There is clearly loose coupling between the subject and the observer as the subject does not know any concrete observers only the interface.
 
 A notification is broadcast, meaning it is sent to all registered observers. It is then up to the observer how it handles notifications.
