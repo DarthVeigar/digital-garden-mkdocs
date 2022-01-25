@@ -4,7 +4,6 @@ The intent of the Observer Pattern is that there a dependant objects of another 
 You can find a good detailed description [here](https://refactoring.guru/design-patterns/observer)
 
 ## Structure
-
 ```mermaid
 classDiagram
   SubjectInterface <|-- ConcreteSubject
@@ -61,4 +60,41 @@ You must be aware careful that you do not create infinite loops by changing the 
 
 It is good practice to make sure the state really has changed before notifying all the observers and to also not allow the same listener to be added multliple times.
 
-In java you can use a `CopyOnWriteArrayList` as the data structure as it can happen that observers deattach in the update method which would change the loop that you iterate over in `notifyObservers()`
+In java you can use a `CopyOnWriteArrayList` as the data structure as it can happen that observers detach in the update method which would change the loop that you iterate over in `notifyObservers()`
+
+## Example
+This example is without the Subject interface however if could be added especially if there will be multiple subjects.
+```java
+public class NewsAgency{
+    private String news;
+    private List<Observer> channels = new ArrayList<>();
+
+    public void addObserver(Observer channel) {
+        this.channels.add(channel);
+    }
+
+    public void removeObserver(Observer channel) {
+        this.channels.remove(channel);
+    }
+
+    public void setNews(String news) {
+        this.news = news;
+        for (Observer channel : this.channels) {
+            channel.update(this.news);
+        }
+    }
+}
+
+public class NewsChannel implements Observer {
+    private String news;
+
+    @Override
+    public void update(Object news) {
+        this.setNews((String) news);
+    } 
+}
+
+public interface Observer {
+    public void update(Object o);
+}
+```

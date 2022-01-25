@@ -1,5 +1,5 @@
 # State
-The intent of the State Pattern is that we can alter a programs behaviour when its internal state changes and outsource the state-dependent behavior. A common example is some sort of Dispenser machine that has multiple different states and depending on actions changes its state. For example a Ticketmachine can be in the state "INIT" and when the action "enterMoney" is executed the machine changes to the state "MONEY_ENTERED".
+The intent of the state pattern is that we can alter a programs behaviour (just like the strategy pattern) when its internal state changes and outsource the state-dependent behavior. A common example is some sort of dispenser machine that has multiple different states and depending on actions changes its state. For example a ticketmachine can be in the state "INIT" and when the action "enterMoney" is executed the machine changes to the state "MONEY_ENTERED".
 
 ## Structure
 
@@ -22,7 +22,7 @@ classDiagram
     }	
 ```
 
-The hardest part of implementing the state Pattern is defining the State interface. The easiest way to do so is to draw a State Diagram of the system. All the actions are then the methods in the interface and all the states are the concreteStates.
+The hardest part of implementing the state pattern is defining the state interface. The easiest way to do so is to draw a state diagram of the system. All the actions are then the methods in the interface and all the states are the concreteStates.
 
 ## Issues
 ### State Transition
@@ -39,7 +39,6 @@ Created when needed = `c.setState(new StateB());` when state changes are rare.
 Creation ahead of time = `c.setState(c.STATE_B);` states have to be stored in context.
 
 ## Example
-An Example of the Context class and State interface.
 ```java
 public class TicketMachine{
 	private int destination;
@@ -76,9 +75,9 @@ public class TicketMachine{
 		public void cancel() { state = INIT; }
 	}
 	class StateDestSelected extends AbstractState{
-		public void setFirstClass(booleanfc) {
+		public void setFirstClass(boolean fc) {
 			firstClass= fc;
-			price= calculatePrice(destination, firstClass);
+			price = calculatePrice(destination, firstClass);
 		}
 		public void enterMoney(double amount) {
 			state= MONEY_ENTERED; state.enterMoney(amount);
@@ -86,10 +85,10 @@ public class TicketMachine{
 	}
 	class StateMoneyEntered extends AbstractState{
 		public void enterMoney(double amount) {
-			enteredMoney+= amount;
+			enteredMoney += amount;
 			if (enteredMoney>= price) {
 				printTicketWithChange(destination, price, firstClass);
-				state= INIT;
+				state = INIT;
 			}
 		}
 	}
