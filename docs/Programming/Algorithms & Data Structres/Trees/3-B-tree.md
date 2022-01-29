@@ -1,7 +1,7 @@
 # B-tree
 The goal of a B-tree is to not have to load an entire tree into memory. Only a bit by bit can be loaded in for processing. The order of a B-tree means something slightly different then with a normal tree.
 
-If a B-tree has the order of $n$ then it has the following properties:
+If a B-tree has the order of $n$ then it has to meet the following conditions:
 1. Each node has a maximum of $2n$ elements.
 2. Each node, expect for the root, has at least n elements.
 3. Each node, that is not a leaf, has $m+1$ successors, where $m$ is the number of elements the node has.
@@ -48,5 +48,37 @@ It can happen that when splitting the node and putting the middle element in the
 ![bTreeInsertCase2b](bTreeInsertCase2b.png)
 
 ### Remove
+When removing an element we define 2 scenarios. Either the element we want to delete is in a leaf or in a inner node.
+
+#### From leaf
+If after the removal of the element the amount of elements in the node is still larger or equal to n the order of the B-tree, so $m\geq n$ nothing needs to be done. 
+![bTreeRemoveLeaf1](bTreeRemoveLeaf1.png)
+
+However if $m < n$ then the tree no longer meets the conditions we defined at the beginning. To restore these conditions we have to options. Either to borrow or combine.
+![bTreeRemoveLeaf2](bTreeRemoveLeaf2.png)
+
+##### Borrow
+We can use this operation when for example the right node doesn't have enough elements and the left node has more then $n$ elements or the other way around then we can simply do almost like a left or right rotation. 
+![bTreeRemoveBorrow](bTreeRemoveBorrow.png)
+
+##### Borrow Variant
+Since we have anyway loaded the neighbouring node into the RAM we might as well use this situation to balance out the 2 nodes so that they have equal amounts of elements. This can be done by doing multiple rotations in a row.
+![bTreeRemoveBorrowVariant](bTreeRemoveBorrowVariant.png)
+
+##### Combine
+We can use this operation when we can't borrow from a neighbouring node. So when no neighbours have more then $n$ elements. In this case we combine the 2 nodes together.
+![bTreeRemoveCombine](bTreeRemoveCombine.png)
+
+##### Combine Variant
+Here we combine not 2 but 3 nodes together to make 2 nodes so that the resulting nodes are more then half full. The advantage of doing this is that the next insert or remove can be done very easily.
+![bTreeRemoveCombineVariant](bTreeRemoveCombineVariant.png)
+
+#### From inner node
+Here just like in the binary tree we replace it with its symmetric successor which then always leads to a remove in a leaf.
 
 ## Time Complexities
+If n is the order and N the total number of elements then we have the following time complexities
+
+- Search: worst case from root to leaf so O(log(n) * N)
+- Insert: Find the place O(log(n) * N), insertion is in most cases constant but can be O(log(n) * N).
+- Remove: Find the place O(log(n) * N), removal is in most cases constant but can be O(log(n) * N).
