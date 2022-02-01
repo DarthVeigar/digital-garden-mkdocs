@@ -97,6 +97,82 @@ and therefor the probability for at least 1 collision is
 
 $$1 - \prod_{i=0}^{n-1}{\frac{m-i}{m}}$$
 ### Open addressing
+With this strategy when there is a collision we look for a free space in the hash table. The advantage of this strategy is that it does not need any additional space however the table can get full.
 
 #### Linear probing
+If there is a collision we try the next highest index until we find a few space. If we reach the end of the table we restart our search at index 0 until we are back to the initial collision. 
+
+So if our hash code is x and our table has the size m our index after k collisions is = (x mod m + k) mod m.
+
+```java
+public void add(T elem) {
+	int i = (elem.hashCode() & 0x7FFFFFFF) % size;
+	while (array[i] != null) {
+		i = (i + 1) % size;
+	}
+	array[i] = elem;
+}
+```
+The above code however doesn't check if we are working with a set or if the table is full. The problem with this strategy however is that clusters form. When inserting then you have to probe until you find a free space which makes the cluster even bigger and therefore the probability of hitting a cluster even bigger.
+
 ##### Double hashing
+The idea here is that we don't look at the next highest free space, so a step size of 1 but each element has its own step size. We do this to avoid creating clusters. This strategy is called double hashing as you are hashing for the index but also for the step size. 
+
+So if our hash code is x and our table has the size m our index after k collisions is = (x mod m + k * step) mod m.
+
+```java
+public void add(T elem) {
+	int i = (elem.hashCode() & 0x7FFFFFFF) % size;
+	int step = ...?
+	while (array[i] != null) {
+		i = (i + step) % size;
+	}
+	array[i] = elem;
+}
+```
+
+We need to be very carful with choosing the step size otherwise we make the problem even worse. Some obvious examples of bad step sizes would be 0 or the table size. So we set us the following condition
+
+$$ggt(step, m)= 1 \text{ so they are teilerfremd and } 0 < step < m$$
+
+Some common choices are:
+
+ - m is a power of 2 and step is an odd number $\in [1, m-1]$. 1 + 2*((elem.hashCode() & 0x7FFFFFFF) % (m/2))
+ - m is a prime number and step $\in [1, m-1]$. 1 + (elem.hashCode() & 0x7FFFFFFF) % (m – 2)
+
+## Removing elements
+We cant just remove and element and set it to null otherwise when looking for a different element after the deletion we could hit a null reference before we find the element we are looking for. Instead of setting it to null we set it to a sentinel. If we are looking for a value and we hit a sentinel we just carry on our search, however if we are adding an element we can add it in the place of the sentinel.
+
+```java
+public class HashTable<T> {
+	private final Object[] arr;
+	private static final Object sentinel = new Object();
+	public void remove(Object o) {
+		assert o != null;
+		int i = (o.hashCode()& 0x7FFFFFFF) % arr.length;
+		int cnt = 0;
+		while (arr[i] != null && !o.equals(arr[i]) && cnt != arr.length) {
+			i = (i + 1) % arr.length; 
+			cnt++;
+		}
+		if (o.equals(arr[i])) arr[i] = sentinel;
+	}
+	public boolean contains(Object o) {
+		assert o != null;
+		int i = (o.hashCode()& 0x7FFFFFFF) % arr.length;
+		int cnt = 0;
+		while (arr[i] != null && !o.equals(arr[i]) && cnt != arr.length) {
+			i = (i + 1) % arr.length;
+			cnt++;
+		}
+		return cnt != arr.length && arr[i] != null;
+	}
+}
+```
+
+## Performance improvements
+Using modulo in the probe loop causes the application to pretty slow due to the multiple divisions that need to be done. So instead of i = (i + step) % size; we can use the following
+
+- If the table size is a power of 2 we can use a bitmask i = (i + step) & (size - 1);
+- Instead of a modulo we can detect an overflow manually i = i + step; if (i >= size) i -= size;
+- Because a comparison of i with 0 is faster then with a given number we can probe backwards and check for an underflow i = i - step; if (i < 0) i += size;
