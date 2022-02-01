@@ -72,7 +72,7 @@ private int indexFor(int h) {
 As mentioned before collisions can happen and we can't really avoid them. Which is why we need to come up with a way to deal with them.
 
 ### Seperate Chaining
-When a collision happens we chain the elements together just like with a linked list. 
+When a collision happens we chain the elements together just like with a linked list. The advantage of this strategy is that it is very simple and the table never gets "full". The problem however is that it needs additional memory and the memory needs to be dynamic.
 ![seperateChaining](seperateChaining.png)
 
 With this strategy our class for a HashMap would look something like this
