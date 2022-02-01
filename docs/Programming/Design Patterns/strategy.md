@@ -11,7 +11,7 @@ classDiagram
 	StrategyInterface <|-- VariantB
     class Context{
     }
-	class StateInterface{
+	class StrategyInterface{
         algorithm()
     }
 	class VariantA{
