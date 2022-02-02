@@ -176,3 +176,18 @@ Using modulo in the probe loop causes the application to pretty slow due to the 
 - If the table size is a power of 2 we can use a bitmask i = (i + step) & (size - 1);
 - Instead of a modulo we can detect an overflow manually i = i + step; if (i >= size) i -= size;
 - Because a comparison of i with 0 is faster then with a given number we can probe backwards and check for an underflow i = i - step; if (i < 0) i += size;
+
+## Load factor
+The amount of collisions increase with the amount of elements in the table. To be able to make statments on the status of the table we have the so called load factor which is defined as
+
+$$\lambda = \frac{\text{Number of element in table}}{\text{table size}}$$
+
+If we know the amount of elements to be inserted we can calculate a size for the table depending on the desired load factor. 
+
+We can also create a new table and copy the elements over to the new table if a certain threshold load factor has been reached. Importantly here is that all the indices have to be recalculated. We kill this process **rehashing**.
+
+### Separate chaining
+There is no upper limit for the load factor as the chains can be of any length. The average length of the chains is the load factor. To be efficient the load factor should be $\lambda < 1$.
+
+### Open addressing
+The load factor here is limited due to the system to $\lambda \leq 1$. As long as $\lambda < 1$ there is still a free space in the table. For optimal performance it is recommended to have for linear probing a load factor of $\lambda < 0.75$ for double hashing $\lambda < 0.9$
