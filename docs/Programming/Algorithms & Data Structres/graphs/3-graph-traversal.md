@@ -63,6 +63,7 @@ void BFS(Vertex s) {
 }
 ```
 
+![DFSBFS](DFSBFS.gif)
 ## Uses for undirected Graphs
 ### Connected graph
 We can find out if a graph is connected or not by using a DFS. A graph is connected if for all pairs of vertices there is a connecting path.
@@ -82,3 +83,18 @@ If there is an no unvisited vertex in step 3 then the graph is connected.
 If we find an unvisited graph $w$ in step 3 we call $dfs(w)$ and repeat step 3 until there all vertices are visited. The number of $dfs()$ calls correspond to the amount of connected components.
 
 ### Spanning tree
+A spanning tree is a subgraph of a graph that is a tree that contains all the vertices of the graph. For there to be a spanning tree the graph must be connected.
+
+If we save all edges that the a DFS uses to reach an unvisited vertex we receive a tree from the root vertex to all other vertices in the graph. We also receive the minimum amount of edges to do so.
+
+```java
+void dfs(Vertex v) {
+	v.visited=true;
+	for (Vertex w : v.adjList) {
+		if (!w.visited) {
+			tree.add(“Edge from  v to w”);
+			dfs(w);
+		}
+	} 
+}
+```
