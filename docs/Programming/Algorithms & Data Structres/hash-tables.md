@@ -115,6 +115,8 @@ public void add(T elem) {
 ```
 The above code however doesn't check if we are working with a set or if the table is full. The problem with this strategy however is that clusters form. When inserting then you have to probe until you find a free space which makes the cluster even bigger and therefore the probability of hitting a cluster even bigger.
 
+When inserting into a table of size n with a cluster of size k the probability of increasing the cluster when inserting is $\frac{k+2}{n}$. The probability of an insert needing at least 3 probe steps is $\frac{k-2}{n}$.
+
 ##### Double hashing
 The idea here is that we don't look at the next highest free space, so a step size of 1 but each element has its own step size. We do this to avoid creating clusters. This strategy is called double hashing as you are hashing for the index but also for the step size. 
 
@@ -185,6 +187,8 @@ $$\lambda = \frac{\text{Number of element in table}}{\text{table size}}$$
 If we know the amount of elements to be inserted we can calculate a size for the table depending on the desired load factor. 
 
 We can also create a new table and copy the elements over to the new table if a certain threshold load factor has been reached. Importantly here is that all the indices have to be recalculated. We kill this process **rehashing**.
+
+When searching for an element in a separate chained list we expect to find it after half the load factor so O(1+L/2). For a search to be unsuccessful we waste O(1+L) because we have to go through the entire list.
 
 ### Separate chaining
 There is no upper limit for the load factor as the chains can be of any length. The average length of the chains is the load factor. To be efficient the load factor should be $\lambda < 1$.
