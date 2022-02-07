@@ -119,7 +119,7 @@ Zuerst zentrieren wir die Zufallsvariable, dies machen wir indem wir von allen i
 
 Danach Dividieren wir die Differenz $X - \mu(X)$ durch die Standardabweichung $\sigma (X)$.
 
-$$Z=\frac{X-(\mu(X)}{\sigma(X)}$$
+$$Z=\frac{X-\mu(X)}{\sigma(X)}$$
 
 Z.B. können wir nun $X \sim N(\mu,\sigma)$ zu $Z \sim N(0,1)$ umwandeln mit $Z = \frac{X-\mu(X)}{\sigma(X)}$
 
