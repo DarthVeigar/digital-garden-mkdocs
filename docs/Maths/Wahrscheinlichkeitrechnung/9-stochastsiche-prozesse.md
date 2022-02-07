@@ -10,7 +10,8 @@ $$P(X_n=i_n | X_{n-1}=i_{n-1},...,X_0=i_o)=P(X_n=i_n | X_{n-1}=i_{n-1})$$
 
 hierbei sind alle $i_0,...,i_n \in I$. Ein Beispiel hier wäre, dass wenn ein Server ohne Probleme läuft, dann hat er mit 0.9 Wahrscheinlichkeit am nächsten Tag auch kein Problem. Hat er jedoch ein Problem dann hat er mit 0.5 Wahrscheinlichkeit am nächsten Tag immer noch ein Problem.
 
-Wenn nicht nur die ganze Historie sondern auch der Tag keine Rolle spielt dann ist es eine homogene **Markow-Kette** (HMK). Dies wäre nicht der Fall wenn die Wahrscheinlichkeit, dass am Sonntag der Server noch Probleme hat, wenn er am Samstag schon ein Problem hat anders ist also alle andere Tage (Obwohl dies sehr wahrscheinlich der Fall ist weil niemand am Sonntag arbeitet um den Server zu reparieren). Eine Markow-Kette ist also homogen, wenn die Übergangswahrscheinlichkeiten für alle $n$ gleich sind.
+### Homogene Markow-Kette, HMK
+Wenn nicht nur die ganze Historie sondern auch der Tag keine Rolle spielt dann ist es eine **homogene Markow-Kette** (HMK). Dies wäre nicht der Fall wenn die Wahrscheinlichkeit, dass am Sonntag der Server noch Probleme hat, wenn er am Samstag schon ein Problem hat anders ist also alle andere Tage (Obwohl dies sehr wahrscheinlich der Fall ist weil niemand am Sonntag arbeitet um den Server zu reparieren). Eine Markow-Kette ist also homogen, wenn die Übergangswahrscheinlichkeiten für alle $n$ gleich sind.
 
 $$P(X_n=j|X_{n-1}=i), (i,j\in I)$$
 
@@ -35,3 +36,33 @@ Der Vektor mit den Einträgen $P(X_0=i)$ für alle $i \in I$ bezeichnet man meis
 
 $$\pi_n=\pi_0 \cdot P^n$$
 
+Für unseres vorherige Beispiel erhalten wir also die Startverteilung $\pi_0=(0.99,0.01)$ daraus können wir dann berechnen was die Verteilung am ersten Tag, am vierten etc ist.
+
+- $\pi_1=\pi_0 \cdot P = (0.99 \cdot 0.9 + 0.01 \cdot 0.5, 0.99 \cdot 0.1 + 0.01 \cdot 0.5)=(0.896, 0.104)$
+- $\pi_4=\pi_0 \cdot P^4=(0.8434, 0.1566)$
+- $\pi_364=\pi_0 \cdot P^{364}=(0.8333, 0.1667)$
+
+### Reguläre HMK
+
+Die Frage, ob der Server an einem konkreten Tag Probleme hat, ist aber eigentlich gar nicht so wichtig. Viel wichtiger ist die Frage, an wie vielen Tagen der Server langfristig Probleme hat. Dazu schauen wir uns das Verhalten von $\pi_n$ über die Zeit an.
+
+![markowKetteTimeGraph](markowKetteTimeGraph.png)
+
+Wir sehen also das nach einer Phase beträgt die Wahrscheinlichkeit, das der Server an einem beliebigen Tag ein Problem hat, 16.667%. Mit einem anderen Startwert erhalten wir.
+
+![markowKetteTimeGraph2](markowKetteTimeGraph2.png)
+
+Die Konvergenz, unabhängig von der Startverteilung, ist kein Zufall, dies gilt für jede **reguläre** HMK. Eine HMK mit Übergangsmatrix $P$ heisst regulär wenn ein $n$ existiert, so dass all Einträge von $P^n$ grösser als 0 sind. 
+
+### Grenzverteilung
+
+Zu jeder regulären HMK existiert eine sogenannte Grenzverteilung(auch stationäre oder Gleichgewichtsverteilung) $\pi^* = (\pi_1^*,...,\pi_m^*)$. Diese Grenzverteilung hat die folgende Eigenschaften
+
+- Für jede Startverteilung $\pi_0$ gilt $\lim_{n \to \infty}{\pi_0\cdot P^n=\pi^*}$
+- $\pi^* \cdot P = \pi^*$
+- Die Zeilen der Matrix $P^n$ konvergieren gegen die Grenzverteilung $\pi^*$
+
+Um die Gleichgewichtsverteilung zu bestimmen muss man das folgende Gleichungssystem lösen:
+
+- Normierung Bedingung (N): $\sum_{i\inI}{\pi_i^*}=1$
+- Gleichgewicht Bedingung (G): $\pi^*\cdot P = \pi^*$
