@@ -64,5 +64,5 @@ Zu jeder regulären HMK existiert eine sogenannte Grenzverteilung(auch stationä
 
 Um die Gleichgewichtsverteilung zu bestimmen muss man das folgende Gleichungssystem lösen:
 
-- Normierung Bedingung (N): $\sum_{i\inI}{\pi_i^*}=1$
+- Normierung Bedingung (N): $\sum_{i\in I}{\pi_i^*}=1$
 - Gleichgewicht Bedingung (G): $\pi^*\cdot P = \pi^*$

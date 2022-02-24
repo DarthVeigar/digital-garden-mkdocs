@@ -34,9 +34,6 @@ $$E(g(X))= \sum_{x_i \in X}{g(x_i)\cdot P(X=x_i)}$ für all Funktionen $g: \math
 	Der händler weiss, dass er alle nicht verkauften Computer nach Neujahr garantiert für 200 CHF an ein Unternehmen verakufen kann.
 
 	Der Händler denkte wenn $X$ die Anzahl verkaufte Computer entspricht das er die folgende Verteilung hat.
-
-	
-	
 --- admonition
 
 ## Varianz, Skalar addieren
