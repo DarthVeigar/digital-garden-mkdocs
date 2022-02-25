@@ -43,6 +43,7 @@ Multiple variations and combinations are also possible:
 - $\mathbb{Z}_0^+ =\{0,1,2,3,...\}=\mathbb{N}_0$ combinations are also possible.
 ### Rational numbers
 TODOOOOO
+proof of why sqrt(2) is not a rational number
 
 ### Real numbers
 TODOOOO
