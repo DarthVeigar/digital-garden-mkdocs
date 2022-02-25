@@ -42,9 +42,13 @@ Multiple variations and combinations are also possible:
 - $\mathbb{Z}^- =\{...,-3,-2,-1\}$
 - $\mathbb{Z}_0^+ =\{0,1,2,3,...\}=\mathbb{N}_0$ combinations are also possible.
 ### Rational numbers
+TODOOOOO
 
 ### Real numbers
+TODOOOO
+
 ### Complex numbers
+TODOOOO
 
 ## Sub and superset
 
@@ -205,4 +209,6 @@ The set $P$ is only a partition of $A$ if and only if all of the following condi
 	- ${\{1\},\{2\}\}$ is not a partition of $\{1,2,3\}$ because none of its blocks contains the element 3.
 
 --- admonition
+
 ## De Morgan's laws
+TODOOOOOO
