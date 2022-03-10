@@ -3,7 +3,9 @@ date updated: '2021-10-04T14:26:52+02:00'
 
 ---
 # Markdown Examples
-H1 is alwas reserved for nav 
+
+H1 is alwas reserved for nav
+
 ## Headers
 
 ### This is a heading 3
@@ -15,22 +17,27 @@ H1 is alwas reserved for nav
 ###### This is a heading 6
 
 ## Links
+
 Predefined way of using links so that they do not break when building mkdocs
 
 ### Web
+
 [Obsidian How To](https://help.obsidian.md/How+to/Format+your+notes)
 
 ### Image
+
 **Important** image names are not aloud to have spaces!
 <br>
 ![This is an image link](mdmeme.jpeg)
 
 ### To pages
+
 How does this work if pages have same name?
 
 [Link to the Obsidian Page](MarkdownExamples.md)
 
 ### To a section
+
 How does this work if pages have same name?
 
 [Link to the Obsidian Page](MarkdownExamples.md#task-list)
@@ -42,7 +49,8 @@ _This will also be italic_
 **This text will be bold**
 
 ## Lists
-Sadly don't work as expected for some reason. 
+
+Sadly don't work as expected for some reason.
 
 - Item 1
 - Item 2
@@ -54,7 +62,6 @@ Sadly don't work as expected for some reason.
 3. Item 3
    1. Item 3a
    2. Item 3b
-
 
 ## Code Blocks
 
@@ -109,6 +116,7 @@ A --> B
 
 class A,B internal-link;
 ```
+
 ```mermaid
 classDiagram
   Person <|-- Student
@@ -137,14 +145,13 @@ classDiagram
     +outputAsLabel()  
   }
 ```
+
 ## Admonitions
+
 [Use Admoinitions in mkdocs](https://squidfunk.github.io/mkdocs-material/reference/admonitions/#usage)
 
-So that this works nicely with mkdocs before building I need to remove all --- admonitions otherwise it looks stupid. 
+So that this works nicely with mkdocs before building I need to remove all --- admonitions otherwise it looks stupid.
 Also all admonitions need to be added to mkdocs put with ad- prefixed. currently only example has been added.
 
-???+ ad-example "Title goes here"
-	
-	this is the text inside the admonition
-
---- admonition
+!!! example "Title goes here"
+    this is the text inside the admonition
