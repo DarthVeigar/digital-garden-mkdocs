@@ -1,0 +1,1347 @@
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="../../../stylesheets/signatureVector.png" rel="icon"/>
+<meta content="mkdocs-1.2.3, mkdocs-material-8.0.4" name="generator"/>
+<title>Stetige Zufallsvariablen - George's Digital Garden</title>
+<link href="../../../assets/stylesheets/main.2a4617e2.min.css" rel="stylesheet"/>
+<link href="../../../assets/stylesheets/palette.9204c3b2.min.css" rel="stylesheet"/>
+<meta content="" name="theme-color"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,700%7CRoboto+Mono&amp;display=fallback" rel="stylesheet"/>
+<style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+<link href="../../../stylesheets/extra.css" rel="stylesheet"/>
+<script>function __md_scope(e,t,_){return new URL(_||(t===localStorage?"../../..":"../../.."),location).pathname+"."+e}function __md_get(e,t=localStorage,_){return JSON.parse(t.getItem(__md_scope(e,t,_)))}function __md_set(e,t,_=localStorage,o){try{_.setItem(__md_scope(e,_,o),JSON.stringify(t))}catch(e){}}</script>
+<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-QXV43425YB"),document.addEventListener("DOMContentLoaded",function(){document.forms.search&&document.forms.search.query.addEventListener("blur",function(){this.value&&gtag("event","search",{search_term:this.value})}),"undefined"!=typeof location$&&location$.subscribe(function(e){gtag("config","G-QXV43425YB",{page_path:e.pathname})})})</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QXV43425YB"></script>
+</head>
+<body data-md-color-accent="gray" data-md-color-primary="gray" data-md-color-scheme="slate" dir="ltr">
+<input autocomplete="off" class="md-toggle" data-md-toggle="drawer" id="__drawer" type="checkbox"/>
+<input autocomplete="off" class="md-toggle" data-md-toggle="search" id="__search" type="checkbox"/>
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a class="md-skip" href="#stetige-zufallsvariablen">
+          Skip to content
+        </a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header" data-md-component="header">
+<nav aria-label="Header" class="md-header__inner md-grid">
+<a aria-label="George's Digital Garden" class="md-header__button md-logo" data-md-component="logo" href="../../.." title="George's Digital Garden">
+<img alt="logo" src="../../../stylesheets/signatureVector.png"/>
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z"></path></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+            George's Digital Garden
+          </span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+            
+              Stetige Zufallsvariablen
+            
+          </span>
+</div>
+</div>
+</div>
+<label class="md-header__button md-icon" for="__search">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"></path></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input aria-label="Search" autocapitalize="off" autocomplete="off" autocorrect="off" class="md-search__input" data-md-component="search-query" name="query" placeholder="Search" required="" spellcheck="false" type="text"/>
+<label class="md-search__icon md-icon" for="__search">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"></path></svg>
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"></path></svg>
+</label>
+<nav aria-label="Search" class="md-search__options">
+<button aria-label="Clear" class="md-search__icon md-icon" tabindex="-1" type="reset">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"></path></svg>
+</button>
+</nav>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" data-md-scrollfix="">
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+            Initializing search
+          </div>
+<ol class="md-search-result__list"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="md-header__source">
+<a class="md-source" data-md-component="source" href="https://github.com/LuciferUchiha/Digital-Garden" title="Go to repository">
+<div class="md-source__icon md-icon">
+<svg viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"></path></svg>
+</div>
+<div class="md-source__repository">
+    LuciferUchiha/Digital-Garden
+  </div>
+</a>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav aria-label="Navigation" class="md-nav md-nav--primary" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a aria-label="George's Digital Garden" class="md-nav__button md-logo" data-md-component="logo" href="../../.." title="George's Digital Garden">
+<img alt="logo" src="../../../stylesheets/signatureVector.png"/>
+</a>
+    George's Digital Garden
+  </label>
+<div class="md-nav__source">
+<a class="md-source" data-md-component="source" href="https://github.com/LuciferUchiha/Digital-Garden" title="Go to repository">
+<div class="md-source__icon md-icon">
+<svg viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"></path></svg>
+</div>
+<div class="md-source__repository">
+    LuciferUchiha/Digital-Garden
+  </div>
+</a>
+</div>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../..">
+        Welcome!
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../privacyPolicy/">
+        Privacy Policy
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--active md-nav__item--nested">
+<input checked="" class="md-nav__toggle md-toggle" data-md-toggle="__nav_3" id="__nav_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3">
+          Maths
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Maths" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_3">
+<span class="md-nav__icon md-icon"></span>
+          Maths
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Mengenlehre/">
+        Mengenlehre
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../SetTheory/">
+        Basic Set theory
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../TrigonometrischeFunktionen/">
+        Trigonometrische Funktionen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Winkel/">
+        Winkel
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../the-doomsday-rule/">
+        The Doomsday rule
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_6" id="__nav_3_6" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_6">
+          Analysis
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Analysis" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_6">
+<span class="md-nav__icon md-icon"></span>
+          Analysis
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/1-Mengenlehre/">
+        Mengen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/2-Folgen/">
+        Folgen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/4-Funktionen/">
+        Funktionen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/5-Ableitungsregeln/">
+        Ableitungsregeln
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/6-Kurvendiskussion/">
+        Kurvendiskussion anhand von Ableitungen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/7-Anwendungen%20der%20Differentialrechnung/">
+        Anwendungen der Differenzialrechnung
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_7" id="__nav_3_7" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_7">
+          Für Bildverarbeitung
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Für Bildverarbeitung" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_7">
+<span class="md-nav__icon md-icon"></span>
+          Für Bildverarbeitung
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../F%C3%BCr%20Bildverarbeitung/1-Einf%C3%BChrung/">
+        Einführung
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_8" id="__nav_3_8" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_8">
+          Integralrechnung
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Integralrechnung" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_8">
+<span class="md-nav__icon md-icon"></span>
+          Integralrechnung
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/0-integralrechnung/">
+        Integralrechnung
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/1-bestimmte-integral/">
+        Das bestimmte Integral
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/10-mehrfrachintegrale/">
+        Mehrfrachintegrale
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/2-unbestimmte-integral/">
+        Das unbestimmte Integral
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/3-grundintegrale/">
+        Grundintegrale
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/4-elementare-integrationsregeln/">
+        Elementare Integrationsregeln
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/5-integrieren-durch-substitution/">
+        Integration durch Substitutionen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/6-partielle-integration/">
+        Partielle Integration
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/7-integration-durch-partialbruchzerlegung/">
+        Integration durch Partialbruchzerlegung
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/8-numerische-Integrationsmethoden/">
+        Numerische Integrationsmethoden
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/9-uneigentliche-integrale/">
+        Uneigentliche Integrale
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_9" id="__nav_3_9" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_9">
+          Komplexe Zahlen
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Komplexe Zahlen" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_9">
+<span class="md-nav__icon md-icon"></span>
+          Komplexe Zahlen
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Komplexe%20Zahlen/KomplexeZahlenCheatsheet/">
+        Komplexe Zahlen Cheatsheet
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Komplexe%20Zahlen/KomplexeZahlenDetailliert/">
+        Komplexe Zahlen detailliert
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_10" id="__nav_3_10" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_10">
+          Reihen
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Reihen" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_10">
+<span class="md-nav__icon md-icon"></span>
+          Reihen
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/1-reihen/">
+        Reihen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/2-potenzreihen/">
+        Potenzreihen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/3-taylor-reihen/">
+        Taylor-Reihen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/4-fourier-reihen/">
+        Fourier-Reihen
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--active md-nav__item--nested">
+<input checked="" class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_11" id="__nav_3_11" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_11">
+          Wahrscheinlichkeitrechnung
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Wahrscheinlichkeitrechnung" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_11">
+<span class="md-nav__icon md-icon"></span>
+          Wahrscheinlichkeitrechnung
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../1-Kombinatorik/">
+        Kombinatorik
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../10-bediensysteme/">
+        Bediensysteme
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../2-grundbegriffe/">
+        Grundbegriffe
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../3-wahrscheinlichkeit/">
+        Wahrscheinlichkeit
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../4-diskrete-zufallsvariablen/">
+        Diskrete Zufallsvariablen
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" data-md-toggle="toc" id="__toc" type="checkbox"/>
+<label class="md-nav__link md-nav__link--active" for="__toc">
+          Stetige Zufallsvariablen
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<a class="md-nav__link md-nav__link--active" href="./">
+        Stetige Zufallsvariablen
+      </a>
+<nav aria-label="Table of contents" class="md-nav md-nav--secondary">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#dichtefunktion">
+    Dichtefunktion
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#erwartungswert">
+    Erwartungswert
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#varianz">
+    Varianz
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#standardabweichung">
+    Standardabweichung
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#verteilungsfunktion">
+    Verteilungsfunktion
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#stetige-verteilungen">
+    Stetige Verteilungen
+  </a>
+<nav aria-label="Stetige Verteilungen" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#stetige-gleichverteilung">
+    Stetige Gleichverteilung
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#normalverteilung">
+    Normalverteilung
+  </a>
+<nav aria-label="Normalverteilung" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#standardisierung-der-normalverteilung">
+    Standardisierung der Normalverteilung
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#quantile">
+    Quantile
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#sigma-regeln">
+    Sigma-Regeln
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#exponentialverteilung">
+    Exponentialverteilung
+  </a>
+<nav aria-label="Exponentialverteilung" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#gedachtnislosigkeit">
+    Gedächtnislosigkeit
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../6-eigenschaften-erwartunswert-varianz/">
+        Eigenschaften von Erwartungswerte und Varianz
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../7-unabhaengige-zufallsvariablen/">
+        Unabhängige Zufallsvariablen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../8-grenzwertsaetze/">
+        Grenzwertsätze
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../9-stochastsiche-prozesse/">
+        Stochastische Prozesse
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4" id="__nav_4" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4">
+          Programming
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Programming" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_4">
+<span class="md-nav__icon md-icon"></span>
+          Programming
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/MarkdownExamples/">
+        Markdown Examples
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/RESTfulAPIs/">
+        RESTful API
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_3" id="__nav_4_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_3">
+          Algorithms &amp; Data Structres
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Algorithms &amp; Data Structres" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_3">
+<span class="md-nav__icon md-icon"></span>
+          Algorithms &amp; Data Structres
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/bag-set/">
+        Bag and Set
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/hash-tables/">
+        Hash tables
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/heaps/">
+        Heaps
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/iterator/">
+        Iterator
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/linked-list-stack-queue/">
+        Linked List, Stack &amp; Queue
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_3_6" id="__nav_4_3_6" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_3_6">
+          Trees
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Trees" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_4_3_6">
+<span class="md-nav__icon md-icon"></span>
+          Trees
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/Trees/1-general-definition/">
+        General definition
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/Trees/2-binary-trees/">
+        2 binary trees
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/Trees/3-B-tree/">
+        B-tree
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_3_7" id="__nav_4_3_7" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_3_7">
+          Graphs
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Graphs" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_4_3_7">
+<span class="md-nav__icon md-icon"></span>
+          Graphs
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/1-storing-graphs/">
+        Storing graphs
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/2-topological-sort-ordering/">
+        Topological Sort/Ordering
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/3-graph-traversal/">
+        Graph traversal
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/4-shortest-path/">
+        Shortest Path
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_4" id="__nav_4_4" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_4">
+          Book Summaries
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Book Summaries" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_4">
+<span class="md-nav__icon md-icon"></span>
+          Book Summaries
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Book%20Summaries/introduction-to-machine-learning-with-python/">
+        Introduction to Machine Learning with Python
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_5" id="__nav_4_5" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_5">
+          CPlusPlus
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="CPlusPlus" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_5">
+<span class="md-nav__icon md-icon"></span>
+          CPlusPlus
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CPlusPlus/Advanced/">
+        Advanced Features
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_6" id="__nav_4_6" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_6">
+          CSharp
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="CSharp" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_6">
+<span class="md-nav__icon md-icon"></span>
+          CSharp
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/1-introduction/">
+        Introduction
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/10-parallelism/">
+        Parallelism
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/11-dynamic-and-interop/">
+        Dynamic and Interop
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/12-reflection/">
+        Reflection
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/13-resource-management/">
+        Resource Management
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/2-essentials/">
+        Essentials
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/3-collections-and-generics/">
+        Collections and Generics
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/4-file-io/">
+        Filo I/O
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/5-Inheritance/">
+        Inheritance
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/6-delegates-and-events/">
+        Delegates and events
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/7-advanced/">
+        Advanced
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/8-linq-and-lambdas/">
+        LINQ and Lambdas
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/9-concurrency/">
+        Concurrency
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_7" id="__nav_4_7" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_7">
+          Design Patterns
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Design Patterns" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_7">
+<span class="md-nav__icon md-icon"></span>
+          Design Patterns
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/command/">
+        Command
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/composite/">
+        Composite
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/decorator/">
+        Decorator
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/factory/">
+        Factory
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/observer/">
+        Observer
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/oo-design-principles/">
+        OO Design Principles
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/prototype/">
+        Prototype
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/singelton/">
+        Singelton
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/state/">
+        State
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/strategy/">
+        Strategy
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/template-method/">
+        Template method
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_8" id="__nav_4_8" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_8">
+          Git
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Git" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_8">
+<span class="md-nav__icon md-icon"></span>
+          Git
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Git/CommenProblems/">
+        Common Problems
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Git/Guide/">
+        Guide
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_9" id="__nav_4_9" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_9">
+          Python
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Python" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_9">
+<span class="md-nav__icon md-icon"></span>
+          Python
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_9_1" id="__nav_4_9_1" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_9_1">
+          Pandas
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Pandas" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_4_9_1">
+<span class="md-nav__icon md-icon"></span>
+          Pandas
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/1-Intro/">
+        Pandas Intro
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/2-Filtering/">
+        Filtering
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/3-Sorting/">
+        Sorting
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/4-AddingAndDeleting/">
+        Adding and Deleting
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5" id="__nav_5" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5">
+          Recipes
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Recipes" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_5">
+<span class="md-nav__icon md-icon"></span>
+          Recipes
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_1" id="__nav_5_1" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_1">
+          Breads
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Breads" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_1">
+<span class="md-nav__icon md-icon"></span>
+          Breads
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Breads/KoreanHoneyHotteok/">
+        Korean honey hotteok
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_2" id="__nav_5_2" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_2">
+          Desserts
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Desserts" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_2">
+<span class="md-nav__icon md-icon"></span>
+          Desserts
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Desserts/FakeLemonCheesecake/">
+        Fake lemon cheesecake
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_3" id="__nav_5_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_3">
+          Main disches
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Main disches" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_3">
+<span class="md-nav__icon md-icon"></span>
+          Main disches
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_3_1" id="__nav_5_3_1" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_3_1">
+          Other
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Other" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_5_3_1">
+<span class="md-nav__icon md-icon"></span>
+          Other
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Other/PizzaRolls/">
+        Pizza rolls
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Other/WhiteWineRisotto/">
+        White wine risotto
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_3_2" id="__nav_5_3_2" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_3_2">
+          Poultry
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Poultry" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_5_3_2">
+<span class="md-nav__icon md-icon"></span>
+          Poultry
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Poultry/CurryYogurtChicken/">
+        Curry yogurt chicken
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Poultry/MediterraneanChicken/">
+        Mediterranean chicken
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav aria-label="Table of contents" class="md-nav md-nav--secondary">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#dichtefunktion">
+    Dichtefunktion
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#erwartungswert">
+    Erwartungswert
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#varianz">
+    Varianz
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#standardabweichung">
+    Standardabweichung
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#verteilungsfunktion">
+    Verteilungsfunktion
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#stetige-verteilungen">
+    Stetige Verteilungen
+  </a>
+<nav aria-label="Stetige Verteilungen" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#stetige-gleichverteilung">
+    Stetige Gleichverteilung
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#normalverteilung">
+    Normalverteilung
+  </a>
+<nav aria-label="Normalverteilung" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#standardisierung-der-normalverteilung">
+    Standardisierung der Normalverteilung
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#quantile">
+    Quantile
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#sigma-regeln">
+    Sigma-Regeln
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#exponentialverteilung">
+    Exponentialverteilung
+  </a>
+<nav aria-label="Exponentialverteilung" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#gedachtnislosigkeit">
+    Gedächtnislosigkeit
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="stetige-zufallsvariablen">Stetige Zufallsvariablen<a class="headerlink" href="#stetige-zufallsvariablen" title="Permanent link">#</a></h1>
+<p>Eine stetige Zufallsvariable kann unendlich viele nicht Abzählbare Werte annehmen. Stetige Zufallsvariablen entstehen meist durch einen Messvorgang. Unabhängig von der Messgenauigkeit kann eine stetige Zufallsvariable innerhalb eines Intervalls unendlich viele Werte annehmen aber einen genauen Wert zu messen ist nicht wirklich möglich.</p>
+<p>Die Wahrscheinlichkeit, dass eine stetige Zufallsvariable <span class="arithmatex">\(X\)</span> einen exakten Wert <span class="arithmatex">\(x_i\)</span> annimmt ist gleich 0. Z.B. ist die Wahrscheinlichkeit das eine Person 180cm gross ist 0, weil er könnte auch 180.000000000000001cm gross sein. Weshalb es mehr Sin ergibt, dass <span class="arithmatex">\(X\)</span> einen Wert in einem Interval <span class="arithmatex">\([a,b]\)</span> annimmt Z.B. <span class="arithmatex">\([179.5,180.5]\)</span></p>
+<p>mehr dazu findest du <a href="https://www.youtube.com/watch?v=g9acHn8zSr8">hier</a></p>
+<h2 id="dichtefunktion">Dichtefunktion<a class="headerlink" href="#dichtefunktion" title="Permanent link">#</a></h2>
+<p>Die Wahrscheinlichkeiten von Stetigen Zufallsvariablen werden durch die Fläche unter der Dichtefunktion <span class="arithmatex">\(f(x)\)</span> für alle <span class="arithmatex">\(x\)</span> der Zufallsvariable <span class="arithmatex">\(X\)</span> beschrieben </p>
+<div class="arithmatex">\[P(a \leq X \leq b) = \int_{a}^{b}{f(x) dx}\]</div>
+<p><img alt="stetigeDichtefunktion" src="../../../attachments/stetigeDichtefunktion.png"/></p>
+<p>Die Gesamtfläche unter der Dichtefunktion muss gleich 1 sein sonst ist sie nicht normalisiert</p>
+<div class="arithmatex">\[P(-\infty &lt; X &lt; \infty)=\int_{-\infty}^{\infty}{f(x) dx}=1\]</div>
+<p>Weil die Wahrscheinlichkeit von einem genauen Wert 0 ist haben abgeschlossene und offene Intervalle dieselben Wahrscheinlichkeiten</p>
+<div class="arithmatex">\[P(a \leq X \leq b)=P(a &lt; X \leq b)=P(a \leq X &lt; b)=P(a &lt; X &lt; b)\]</div>
+<h2 id="erwartungswert">Erwartungswert<a class="headerlink" href="#erwartungswert" title="Permanent link">#</a></h2>
+<div class="arithmatex">\[E(X)=\int_{-\infty}^{\infty}{x \cdot f(x) dx}\]</div>
+<h2 id="varianz">Varianz<a class="headerlink" href="#varianz" title="Permanent link">#</a></h2>
+<div class="arithmatex">\[E(X)=\int_{-\infty}^{\infty}{(x-E(X))^2 \cdot f(x) dx}$$
+Oder Kurz geschrieben genau gleich wie bei diskreten Zufallsvariablen
+$$E(X^2)-E(X)^2\]</div>
+<h2 id="standardabweichung">Standardabweichung<a class="headerlink" href="#standardabweichung" title="Permanent link">#</a></h2>
+<p>Genau gleich wie bei diskreten Zufallsvariablen</p>
+<div class="arithmatex">\[\sigma(X)=\sqrt{V(X)}\]</div>
+<h2 id="verteilungsfunktion">Verteilungsfunktion<a class="headerlink" href="#verteilungsfunktion" title="Permanent link">#</a></h2>
+<p>Die Verteilungsfunktion ist</p>
+<div class="arithmatex">\[F(x)=P(X \leq x)=\int_{-\infty}^{x}{f(y) dy}\]</div>
+<p>Und hat die follgende Eigneschaften</p>
+<ul>
+<li><span class="arithmatex">\(P(a \leq X \leq b)=F(b)-F(a)\)</span></li>
+<li><span class="arithmatex">\(F'(x)=f(x)\)</span> wenn <span class="arithmatex">\(f\)</span> stetig ist.</li>
+<li><span class="arithmatex">\(\lim_{x\to\infty} F(x)=1\)</span></li>
+<li><span class="arithmatex">\(\lim_{x\to - \infty} F(x)=0\)</span></li>
+</ul>
+<h2 id="stetige-verteilungen">Stetige Verteilungen<a class="headerlink" href="#stetige-verteilungen" title="Permanent link">#</a></h2>
+<p>Nun schauen wir uns ein paar Verteilungen an die häufig vorkommen wenn man mit stetigen Zufallsvariablen arbeitet.</p>
+<h3 id="stetige-gleichverteilung">Stetige Gleichverteilung<a class="headerlink" href="#stetige-gleichverteilung" title="Permanent link">#</a></h3>
+<p>Die <strong>Stetige Gleichverteilung</strong> wird auch oft <strong>Uniformverteilung</strong> genannt. Sie hat auf dem Intervall <span class="arithmatex">\([a,b]\)</span> eine konstante Wahrscheinlichkeitsdichte, dass heisst das alle Teilintervalle gleicher Länge dieselbe Wahrscheinlichkeit besitzen.</p>
+<ul>
+<li>Wir schreiben dann <span class="arithmatex">\(X \sim U[a,b]\)</span></li>
+<li>Die Dichte von <span class="arithmatex">\(X\)</span> ist <span class="arithmatex">\(f(x)=\frac{1}{b-a}\)</span> wobei <span class="arithmatex">\(a\leq x\leq b\)</span> Dies kommt davon weil die Dichte normalisiert ist und die Fläche 1 ergeben muss.</li>
+<li><span class="arithmatex">\(E(X) = \frac{a+b}{2}\)</span></li>
+<li><span class="arithmatex">\(V(X) = \frac{1}{12}(b-a)^2\)</span></li>
+</ul>
+<p><img alt="Stetige_Gleichverteilung_Dichte" src="../../../attachments/Stetige_Gleichverteilung_Dichte.png"/></p>
+<p>In Matlab haben wir die Funktionen:</p>
+<ul>
+<li>Dichte: <span class="arithmatex">\(unifpdf(x,a,b)\)</span></li>
+<li>Verteilungsfunktion <span class="arithmatex">\(unifcdf(x,a,b)\)</span></li>
+</ul>
+<p>mehr dazu findest du <a href="https://www.youtube.com/watch?v=SzvXAJmVPdI">hier</a> und <a href="https://studyflix.de/mathematik/stetige-gleichverteilung-1081">hier</a></p>
+<details class="ad-example">
+<summary>Beispiel stetige Gleichverteilung</summary>
+<p>Eine Person kommt zu einem zufälligen Zeitpunkt zum Bahnhof. Der Zug fährt einmal pro Stunde. Wie hoch ist die Wahrscheinlichkeit, dass man höchstens 10 Minuten warten muss? Was ist die erwartete Wartezeit im Durchschnitt?</p>
+<p><span class="arithmatex">\(X\)</span>: Wartezeit, Dann ist <span class="arithmatex">\(X \sim U[0,60]\)</span></p>
+<p>Wir erhalten also: <span class="arithmatex">\(f(x)=\frac{1}{b-a}=\frac{1}{60}\)</span> und somit dann <span class="arithmatex">\(F(X)=\frac{1}{60}x=\frac{x}{60}\)</span></p>
+<div class="arithmatex">\[P(X \leq 10)=\int_{0}^{10}{f(x) dx}=\int_{0}^{10}{\frac{1}{60} dx} = \frac{x}{60} \Big|_{0}^{10}=\frac{10}{60}-\frac{0}{60}=\frac{1}{6}\]</div>
+<p>Und die erwartete Wartezeit ist <span class="arithmatex">\(E(X)=\frac{a+b}{2}=30\)</span> Minuten</p>
+</details>
+<h3 id="normalverteilung">Normalverteilung<a class="headerlink" href="#normalverteilung" title="Permanent link">#</a></h3>
+<p>Die Normalverteilung oder auch oft Gauss-verteilung oder Glockenkurve genannt, ist eines der wichtigsten stetigen Verteilungen.</p>
+<p>Die Normalverteilung besteht aus 2 Parametern, der Erwartungswert <span class="arithmatex">\(\mu\)</span> und die Standardabweichung <span class="arithmatex">\(\sigma\)</span>. Desto Kleiner <span class="arithmatex">\(\sigma\)</span> desto enger ist die Glockenkurve.</p>
+<ul>
+<li>Wir schreiben dann <span class="arithmatex">\(X \sim N[\mu,\sigma]\)</span></li>
+<li>Die Dichte von <span class="arithmatex">\(X\)</span> ist <span class="arithmatex">\(f_{\mu,\sigma}(x)= \frac{1}{\sqrt{2\pi\sigma^2}} e^{-\frac{(x-\mu)^2}{2\sigma^2}}\)</span> wobei <span class="arithmatex">\(a\leq x\leq b\)</span></li>
+<li><span class="arithmatex">\(E(X) = \mu\)</span></li>
+<li><span class="arithmatex">\(V(X) = \sigma^2\)</span></li>
+</ul>
+<p><img alt="normalVerteilungGraph" src="../../../attachments/normalVerteilungGraph.png"/></p>
+<p>In Matlab haben wir die Funktionen:</p>
+<ul>
+<li>Dichte: <span class="arithmatex">\(normpdf(x,\mu,\sigma)\)</span></li>
+<li>Verteilungsfunktion <span class="arithmatex">\(normcdf(x,\mu,\sigma)\)</span></li>
+</ul>
+<p>mehr dazu findest du <a href="https://studyflix.de/mathematik/normalverteilung-1089">hier</a></p>
+<details class="ad-example">
+<summary>Beispiel Normalverteilung</summary>
+<p>Der Intelligenzquotient (IQ) ist normalverteilt und so festgelegt, dass <span class="arithmatex">\(\mu=100\)</span> und <span class="arithmatex">\(\sigma=15\)</span>. Wie hoch ist die Wahrscheinlichkeit, dass eine zufällig ausgewählte Person einen IQ zwischen 90 und 110 hat oder grösser als 150.</p>
+<p>Es sei X der IQ der Person dann</p>
+<p><span class="arithmatex">\(X \sim N(100,15)\)</span></p>
+<p><span class="arithmatex">\(P(90 \leq X \leq 110)=P(X \leq 110) - P(X \leq 90) = normcdf(110,100,15)-normcdf(90,100,15) \approx 50\)</span>%</p>
+<p><span class="arithmatex">\(P(X \geq 150)= 1 - P(X &lt; 150) = 1 - normcdf(150,100,15) \approx 0.04\)</span>%</p>
+</details>
+<h4 id="standardisierung-der-normalverteilung">Standardisierung der Normalverteilung<a class="headerlink" href="#standardisierung-der-normalverteilung" title="Permanent link">#</a></h4>
+<p>Mit Standardisierung bezeichnen wir die transformation einer Normalverteilten Zufallsvariable <span class="arithmatex">\(X\)</span>, zu einer Zufallsvariable <span class="arithmatex">\(Z\)</span> welches den Erwartungswert <span class="arithmatex">\(E(Z)=0\)</span> und die Varianz <span class="arithmatex">\(V(Z)=1\)</span> besitzt. Dies machen wir damit wir verschiedene Zufallsvariablen besser vergleichen können und damit wir auch schneller rechnen können.</p>
+<p>Zuerst zentrieren wir die Zufallsvariable, dies machen wir indem wir von allen ihre Elementarereignisse den Erwartungswert <span class="arithmatex">\(\mu\)</span> abziehen. Mit Zentrieren ist hier gemeint das wir den Gipfel der funktion <span class="arithmatex">\(f(x)\)</span> bei der Nullstelle der x-Achse wollen.</p>
+<p>Danach Dividieren wir die Differenz <span class="arithmatex">\(X - \mu(X)\)</span> durch die Standardabweichung <span class="arithmatex">\(\sigma (X)\)</span>.</p>
+<div class="arithmatex">\[Z=\frac{X-\mu(X)}{\sigma(X)}\]</div>
+<p>Z.B. können wir nun <span class="arithmatex">\(X \sim N(\mu,\sigma)\)</span> zu <span class="arithmatex">\(Z \sim N(0,1)\)</span> umwandeln mit <span class="arithmatex">\(Z = \frac{X-\mu(X)}{\sigma(X)}\)</span></p>
+<p>mehr dazu findest du <a href="https://www.youtube.com/watch?v=YmEGmn5C4tg&amp;t=11s">hier</a></p>
+<h4 id="quantile">Quantile<a class="headerlink" href="#quantile" title="Permanent link">#</a></h4>
+<p>Oftmals haben wir einen Wert <span class="arithmatex">\(\alpha \in [0,1]\)</span> gegeben. Und wir suchen nun den Wert <span class="arithmatex">\(z_\alpha\)</span> wofür <span class="arithmatex">\(P(X \leq z_\alpha)=\alpha\)</span>.</p>
+<ul>
+<li>Wenn <span class="arithmatex">\(\alpha = 0.5\)</span> dann reden wir vom Median, auch Zentralwert, <strong>Erwartungswert</strong> und der Modus. Eine Kennzahl dafür, wo sich die "Mitte" einer Wahrscheinlichkeitsverteilung befindet.</li>
+<li>Wenn <span class="arithmatex">\(\alpha = 0.25 \text{oder} 0.75\)</span> reden wir von einer Quartile</li>
+<li>Mit dem Perzentil schneiden wir <span class="arithmatex">\([0,1]\)</span> in 100 Teile was equivalent ist zu den Prozentanzahlen.</li>
+</ul>
+<p>In Matlab haben wir die Funktionen:</p>
+<ul>
+<li><span class="arithmatex">\(norminv(\alpha,\mu,\sigma)\)</span> wobei <span class="arithmatex">\(norminv\)</span> English ist und für "normal inverse" steht</li>
+</ul>
+<p><img alt="quantileGraph" src="../../../attachments/quantileGraph.png"/></p>
+<p>mehr dazu findest du <a href="https://www.youtube.com/watch?v=KdQLNiCOa0U">hier</a></p>
+<details class="ad-example">
+<summary>Beispiel Quantile</summary>
+<p>Der Intelligenzquotient (IQ) ist normalverteilt und so festgelegt, dass <span class="arithmatex">\(\mu=100\)</span> und <span class="arithmatex">\(\sigma=15\)</span>. Eine gewisse Schulform ist für die tiefsten 5% gedacht. Ab welchem IQ sollte man an diese Schule gehen?</p>
+<p><span class="arithmatex">\(X \sim N(100,16)\)</span></p>
+<p>Wir suchen also <span class="arithmatex">\(z_\alpha\)</span> mit <span class="arithmatex">\(P(X \leq z_\alpha) = 0.05\)</span></p>
+<p>Dies bekommen wir mit der Matlab funktion <span class="arithmatex">\(norminv(0.05,100,15)=75.33\)</span></p>
+</details>
+<h4 id="sigma-regeln">Sigma-Regeln<a class="headerlink" href="#sigma-regeln" title="Permanent link">#</a></h4>
+<p>Für <span class="arithmatex">\(X \sim N(\mu,\sigma)\)</span> gilt</p>
+<ol>
+<li><span class="arithmatex">\(P(|X-\mu| \leq \sigma) \approx 68.3\)</span>%</li>
+<li><span class="arithmatex">\(P(|X-\mu| \leq 2\sigma) \approx 95.5\)</span>%</li>
+<li><span class="arithmatex">\(P(|X-\mu| \leq 3\sigma) \approx 99.7\)</span>%</li>
+</ol>
+<p>Was bedeutet, dass ein Wert einer normalverteilten Zufallsvariable mit der Wahrscheinlichkeit 68% maximal um <span class="arithmatex">\(\pm \sigma\)</span> vom Erwartungswert <span class="arithmatex">\(\mu\)</span> abweicht.</p>
+<p><img alt="sigmaRegelnGraph" src="../../../attachments/sigmaRegelnGraph.png"/></p>
+<p>mehr dazu findest du <a href="https://www.youtube.com/watch?v=OmmODKdYLSI">hier</a></p>
+<h3 id="exponentialverteilung">Exponentialverteilung<a class="headerlink" href="#exponentialverteilung" title="Permanent link">#</a></h3>
+<p>Die Exponentialverteilung beschreibt zufällige Lebensdauern von Geräten oder Wartezeiten auf zufällige Ereignisse.
+- Lebensdauer einer Glühbirne
+- Wartezeit auf nächstes Erdbeben</p>
+<p>Die Exponentialverteilung und Poisson-Verteilung haben eine enge Beziehung mit einander. </p>
+<div class="arithmatex">\[Anzahl \sim Poi(\lambda) \leftrightarrow Zwischenankunftszeit \sim Exp(\lambda)\]</div>
+<ul>
+<li>Wir schreiben dann <span class="arithmatex">\(X \sim Exp(\lambda)\)</span></li>
+<li>Die Dichte von <span class="arithmatex">\(X\)</span> ist <span class="arithmatex">\(F'(x)= \lambda e^{-\lambda x}\)</span></li>
+<li>Die Verteilung von <span class="arithmatex">\(X\)</span> ist <span class="arithmatex">\(F(x)= 1 - e^{-\lambda x}\)</span></li>
+<li><span class="arithmatex">\(E(X) = \frac{1}{\lambda}\)</span></li>
+<li><span class="arithmatex">\(V(X) = \frac{1}{\lambda^2}\)</span></li>
+</ul>
+<p>In Matlab haben wir die Funktionen:</p>
+<ul>
+<li>Dichte: <span class="arithmatex">\(exppdf(x,1/\lambda)\)</span></li>
+<li>Verteilungsfunktion <span class="arithmatex">\(expcdf(x,1/\lambda)\)</span></li>
+</ul>
+<p>mehr dazu findest du <a href="https://studyflix.de/mathematik/exponentialverteilung-1088">hier</a></p>
+<details class="ad-example">
+<summary>Beispiel Exponential-Verteilung</summary>
+<p>In einem Geschäft kommen im Schnitt 20 Kunden pro Stunde.</p>
+<ol>
+<li>
+<p>Wie hoch ist die Wahrscheinlichkeit, dass mehr als 30 Kunden in einer Stunde kommen? <span class="arithmatex">\(X \sim Poi(20),\,P(X &gt; 30)=1-poisscdf(30,20)\)</span></p>
+</li>
+<li>
+<p>Wie hoch ist die Wahrscheinlichkeit, dass man weniger als 5 Minuten auf den ersten Kunden warten muss? <span class="arithmatex">\(T \sim Exp(20),\,P(T \leq \frac{1}{12})=expcdf(1/12,1/20)\)</span></p>
+</li>
+</ol>
+</details>
+<h4 id="gedachtnislosigkeit">Gedächtnislosigkeit<a class="headerlink" href="#gedachtnislosigkeit" title="Permanent link">#</a></h4>
+<p>Die Exponential-Verteilung hat die spezielle Eigenschaft, dass sie kein Gedächtnis hat.</p>
+<p>Was so viel heisst, wie wenn ein Gerät mit einer exponential verteilten Lebensdauer <span class="arithmatex">\(X\)</span> während <span class="arithmatex">\(t\)</span> Stunden gelaufen ist, so ist die Wahrscheinlichkeit, dass es weitere <span class="arithmatex">\(h\)</span> Stunden läuft gleich gross, wie wenn ein neues Gerät <span class="arithmatex">\(h\)</span> Stunden läuft. Dies können wir mit ein wenig Mathe und bedingte Wahrscheinlichkeiten auch beweisen</p>
+<div class="arithmatex">\[P(X \geq t + h | X \geq t) = \frac{P(X \geq t + h \cup X \geq t)}{X \geq t} = \frac{P(X \geq t + h)}{X \geq t}$$
+$$=P(X \geq h)=\frac{e^{-\lambda (t+h)}}{e^{-\lambda t}}=e^{-\lambda h}=P(X \geq h)\]</div>
+</article>
+</div>
+</div>
+<a class="md-top md-icon" data-md-component="top" data-md-state="hidden" href="#">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path></svg>
+            Back to top
+          </a>
+</main>
+<footer class="md-footer">
+<nav aria-label="Footer" class="md-footer__inner md-grid">
+<a aria-label="Previous: Diskrete Zufallsvariablen" class="md-footer__link md-footer__link--prev" href="../4-diskrete-zufallsvariablen/" rel="prev">
+<div class="md-footer__button md-icon">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"></path></svg>
+</div>
+<div class="md-footer__title">
+<div class="md-ellipsis">
+<span class="md-footer__direction">
+                Previous
+              </span>
+              Diskrete Zufallsvariablen
+            </div>
+</div>
+</a>
+<a aria-label="Next: Eigenschaften von Erwartungswerte und Varianz" class="md-footer__link md-footer__link--next" href="../6-eigenschaften-erwartunswert-varianz/" rel="next">
+<div class="md-footer__title">
+<div class="md-ellipsis">
+<span class="md-footer__direction">
+                Next
+              </span>
+              Eigenschaften von Erwartungswerte und Varianz
+            </div>
+</div>
+<div class="md-footer__button md-icon">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4z"></path></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+<div style="display:flex;justify-content:space-between;align-items: center;"> <a href="https://buymeacoffee.com/georgerowlands" target="_blank"><img alt="Buy Me A Coffee" src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;"/></a> <a href="/privacyPolicy" style="margin-left:100px">Privacy Policy</a> </div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"base": "../../..", "features": ["navigation.top"], "translations": {"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing", "select.version.title": "Select version"}, "search": "../../../assets/javascripts/workers/search.ca141e46.min.js"}</script>
+<script src="../../../assets/javascripts/bundle.6baa0517.min.js"></script>
+<script src="../../../javascripts/mathjax.js"></script>
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</body>
+</html>

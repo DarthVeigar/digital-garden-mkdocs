@@ -1,0 +1,1828 @@
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="../../../stylesheets/signatureVector.png" rel="icon"/>
+<meta content="mkdocs-1.2.3, mkdocs-material-8.0.4" name="generator"/>
+<title>Funktionen - George's Digital Garden</title>
+<link href="../../../assets/stylesheets/main.2a4617e2.min.css" rel="stylesheet"/>
+<link href="../../../assets/stylesheets/palette.9204c3b2.min.css" rel="stylesheet"/>
+<meta content="" name="theme-color"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,700%7CRoboto+Mono&amp;display=fallback" rel="stylesheet"/>
+<style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+<link href="../../../stylesheets/extra.css" rel="stylesheet"/>
+<script>function __md_scope(e,t,_){return new URL(_||(t===localStorage?"../../..":"../../.."),location).pathname+"."+e}function __md_get(e,t=localStorage,_){return JSON.parse(t.getItem(__md_scope(e,t,_)))}function __md_set(e,t,_=localStorage,o){try{_.setItem(__md_scope(e,_,o),JSON.stringify(t))}catch(e){}}</script>
+<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-QXV43425YB"),document.addEventListener("DOMContentLoaded",function(){document.forms.search&&document.forms.search.query.addEventListener("blur",function(){this.value&&gtag("event","search",{search_term:this.value})}),"undefined"!=typeof location$&&location$.subscribe(function(e){gtag("config","G-QXV43425YB",{page_path:e.pathname})})})</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QXV43425YB"></script>
+</head>
+<body data-md-color-accent="gray" data-md-color-primary="gray" data-md-color-scheme="slate" dir="ltr">
+<input autocomplete="off" class="md-toggle" data-md-toggle="drawer" id="__drawer" type="checkbox"/>
+<input autocomplete="off" class="md-toggle" data-md-toggle="search" id="__search" type="checkbox"/>
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a class="md-skip" href="#funktionen">
+          Skip to content
+        </a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header" data-md-component="header">
+<nav aria-label="Header" class="md-header__inner md-grid">
+<a aria-label="George's Digital Garden" class="md-header__button md-logo" data-md-component="logo" href="../../.." title="George's Digital Garden">
+<img alt="logo" src="../../../stylesheets/signatureVector.png"/>
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z"></path></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+            George's Digital Garden
+          </span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+            
+              Funktionen
+            
+          </span>
+</div>
+</div>
+</div>
+<label class="md-header__button md-icon" for="__search">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"></path></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input aria-label="Search" autocapitalize="off" autocomplete="off" autocorrect="off" class="md-search__input" data-md-component="search-query" name="query" placeholder="Search" required="" spellcheck="false" type="text"/>
+<label class="md-search__icon md-icon" for="__search">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"></path></svg>
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"></path></svg>
+</label>
+<nav aria-label="Search" class="md-search__options">
+<button aria-label="Clear" class="md-search__icon md-icon" tabindex="-1" type="reset">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"></path></svg>
+</button>
+</nav>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" data-md-scrollfix="">
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+            Initializing search
+          </div>
+<ol class="md-search-result__list"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="md-header__source">
+<a class="md-source" data-md-component="source" href="https://github.com/LuciferUchiha/Digital-Garden" title="Go to repository">
+<div class="md-source__icon md-icon">
+<svg viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"></path></svg>
+</div>
+<div class="md-source__repository">
+    LuciferUchiha/Digital-Garden
+  </div>
+</a>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav aria-label="Navigation" class="md-nav md-nav--primary" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a aria-label="George's Digital Garden" class="md-nav__button md-logo" data-md-component="logo" href="../../.." title="George's Digital Garden">
+<img alt="logo" src="../../../stylesheets/signatureVector.png"/>
+</a>
+    George's Digital Garden
+  </label>
+<div class="md-nav__source">
+<a class="md-source" data-md-component="source" href="https://github.com/LuciferUchiha/Digital-Garden" title="Go to repository">
+<div class="md-source__icon md-icon">
+<svg viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"></path></svg>
+</div>
+<div class="md-source__repository">
+    LuciferUchiha/Digital-Garden
+  </div>
+</a>
+</div>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../..">
+        Welcome!
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../privacyPolicy/">
+        Privacy Policy
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--active md-nav__item--nested">
+<input checked="" class="md-nav__toggle md-toggle" data-md-toggle="__nav_3" id="__nav_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3">
+          Maths
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Maths" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_3">
+<span class="md-nav__icon md-icon"></span>
+          Maths
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Mengenlehre/">
+        Mengenlehre
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../SetTheory/">
+        Basic Set theory
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../TrigonometrischeFunktionen/">
+        Trigonometrische Funktionen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Winkel/">
+        Winkel
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../the-doomsday-rule/">
+        The Doomsday rule
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--active md-nav__item--nested">
+<input checked="" class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_6" id="__nav_3_6" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_6">
+          Analysis
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Analysis" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_6">
+<span class="md-nav__icon md-icon"></span>
+          Analysis
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../1-Mengenlehre/">
+        Mengen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../2-Folgen/">
+        Folgen
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" data-md-toggle="toc" id="__toc" type="checkbox"/>
+<label class="md-nav__link md-nav__link--active" for="__toc">
+          Funktionen
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<a class="md-nav__link md-nav__link--active" href="./">
+        Funktionen
+      </a>
+<nav aria-label="Table of contents" class="md-nav md-nav--secondary">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#funktionseigenschaften">
+    Funktionseigenschaften
+  </a>
+<nav aria-label="Funktionseigenschaften" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#nullstelle">
+    Nullstelle
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#gerade">
+    Gerade
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ungerade">
+    Ungerade
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#polynomfunktion">
+    Polynomfunktion
+  </a>
+<nav aria-label="Polynomfunktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#linearfaktoren">
+    Linearfaktoren
+  </a>
+<nav aria-label="Linearfaktoren" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#zerlegung-in-linearfaktoren">
+    Zerlegung in Linearfaktoren
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rationale-funktion">
+    Rationale Funktion
+  </a>
+<nav aria-label="Rationale Funktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#echt-rationale-funktionen">
+    Echt rationale Funktionen:
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#unecht-rationale-funktionen">
+    Unecht rationale Funktionen:
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#eigenschaften">
+    Eigenschaften
+  </a>
+<nav aria-label="Eigenschaften" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#nullstellen">
+    Nullstellen
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#polstellen">
+    Polstellen
+  </a>
+<nav aria-label="Polstellen" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#pollstelle-k-ter-ordnung">
+    Pollstelle \(k\)-ter Ordnung
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#pollstelle-mit-vorzeichenwechsel">
+    Pollstelle mit Vorzeichenwechsel
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#defintionslucken">
+    Defintionslücken
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#hebbare-definitionslucken">
+    Hebbare Definitionslücken
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#verhalten-rationale-funktionen-im-unendlichen">
+    Verhalten rationale Funktionen im Unendlichen
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#umkehrfunktion">
+    Umkehrfunktion
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#potenzfunktion">
+    Potenzfunktion
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#wurzelfunktion">
+    Wurzelfunktion
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#exponentialfunktion">
+    Exponentialfunktion
+  </a>
+<nav aria-label="Exponentialfunktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rechenregeln-der-exponentialfunktion">
+    Rechenregeln der Exponentialfunktion
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#logarithmusfunktion">
+    Logarithmusfunktion
+  </a>
+<nav aria-label="Logarithmusfunktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rechenregeln-der-logarithmusfunktion">
+    Rechenregeln der Logarithmusfunktion
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#trigonometrische-funktionen">
+    Trigonometrische Funktionen
+  </a>
+<nav aria-label="Trigonometrische Funktionen" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#trigonometrischer-pythagoras">
+    Trigonometrischer Pythagoras
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#sinus">
+    Sinus
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#cosinus">
+    Cosinus
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#tangens">
+    Tangens
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#cotangens">
+    Cotangens
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#grenzwert-einer-funktion">
+    Grenzwert einer Funktion
+  </a>
+<nav aria-label="Grenzwert einer Funktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rechtseitigen-grenzwert">
+    Rechtseitigen Grenzwert
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#linkseitigen-grenzwert">
+    Linkseitigen Grenzwert
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#zusammenfassung-grenzwert-einer-funktion">
+    Zusammenfassung Grenzwert einer Funktion
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rechenregeln-fur-funktionsgrenzwerte">
+    Rechenregeln für Funktionsgrenzwerte
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#stetigkeit">
+    Stetigkeit
+  </a>
+<nav aria-label="Stetigkeit" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#hebbare-unstetigkeitsstelle">
+    Hebbare Unstetigkeitsstelle
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#stetige-funktionen">
+    Stetige Funktionen
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rechenregeln-fur-stetige-funktionen">
+    Rechenregeln für Stetige Funktionen
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#steigung">
+    Steigung
+  </a>
+<nav aria-label="Steigung" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#sekante-differenzenquotient">
+    Sekante -  Differenzenquotient
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#tangente-differenzialkoeffizient">
+    Tangente - Differenzialkoeffizient
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ableitungsfunktion">
+    Ableitungsfunktion
+  </a>
+<nav aria-label="Ableitungsfunktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#hohere-ableitung">
+    Höhere Ableitung
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#differenzierbarkeit-und-stetigkeit">
+    Differenzierbarkeit und Stetigkeit
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../5-Ableitungsregeln/">
+        Ableitungsregeln
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../6-Kurvendiskussion/">
+        Kurvendiskussion anhand von Ableitungen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../7-Anwendungen%20der%20Differentialrechnung/">
+        Anwendungen der Differenzialrechnung
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_7" id="__nav_3_7" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_7">
+          Für Bildverarbeitung
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Für Bildverarbeitung" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_7">
+<span class="md-nav__icon md-icon"></span>
+          Für Bildverarbeitung
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../F%C3%BCr%20Bildverarbeitung/1-Einf%C3%BChrung/">
+        Einführung
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_8" id="__nav_3_8" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_8">
+          Integralrechnung
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Integralrechnung" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_8">
+<span class="md-nav__icon md-icon"></span>
+          Integralrechnung
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/0-integralrechnung/">
+        Integralrechnung
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/1-bestimmte-integral/">
+        Das bestimmte Integral
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/10-mehrfrachintegrale/">
+        Mehrfrachintegrale
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/2-unbestimmte-integral/">
+        Das unbestimmte Integral
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/3-grundintegrale/">
+        Grundintegrale
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/4-elementare-integrationsregeln/">
+        Elementare Integrationsregeln
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/5-integrieren-durch-substitution/">
+        Integration durch Substitutionen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/6-partielle-integration/">
+        Partielle Integration
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/7-integration-durch-partialbruchzerlegung/">
+        Integration durch Partialbruchzerlegung
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/8-numerische-Integrationsmethoden/">
+        Numerische Integrationsmethoden
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/9-uneigentliche-integrale/">
+        Uneigentliche Integrale
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_9" id="__nav_3_9" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_9">
+          Komplexe Zahlen
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Komplexe Zahlen" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_9">
+<span class="md-nav__icon md-icon"></span>
+          Komplexe Zahlen
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Komplexe%20Zahlen/KomplexeZahlenCheatsheet/">
+        Komplexe Zahlen Cheatsheet
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Komplexe%20Zahlen/KomplexeZahlenDetailliert/">
+        Komplexe Zahlen detailliert
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_10" id="__nav_3_10" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_10">
+          Reihen
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Reihen" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_10">
+<span class="md-nav__icon md-icon"></span>
+          Reihen
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/1-reihen/">
+        Reihen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/2-potenzreihen/">
+        Potenzreihen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/3-taylor-reihen/">
+        Taylor-Reihen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/4-fourier-reihen/">
+        Fourier-Reihen
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_11" id="__nav_3_11" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_11">
+          Wahrscheinlichkeitrechnung
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Wahrscheinlichkeitrechnung" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_11">
+<span class="md-nav__icon md-icon"></span>
+          Wahrscheinlichkeitrechnung
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Wahrscheinlichkeitrechnung/1-Kombinatorik/">
+        Kombinatorik
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Wahrscheinlichkeitrechnung/10-bediensysteme/">
+        Bediensysteme
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Wahrscheinlichkeitrechnung/2-grundbegriffe/">
+        Grundbegriffe
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Wahrscheinlichkeitrechnung/3-wahrscheinlichkeit/">
+        Wahrscheinlichkeit
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Wahrscheinlichkeitrechnung/4-diskrete-zufallsvariablen/">
+        Diskrete Zufallsvariablen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Wahrscheinlichkeitrechnung/5-stetige-zufallsvariablen/">
+        Stetige Zufallsvariablen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Wahrscheinlichkeitrechnung/6-eigenschaften-erwartunswert-varianz/">
+        Eigenschaften von Erwartungswerte und Varianz
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Wahrscheinlichkeitrechnung/7-unabhaengige-zufallsvariablen/">
+        Unabhängige Zufallsvariablen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Wahrscheinlichkeitrechnung/8-grenzwertsaetze/">
+        Grenzwertsätze
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Wahrscheinlichkeitrechnung/9-stochastsiche-prozesse/">
+        Stochastische Prozesse
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4" id="__nav_4" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4">
+          Programming
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Programming" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_4">
+<span class="md-nav__icon md-icon"></span>
+          Programming
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/MarkdownExamples/">
+        Markdown Examples
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/RESTfulAPIs/">
+        RESTful API
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_3" id="__nav_4_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_3">
+          Algorithms &amp; Data Structres
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Algorithms &amp; Data Structres" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_3">
+<span class="md-nav__icon md-icon"></span>
+          Algorithms &amp; Data Structres
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/bag-set/">
+        Bag and Set
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/hash-tables/">
+        Hash tables
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/heaps/">
+        Heaps
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/iterator/">
+        Iterator
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/linked-list-stack-queue/">
+        Linked List, Stack &amp; Queue
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_3_6" id="__nav_4_3_6" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_3_6">
+          Trees
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Trees" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_4_3_6">
+<span class="md-nav__icon md-icon"></span>
+          Trees
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/Trees/1-general-definition/">
+        General definition
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/Trees/2-binary-trees/">
+        2 binary trees
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/Trees/3-B-tree/">
+        B-tree
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_3_7" id="__nav_4_3_7" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_3_7">
+          Graphs
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Graphs" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_4_3_7">
+<span class="md-nav__icon md-icon"></span>
+          Graphs
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/1-storing-graphs/">
+        Storing graphs
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/2-topological-sort-ordering/">
+        Topological Sort/Ordering
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/3-graph-traversal/">
+        Graph traversal
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/4-shortest-path/">
+        Shortest Path
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_4" id="__nav_4_4" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_4">
+          Book Summaries
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Book Summaries" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_4">
+<span class="md-nav__icon md-icon"></span>
+          Book Summaries
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Book%20Summaries/introduction-to-machine-learning-with-python/">
+        Introduction to Machine Learning with Python
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_5" id="__nav_4_5" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_5">
+          CPlusPlus
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="CPlusPlus" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_5">
+<span class="md-nav__icon md-icon"></span>
+          CPlusPlus
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CPlusPlus/Advanced/">
+        Advanced Features
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_6" id="__nav_4_6" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_6">
+          CSharp
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="CSharp" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_6">
+<span class="md-nav__icon md-icon"></span>
+          CSharp
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/1-introduction/">
+        Introduction
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/10-parallelism/">
+        Parallelism
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/11-dynamic-and-interop/">
+        Dynamic and Interop
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/12-reflection/">
+        Reflection
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/13-resource-management/">
+        Resource Management
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/2-essentials/">
+        Essentials
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/3-collections-and-generics/">
+        Collections and Generics
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/4-file-io/">
+        Filo I/O
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/5-Inheritance/">
+        Inheritance
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/6-delegates-and-events/">
+        Delegates and events
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/7-advanced/">
+        Advanced
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/8-linq-and-lambdas/">
+        LINQ and Lambdas
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/9-concurrency/">
+        Concurrency
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_7" id="__nav_4_7" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_7">
+          Design Patterns
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Design Patterns" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_7">
+<span class="md-nav__icon md-icon"></span>
+          Design Patterns
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/command/">
+        Command
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/composite/">
+        Composite
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/decorator/">
+        Decorator
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/factory/">
+        Factory
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/observer/">
+        Observer
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/oo-design-principles/">
+        OO Design Principles
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/prototype/">
+        Prototype
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/singelton/">
+        Singelton
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/state/">
+        State
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/strategy/">
+        Strategy
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/template-method/">
+        Template method
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_8" id="__nav_4_8" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_8">
+          Git
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Git" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_8">
+<span class="md-nav__icon md-icon"></span>
+          Git
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Git/CommenProblems/">
+        Common Problems
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Git/Guide/">
+        Guide
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_9" id="__nav_4_9" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_9">
+          Python
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Python" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_9">
+<span class="md-nav__icon md-icon"></span>
+          Python
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_9_1" id="__nav_4_9_1" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_9_1">
+          Pandas
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Pandas" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_4_9_1">
+<span class="md-nav__icon md-icon"></span>
+          Pandas
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/1-Intro/">
+        Pandas Intro
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/2-Filtering/">
+        Filtering
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/3-Sorting/">
+        Sorting
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/4-AddingAndDeleting/">
+        Adding and Deleting
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5" id="__nav_5" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5">
+          Recipes
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Recipes" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_5">
+<span class="md-nav__icon md-icon"></span>
+          Recipes
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_1" id="__nav_5_1" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_1">
+          Breads
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Breads" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_1">
+<span class="md-nav__icon md-icon"></span>
+          Breads
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Breads/KoreanHoneyHotteok/">
+        Korean honey hotteok
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_2" id="__nav_5_2" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_2">
+          Desserts
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Desserts" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_2">
+<span class="md-nav__icon md-icon"></span>
+          Desserts
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Desserts/FakeLemonCheesecake/">
+        Fake lemon cheesecake
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_3" id="__nav_5_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_3">
+          Main disches
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Main disches" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_3">
+<span class="md-nav__icon md-icon"></span>
+          Main disches
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_3_1" id="__nav_5_3_1" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_3_1">
+          Other
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Other" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_5_3_1">
+<span class="md-nav__icon md-icon"></span>
+          Other
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Other/PizzaRolls/">
+        Pizza rolls
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Other/WhiteWineRisotto/">
+        White wine risotto
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_3_2" id="__nav_5_3_2" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_3_2">
+          Poultry
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Poultry" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_5_3_2">
+<span class="md-nav__icon md-icon"></span>
+          Poultry
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Poultry/CurryYogurtChicken/">
+        Curry yogurt chicken
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Poultry/MediterraneanChicken/">
+        Mediterranean chicken
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav aria-label="Table of contents" class="md-nav md-nav--secondary">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#funktionseigenschaften">
+    Funktionseigenschaften
+  </a>
+<nav aria-label="Funktionseigenschaften" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#nullstelle">
+    Nullstelle
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#gerade">
+    Gerade
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ungerade">
+    Ungerade
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#polynomfunktion">
+    Polynomfunktion
+  </a>
+<nav aria-label="Polynomfunktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#linearfaktoren">
+    Linearfaktoren
+  </a>
+<nav aria-label="Linearfaktoren" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#zerlegung-in-linearfaktoren">
+    Zerlegung in Linearfaktoren
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rationale-funktion">
+    Rationale Funktion
+  </a>
+<nav aria-label="Rationale Funktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#echt-rationale-funktionen">
+    Echt rationale Funktionen:
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#unecht-rationale-funktionen">
+    Unecht rationale Funktionen:
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#eigenschaften">
+    Eigenschaften
+  </a>
+<nav aria-label="Eigenschaften" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#nullstellen">
+    Nullstellen
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#polstellen">
+    Polstellen
+  </a>
+<nav aria-label="Polstellen" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#pollstelle-k-ter-ordnung">
+    Pollstelle \(k\)-ter Ordnung
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#pollstelle-mit-vorzeichenwechsel">
+    Pollstelle mit Vorzeichenwechsel
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#defintionslucken">
+    Defintionslücken
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#hebbare-definitionslucken">
+    Hebbare Definitionslücken
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#verhalten-rationale-funktionen-im-unendlichen">
+    Verhalten rationale Funktionen im Unendlichen
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#umkehrfunktion">
+    Umkehrfunktion
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#potenzfunktion">
+    Potenzfunktion
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#wurzelfunktion">
+    Wurzelfunktion
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#exponentialfunktion">
+    Exponentialfunktion
+  </a>
+<nav aria-label="Exponentialfunktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rechenregeln-der-exponentialfunktion">
+    Rechenregeln der Exponentialfunktion
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#logarithmusfunktion">
+    Logarithmusfunktion
+  </a>
+<nav aria-label="Logarithmusfunktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rechenregeln-der-logarithmusfunktion">
+    Rechenregeln der Logarithmusfunktion
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#trigonometrische-funktionen">
+    Trigonometrische Funktionen
+  </a>
+<nav aria-label="Trigonometrische Funktionen" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#trigonometrischer-pythagoras">
+    Trigonometrischer Pythagoras
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#sinus">
+    Sinus
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#cosinus">
+    Cosinus
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#tangens">
+    Tangens
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#cotangens">
+    Cotangens
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#grenzwert-einer-funktion">
+    Grenzwert einer Funktion
+  </a>
+<nav aria-label="Grenzwert einer Funktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rechtseitigen-grenzwert">
+    Rechtseitigen Grenzwert
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#linkseitigen-grenzwert">
+    Linkseitigen Grenzwert
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#zusammenfassung-grenzwert-einer-funktion">
+    Zusammenfassung Grenzwert einer Funktion
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rechenregeln-fur-funktionsgrenzwerte">
+    Rechenregeln für Funktionsgrenzwerte
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#stetigkeit">
+    Stetigkeit
+  </a>
+<nav aria-label="Stetigkeit" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#hebbare-unstetigkeitsstelle">
+    Hebbare Unstetigkeitsstelle
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#stetige-funktionen">
+    Stetige Funktionen
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#rechenregeln-fur-stetige-funktionen">
+    Rechenregeln für Stetige Funktionen
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#steigung">
+    Steigung
+  </a>
+<nav aria-label="Steigung" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#sekante-differenzenquotient">
+    Sekante -  Differenzenquotient
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#tangente-differenzialkoeffizient">
+    Tangente - Differenzialkoeffizient
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ableitungsfunktion">
+    Ableitungsfunktion
+  </a>
+<nav aria-label="Ableitungsfunktion" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#hohere-ableitung">
+    Höhere Ableitung
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#differenzierbarkeit-und-stetigkeit">
+    Differenzierbarkeit und Stetigkeit
+  </a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="funktionen">Funktionen<a class="headerlink" href="#funktionen" title="Permanent link">#</a></h1>
+<p>Eine Funktion <span class="arithmatex">\(f\)</span> ordner jedem Element x einer Defintionsmenge(auch Definitionsbereich genannt) <span class="arithmatex">\(D\)</span> genau ein element <span class="arithmatex">\(y\)</span> einer Wertemenge(Wertebereich) zu.</p>
+<p>Schreibweise: <span class="arithmatex">\(f: D \mapsto W, x\mapsto y\)</span></p>
+<p>Für das dem Element <span class="arithmatex">\(x \in D\)</span> zugeordnete Element der Wertemenge schreibt man im Allgemeinen <span class="arithmatex">\(f(x)\)</span>.</p>
+<p>## Reele Funktion
+Unter einer reellen Funktion <span class="arithmatex">\(f\)</span> versteht man die Abbildung, die jedem <span class="arithmatex">\(x \in D\)</span> mit <span class="arithmatex">\(D \subseteq R\)</span> genau eine reelle Zahl <span class="arithmatex">\(y\)</span> aus einer Wertemenge <span class="arithmatex">\(W\)</span> zuordnet:
+<span class="arithmatex">\(<span class="arithmatex">\(f:x\mapsto y=f(x), D \subseteq R \mapsto W \subseteq R\)</span>\)</span></p>
+<h2 id="funktionseigenschaften">Funktionseigenschaften<a class="headerlink" href="#funktionseigenschaften" title="Permanent link">#</a></h2>
+<h3 id="nullstelle">Nullstelle<a class="headerlink" href="#nullstelle" title="Permanent link">#</a></h3>
+<p>Eine Funktion <span class="arithmatex">\(f\)</span> besitzt eine Nullstelle in <span class="arithmatex">\(x_0\)</span>, falls <span class="arithmatex">\(f(x_0) = 0\)</span> gilt.
+Der Funktionsgraph schneidet die x-Achse in einer Nullstelle der Funktion.</p>
+<h3 id="gerade">Gerade<a class="headerlink" href="#gerade" title="Permanent link">#</a></h3>
+<p>Eine Funktion heisst gerade, falls <span class="arithmatex">\(f(x) = f(−x)\)</span> für alle <span class="arithmatex">\(x\in D\)</span> gilt.
+Der Funktionsgraph einer geraden Funktion ist spiegelsymmetrisch zur y−Achse.
+<div class="highlight"><pre><span></span><code>Die Funktion $f(x)=x^2$ ist gerade.
+</code></pre></div>
+![[Pasted image 20211023194043.png]]</p>
+<h3 id="ungerade">Ungerade<a class="headerlink" href="#ungerade" title="Permanent link">#</a></h3>
+<p>Eine Funktion heißt ungerade, falls <span class="arithmatex">\(f(−x) = −f(x)\)</span> für alle <span class="arithmatex">\(x\in D\)</span> gilt.
+Der Funktionsgraph einer ungerade Funktion ist punktsymmetrisch zum Koordinatenursprung.
+<div class="highlight"><pre><span></span><code>Die Funktion $f(x)=x^3$ ist ungerade.
+</code></pre></div>
+![[Pasted image 20211023194141.png]]</p>
+<h2 id="polynomfunktion">Polynomfunktion<a class="headerlink" href="#polynomfunktion" title="Permanent link">#</a></h2>
+<p>Eine Funktion <span class="arithmatex">\(f: R \mapsto R\)</span> der Form:
+<span class="arithmatex">\(<span class="arithmatex">\(f(x)=a_nx^n+a_{n-1}x^{n-1}+...+a_1x+a_0\)</span>\)</span> mit <span class="arithmatex">\(a_n \neq 0\)</span>
+heisst <strong>Polynom vom Grad</strong> <span class="arithmatex">\(n\)</span>. Die reelen Zahlen <span class="arithmatex">\(a_0,a_1,...,a_n\)</span> heissen <strong>Koeffizienten</strong> der Polynoms.
+<div class="highlight"><pre><span></span><code>$f_1(x)=x^3-x+2$ ist ein Polynom 3. Grades.
+$f_2(x)=2x^7-4x^5+x^2-3x+2$ ist ein Polynom 7. Grades.
+</code></pre></div></p>
+<h3 id="linearfaktoren">Linearfaktoren<a class="headerlink" href="#linearfaktoren" title="Permanent link">#</a></h3>
+<p>Ist <span class="arithmatex">\(x_0\)</span> eine Nullstelle des Polynoms <span class="arithmatex">\(n\)</span>-ten Grades von <span class="arithmatex">\(f\)</span>, dann wäre ein <strong>Linearfaktor</strong> von <span class="arithmatex">\(f\)</span>:
+<span class="arithmatex">\(<span class="arithmatex">\(f(x)=(x-x_0)(b_nx^{n-1}+..+b_2x+b_1)\)</span>\)</span></p>
+<p>Jedes Polynom <span class="arithmatex">\(n\)</span>-ten Grades hat höchstes n verschiedene Nullstellen.
+Besitzt ein Polynom <span class="arithmatex">\(n\)</span>-ten Grades <span class="arithmatex">\(n\)</span> Nullstellen <span class="arithmatex">\(x_1,x_2,..x_n\)</span> dann lässt es sich als Produkt aus <span class="arithmatex">\(n\)</span> Linearfaktoren darstellen:
+<span class="arithmatex">\(<span class="arithmatex">\(f(x)=a_nx^n+a_{n-1}x^{n-1}+a_1x+a_0=a_n(x-x_1)(x-x_2)...(x-x_{n-1})(x-x_n)\)</span>\)</span></p>
+<h4 id="zerlegung-in-linearfaktoren">Zerlegung in Linearfaktoren<a class="headerlink" href="#zerlegung-in-linearfaktoren" title="Permanent link">#</a></h4>
+<p>Die Abspaltung eines Linearfaktors erreicht man am besten mit Polynomdivision.
+<div class="highlight"><pre><span></span><code>$f(x)=x^3-7x^2-10x+16$
+Durch einsetzen, dass $x_1 = {\color{Red}1}$ eine Nullstelle des Polynoms d.h. $f(1) = 0$
+
+$(x^3-7x^2-10x+16) : (x-{\color{Red}1})=x^2-6x-16$
+$\underline{-(x^3-x^2)}$
+$\quad -6x^2-10x$
+$\quad \underline{-(-6x^2+6x)}$
+$\quad \quad -16x+16$
+$\quad\quad \underline{-(-16x+16)}$
+$\quad\quad\quad0$
+
+Wir erhalten dadurch: $f(x)=(x-1)(x^2-6x-16)$. 
+$(x^2-6x-16)$ kann dann weiter mit der Polynomdivision zerteilen um die weiteren Linearfaktoren zu erhalten.
+
+$f(x)=x^3-7x^2-10x+16=(x-1)(x+2)(x-8)$
+</code></pre></div></p>
+<h2 id="rationale-funktion">Rationale Funktion<a class="headerlink" href="#rationale-funktion" title="Permanent link">#</a></h2>
+<p>Eine rationale Funktion ist eine Funktion, die sich als Bruch von zwei [[#Polynomfunktion]] <span class="arithmatex">\(g(x)\)</span> und <span class="arithmatex">\(h(x)\)</span> darstellen lässt.
+<span class="arithmatex">\(<span class="arithmatex">\(f(x)={g(x) \over h(x)}={{a_mx^m+a_{m-1}x^{m-1}+...+a_1x+a_0}\over {b_nx^n+b_{n-1}x^{n-1}+...+b_1x+b_0}}\)</span>\)</span></p>
+<p>Ein [[#Polynomfunktion]] ist eine rationale Funktion wo <span class="arithmatex">\(n=0\)</span>.</p>
+<h3 id="echt-rationale-funktionen">Echt rationale Funktionen:<a class="headerlink" href="#echt-rationale-funktionen" title="Permanent link">#</a></h3>
+<p>Wenn <span class="arithmatex">\(m&lt;n\)</span></p>
+<h3 id="unecht-rationale-funktionen">Unecht rationale Funktionen:<a class="headerlink" href="#unecht-rationale-funktionen" title="Permanent link">#</a></h3>
+<p>Wenn <span class="arithmatex">\(m \geq n\)</span></p>
+<h3 id="eigenschaften">Eigenschaften<a class="headerlink" href="#eigenschaften" title="Permanent link">#</a></h3>
+<p>Sei <span class="arithmatex">\(f(x) = g(x)\overh(x)\)</span> eine rationale Funktion. Mit Zähler und Nenner soweit möglich in Linearfaktoren zerteilt und gemeinsame Linearfaktoren gekürtzt</p>
+<h4 id="nullstellen">Nullstellen<a class="headerlink" href="#nullstellen" title="Permanent link">#</a></h4>
+<p>Die im Zähler(<span class="arithmatex">\(g(x)\)</span>) verbleibenden Linearfaktoren ergeben die <strong>Nullstellen</strong> der Funktion <span class="arithmatex">\(f(x)\)</span>.</p>
+<h4 id="polstellen">Polstellen<a class="headerlink" href="#polstellen" title="Permanent link">#</a></h4>
+<p>Die im Nenner (<span class="arithmatex">\(h(x)\)</span>)verbleibenden Linearfaktoren ergeben die <strong>Polstellen</strong>
+der Funktion <span class="arithmatex">\(f(x)\)</span>.</p>
+<h5 id="pollstelle-k-ter-ordnung">Pollstelle <span class="arithmatex">\(k\)</span>-ter Ordnung<a class="headerlink" href="#pollstelle-k-ter-ordnung" title="Permanent link">#</a></h5>
+<p>Ist Linearfaktor im gekürzten Nenner in <span class="arithmatex">\(k\)</span>-ter Ordnung <span class="arithmatex">\((x − x_0)^k, k \in N\)</span>  dann nennt man die Stelle <span class="arithmatex">\(x_0\)</span> eine Polstelle <span class="arithmatex">\(k\)</span>−ter Ordnung.</p>
+<h5 id="pollstelle-mit-vorzeichenwechsel">Pollstelle mit Vorzeichenwechsel<a class="headerlink" href="#pollstelle-mit-vorzeichenwechsel" title="Permanent link">#</a></h5>
+<p>Es sei <span class="arithmatex">\(x_0\)</span> eine Pollstelle <span class="arithmatex">\(k\)</span>-ter Odnung.
+- Ist <span class="arithmatex">\(k\)</span> gerade, so handelt es sich um eine <strong>Pollstelle ohne Vorzeichenwechsel</strong>.
+- Ist <span class="arithmatex">\(k\)</span> ungerade, so handelt es sich um eine <strong>Pollstelle mit Vorzeichenwechsel</strong>.</p>
+<div class="highlight"><pre><span></span><code>$f(x)={1 \over (x+1)}$ hat bei $x=-1$ eine Pollstelle mit Vorzeichenwechsel.
+$f(x)={1 \over (x-1)^2}$ hat bei $x=1$ eine Pollstelle ohne Vorzeichenwechsel.
+</code></pre></div>
+<h4 id="defintionslucken">Defintionslücken<a class="headerlink" href="#defintionslucken" title="Permanent link">#</a></h4>
+<p>Vor dem kürzen sind die Nullstellen im Nenner(<span class="arithmatex">\(h(x)\)</span>) für rationale Funktionen nicht definiert. Sie müssen explizit aus dem Definitionsbereich der Funktion herausgenommen werden, man spricht von <strong>Definitionslücken</strong>.</p>
+<h4 id="hebbare-definitionslucken">Hebbare Definitionslücken<a class="headerlink" href="#hebbare-definitionslucken" title="Permanent link">#</a></h4>
+<p>Die vollständig weggekürzten Linearfaktoren im Nenner geben die
+<strong>hebbaren Definitionslücken</strong> der Funktion <span class="arithmatex">\(f(x)\)</span> an.</p>
+<h3 id="verhalten-rationale-funktionen-im-unendlichen">Verhalten rationale Funktionen im Unendlichen<a class="headerlink" href="#verhalten-rationale-funktionen-im-unendlichen" title="Permanent link">#</a></h3>
+<p>Genau gleich wie [[2-Folgen#Rationale Folgen]].
+Sei <span class="arithmatex">\(f(x) = {g(x)\over h(x)}\)</span> eine rationale Funktion, dann gilt für den Grenzwert:
+ <span class="arithmatex">\(<span class="arithmatex">\(\lim_{n \to \infty}{f(x)} = \begin{dcases}
+        0, grad\space g &lt; grad \space h \\
+        {a_n\over b_n} , grad \space g=grad \space h \\
+        {a_n\over b_n} * \infty , grad \space g &gt; grad\space h
+\end{dcases}\)</span>\)</span></p>
+<h2 id="umkehrfunktion">Umkehrfunktion<a class="headerlink" href="#umkehrfunktion" title="Permanent link">#</a></h2>
+<p>Eine Funktion <span class="arithmatex">\(f: x \mapsto y, D \mapsto W\)</span> heisst umkehrbar, wenn aus <span class="arithmatex">\(x_1 \neq x_2\)</span> stets folgt <span class="arithmatex">\(f(x_1)\neq f(x_2)\)</span>
+Ist die Funktion umkehrbar, dann gibt es zu jedem <span class="arithmatex">\(y \in W\)</span> genau ein <span class="arithmatex">\(x \ in D\)</span> <span class="arithmatex">\(f^{-1}: y \mapsto f^{-1}(y)=f^{-1}(f(x))=x\)</span> wird <strong>Umkehrfunktion</strong> genannt.
+<div class="highlight"><pre><span></span><code>![[Pasted image 20211024113010.png]]
+</code></pre></div></p>
+<h2 id="potenzfunktion">Potenzfunktion<a class="headerlink" href="#potenzfunktion" title="Permanent link">#</a></h2>
+<p>[[#Polynomfunktion]] der Form <span class="arithmatex">\(p: x \mapsto ax^n, R \mapsto R\)</span> für <span class="arithmatex">\(a,n \in R\)</span>![[Pasted image 20211024113631.png|300]]
+[[#Potenzfunktion]] haben [[#Wurzelfunktion]] als [[#Umkehrfunktion]] und umgekehrt.</p>
+<div class="highlight"><pre><span></span><code>$p(x) = x^2$ hat $p^{-1}(x)=\sqrt{x} = x^{1 \over 2}$
+$p(x) = x^3$ hat $p^{-1}(x)=\sqrt[3]{x} = x^{1 \over 3}$
+</code></pre></div>
+<h2 id="wurzelfunktion">Wurzelfunktion<a class="headerlink" href="#wurzelfunktion" title="Permanent link">#</a></h2>
+<p>Die Funktion<span class="arithmatex">\(p^{-1}: x \mapsto\sqrt[n]{x}\)</span> für n gerade <span class="arithmatex">\(R^+ \mapsto R^+\)</span>, für n ungerade <span class="arithmatex">\(R \mapsto R\)</span> heisst <span class="arithmatex">\(n\)</span>-te Wurzerlfunktion mit <span class="arithmatex">\(n \in N\)</span>.</p>
+<h2 id="exponentialfunktion">Exponentialfunktion<a class="headerlink" href="#exponentialfunktion" title="Permanent link">#</a></h2>
+<p><span class="arithmatex">\(f: x \mapsto e^x\)</span> mit <span class="arithmatex">\(e=2.71828...=\)</span> Eulersche Zahl heisst Exponentialfunktion.
+![[Pasted image 20211024114845.png]]</p>
+<h3 id="rechenregeln-der-exponentialfunktion">Rechenregeln der Exponentialfunktion<a class="headerlink" href="#rechenregeln-der-exponentialfunktion" title="Permanent link">#</a></h3>
+<ul>
+<li><span class="arithmatex">\(e^0=1\)</span></li>
+<li><span class="arithmatex">\(e^{x+y}=e^x*e^y\)</span></li>
+<li><span class="arithmatex">\(e^{-x}=(e^x)^-1={1 \over e^x}\)</span></li>
+<li><span class="arithmatex">\(e^{nx}=(e^x)^n\)</span></li>
+<li><span class="arithmatex">\(e^{1 \over n}=\sqrt[n]{e}\)</span></li>
+</ul>
+<h2 id="logarithmusfunktion">Logarithmusfunktion<a class="headerlink" href="#logarithmusfunktion" title="Permanent link">#</a></h2>
+<p>Die [[#Umkehrfunktion]] zu [[#Exponentialfunktion]] wird <strong>natürliche Logarithmusfunktion</strong> genannt. <span class="arithmatex">\(f: x \mapto ln(x), R^+ \mapsto R\)</span></p>
+<h3 id="rechenregeln-der-logarithmusfunktion">Rechenregeln der Logarithmusfunktion<a class="headerlink" href="#rechenregeln-der-logarithmusfunktion" title="Permanent link">#</a></h3>
+<ul>
+<li><span class="arithmatex">\(ln(1)=0\)</span></li>
+<li><span class="arithmatex">\(ln(x*y)=ln(x)+ln(y)\)</span></li>
+<li><span class="arithmatex">\(ln(x^n)= n*ln(x)\)</span></li>
+<li><span class="arithmatex">\(ln(e^x)=x ln(e) = x\)</span> weil <span class="arithmatex">\(ln(e)=1\)</span></li>
+</ul>
+<h2 id="trigonometrische-funktionen">Trigonometrische Funktionen<a class="headerlink" href="#trigonometrische-funktionen" title="Permanent link">#</a></h2>
+<p>![[Pasted image 20211024151724.png|300]]
+![[Pasted image 20211024151842.png|300]]
+![[Pasted image 20211024151948.png|300]]
+Sinus- und Cosinusfunktion sind periodisch mit der Periode <span class="arithmatex">\(2\pi\)</span>, d.h. es gilt
+<span class="arithmatex">\(f(x)=f(x+k*2\pi), k \in Z\)</span></p>
+<p>Die Funktionsgraphen von Sinus- und Cosinusfunktion sind kongruent. Durch Verschiebung um <span class="arithmatex">\(2\pi\)</span> nach links, geht die Cosinus-Kurve aus der Sinus-Kurve hervor.</p>
+<h3 id="trigonometrischer-pythagoras">Trigonometrischer Pythagoras<a class="headerlink" href="#trigonometrischer-pythagoras" title="Permanent link">#</a></h3>
+<div class="arithmatex">\[sin^2(a)+cos^2(a)=1\]</div>
+<h3 id="sinus">Sinus<a class="headerlink" href="#sinus" title="Permanent link">#</a></h3>
+<p><span class="arithmatex">\(sin: x \mapsto sin(x), R \mapsto [-1,1]\)</span></p>
+<h3 id="cosinus">Cosinus<a class="headerlink" href="#cosinus" title="Permanent link">#</a></h3>
+<p><span class="arithmatex">\(cos: x \mapsto cos(x), R \mapsto [-1,1]\)</span></p>
+<h3 id="tangens">Tangens<a class="headerlink" href="#tangens" title="Permanent link">#</a></h3>
+<h3 id="cotangens">Cotangens<a class="headerlink" href="#cotangens" title="Permanent link">#</a></h3>
+<h2 id="grenzwert-einer-funktion">Grenzwert einer Funktion<a class="headerlink" href="#grenzwert-einer-funktion" title="Permanent link">#</a></h2>
+<p><span class="arithmatex">\(<span class="arithmatex">\(f(x)={1-x^3-cos(2x)}\over x^2\)</span>\)</span> ist für <span class="arithmatex">\(x=0\)</span> nicht definiert, hier besteht eine Definitionslücke. Wir können den Funktionswert an der Stelle <span class="arithmatex">\(x = 0\)</span>zwar nicht berechnen, aber mit einer Folge <span class="arithmatex">\(x_n\)</span> beliebig nahe an die Definitionslücke herantasten.</p>
+<h3 id="rechtseitigen-grenzwert">Rechtseitigen Grenzwert<a class="headerlink" href="#rechtseitigen-grenzwert" title="Permanent link">#</a></h3>
+<p>Die Folge <span class="arithmatex">\(x_n=1\over n\)</span> für <span class="arithmatex">\(n \to \infty\)</span> konvergiert gegen 0. Wir können somit die Folgenglieder in die Funktion einsetzen:
+![[Pasted image 20211024101445.png]]
+Wir vermuten, dass die Funktionswerte gegen den Grenzwert 2 konvergieren.
+Es gilt also für jede beliebige Folge <span class="arithmatex">\(x_n \to 0\)</span>, dass <span class="arithmatex">\(f(x_n) \to 2\)</span> gilt. Man schreibt daher:
+<span class="arithmatex">\(<span class="arithmatex">\(\lim_{n \to \infty}{f(x_n)}=\lim_{x \to \infty,(x&gt;0)}{f(x)}=2\)</span>\)</span> und bezeichnet diesen Wert als den <strong>rechtseitigen Grenzwert</strong> der Funktion <span class="arithmatex">\(f(x)\)</span> an der Stelle <span class="arithmatex">\(x=0\)</span></p>
+<h3 id="linkseitigen-grenzwert">Linkseitigen Grenzwert<a class="headerlink" href="#linkseitigen-grenzwert" title="Permanent link">#</a></h3>
+<p>Wir wollen nun eine Folge betrachten, die sich von links dem Wert 0 nähert. Z.B <span class="arithmatex">\(x_n=-1\over n\)</span>. Hier erhalten wie folgende Wertetabelle beim einsetzen:
+![[Pasted image 20211024102226.png]]
+Aus der Wertetabelle entnehmen wir auch hier, dass die Folge der Funktionswerte <span class="arithmatex">\(f(x_n)\)</span> gegen den Wert 2 konvergiert.
+Man schreibt daher:
+<span class="arithmatex">\(<span class="arithmatex">\(\lim_{n \to \infty}{f(x_n)}=\lim_{x \to \infty,(x&lt;0)}{f(x)}=2\)</span>\)</span> und bezeichnet diesen Wert als den <strong>linkseitigen Grenzwert</strong> der Funktion <span class="arithmatex">\(f(x)\)</span> an der Stelle <span class="arithmatex">\(x=0\)</span></p>
+<h3 id="zusammenfassung-grenzwert-einer-funktion">Zusammenfassung Grenzwert einer Funktion<a class="headerlink" href="#zusammenfassung-grenzwert-einer-funktion" title="Permanent link">#</a></h3>
+<p>Betrachtet man bei der Grenzwertbetrachtung einer Funktion <span class="arithmatex">\(f\)</span> an der Stelle <span class="arithmatex">\(x_0\)</span> nur Zahlenfolgen <span class="arithmatex">\(x_n\)</span>, die kleinere Werte als <span class="arithmatex">\(x_0\)</span> enthalten, dann bezeichnet man den Grenzwert als [[#Linkseitigen Grenzwert]]
+<span class="arithmatex">\(<span class="arithmatex">\(\lim_{x \to x_0,(x&lt;x_0)}{f(x)}=\lim_{h \to 0,(h&gt;0)}{f(x_0-h)}=G_L\)</span>\)</span> 
+Zahlenfolgen mit grösseren Werten als <span class="arithmatex">\(x_0\)</span> erzeugen den [[#Rechtseitigen Grenzwert]]
+<span class="arithmatex">\(<span class="arithmatex">\(\lim_{x \to x_0,(x&gt;x_0)}{f(x)}=\lim_{h \to 0,(h&gt;0)}{f(x_0+h)}=G_R\)</span>\)</span> </p>
+<p>Streben für jede gegen <span class="arithmatex">\(x_0\)</span> konvergente Zahlenfolge <span class="arithmatex">\(x_n\)</span> die Funktionswerte <span class="arithmatex">\(f(x_n)\)</span> gegen denselben Wert <span class="arithmatex">\(G\)</span>, dann besitzt die Funktion <span class="arithmatex">\(f\)</span> an der Stelle <span class="arithmatex">\(x_0\)</span> den Grenzwert <span class="arithmatex">\(G\)</span>
+<span class="arithmatex">\(<span class="arithmatex">\(\lim_{x \to x_0}{f(x)}=G=G_R=G_L\)</span>\)</span> </p>
+<div class="highlight"><pre><span></span><code>![[Pasted image 20211024103811.png]]
+![[Pasted image 20211024103826.png]]
+</code></pre></div>
+<h2 id="rechenregeln-fur-funktionsgrenzwerte">Rechenregeln für Funktionsgrenzwerte<a class="headerlink" href="#rechenregeln-fur-funktionsgrenzwerte" title="Permanent link">#</a></h2>
+<p>Seien <span class="arithmatex">\(f\)</span> und <span class="arithmatex">\(g\)</span> zwei Funktionen mit dem gleichen Grenzwerten <span class="arithmatex">\(G,F\)</span> bei <span class="arithmatex">\(x_0\)</span> dann gilt:
+- <span class="arithmatex">\(\lim_{x \to x_0}{(f(x)\pm g(x))}=F\pm G\)</span>
+- <span class="arithmatex">\(\lim_{x \to x_0}{(f(x)*g(x))}=F*G\)</span>
+- <span class="arithmatex">\(\lim_{x \to x_0}{(f(x)\over g(x))}=F\over G\)</span> für <span class="arithmatex">\(g(x_0) \neq 0\)</span> und <span class="arithmatex">\(G \neq 0\)</span></p>
+<h2 id="stetigkeit">Stetigkeit<a class="headerlink" href="#stetigkeit" title="Permanent link">#</a></h2>
+<p>Eine Funktion heisst stetig, wenn ihr Graph kein Loch und keinen Sprung aufweist, d.h. wenn man beim Zeichnen ihres Graphen den Stift nicht absetzen muss.</p>
+<p>Eine Funktion heisst an einer Stelle <span class="arithmatex">\(x = x_0\)</span> stetig, wenn der Grenzwert von <span class="arithmatex">\(f(x)\)</span> für <span class="arithmatex">\(x \to x_0\)</span> existiert und mit dem Funktionswert an der Stelle <span class="arithmatex">\(x_0\)</span> übereinstimmt:
+<span class="arithmatex">\(<span class="arithmatex">\(\lim_{x \to x_0}{f(x)}=f(x_0)\)</span>\)</span></p>
+<p>Eine Funktion, die an jeder Stelle ihres Definitionsbereiches <span class="arithmatex">\(D\)</span> stetig ist, nennt man eine <strong>stetige Funktion</strong> (auf <span class="arithmatex">\(D\)</span>).<br/>
+Existiert der Grenzwert hingegen nicht oder ist er nicht gleich wie der Funktionswert, so ist die Funktion an dieser Stelle <strong>unstetig</strong>.
+ <code>ad-example
+![[Pasted image 20211024104343.png]]</code></p>
+<h3 id="hebbare-unstetigkeitsstelle">Hebbare Unstetigkeitsstelle<a class="headerlink" href="#hebbare-unstetigkeitsstelle" title="Permanent link">#</a></h3>
+<p>Wenn bei einer Funktion f der linksseitige Grenzwert und der rechtsseitige Grenzwert existieren und gleich sind aber nicht mit dem Funktionswert <span class="arithmatex">\(f(x_0)\)</span> übereinstimmen oder die funktion an <span class="arithmatex">\(x_0\)</span> nicht definiert ist, dann kann man eine neue Funktion definieren, die an der Stelle <span class="arithmatex">\(x_0\)</span> stetig ist. Die Stelle <span class="arithmatex">\(x_0\)</span> heisst <strong>hebbare Unstetigkeitsstelle</strong>
+<span class="arithmatex">\(<span class="arithmatex">\(\hat{f}=\begin{dcases}
+        f(x), x\neq x_0 \\
+        G, x=x_0
+\end{dcases}\)</span>\)</span></p>
+<h3 id="stetige-funktionen">Stetige Funktionen<a class="headerlink" href="#stetige-funktionen" title="Permanent link">#</a></h3>
+<ul>
+<li>[[#Polynomfunktion]] sind für <span class="arithmatex">\(R\)</span> stetig.</li>
+<li>Exponentialfunktionen <span class="arithmatex">\(f(x)=a^x, (a &gt; 0, 1\neq 0)\)</span> sind für <span class="arithmatex">\(R\)</span> stetig.  </li>
+<li>Logarithmusfunktionen <span class="arithmatex">\(f(x)=log_a(x), (a &gt; 0, 1\neq 0)\)</span> sind für <span class="arithmatex">\(x&gt;0\)</span> stetig.</li>
+<li>Trigonometrsiche Funktionen <span class="arithmatex">\(cos(x), sin(x)\)</span> sind für <span class="arithmatex">\(R\)</span> stetig.</li>
+<li>Hyperbelfunktionen <span class="arithmatex">\(sinh(x), cosh(x), tanh(x))\)</span>sind für R stetig.</li>
+</ul>
+<h3 id="rechenregeln-fur-stetige-funktionen">Rechenregeln für Stetige Funktionen<a class="headerlink" href="#rechenregeln-fur-stetige-funktionen" title="Permanent link">#</a></h3>
+<p>Sind die Funktionen <span class="arithmatex">\(f\)</span> und <span class="arithmatex">\(g\)</span> auf ihrem ganzen Definitionsbereich stetig, insbesonders an der Stelle <span class="arithmatex">\(x_0\)</span> gilt:
+- <span class="arithmatex">\(f \pm g\)</span> ist ebenfalls stetig in <span class="arithmatex">\(x_0\)</span>
+- <span class="arithmatex">\(f * g\)</span> ist ebenfalls stetig in <span class="arithmatex">\(x_0\)</span>
+- <span class="arithmatex">\(f \over g\)</span> ist ebenfalls stetig in <span class="arithmatex">\(x_0\)</span>, falls <span class="arithmatex">\(g(x_0) \neq 0\)</span>
+- Die Komposition von <span class="arithmatex">\(f \circ g\)</span> ist ebenfalls an der Stelle <span class="arithmatex">\(x_0\)</span> stetig</p>
+<h2 id="steigung">Steigung<a class="headerlink" href="#steigung" title="Permanent link">#</a></h2>
+<p>Die allgemeine Geradengleichung lautet:
+<span class="arithmatex">\(<span class="arithmatex">\(g(x)=m*(x-x_0)+y_0\)</span>\)</span>
+<span class="arithmatex">\(m\)</span> ist dann die Steigung der Geraden.</p>
+<h3 id="sekante-differenzenquotient">Sekante -  Differenzenquotient<a class="headerlink" href="#sekante-differenzenquotient" title="Permanent link">#</a></h3>
+<p>Eine Gerade durch 2 Punkte <span class="arithmatex">\(P_0(x_0/f(x_0))\)</span> und <span class="arithmatex">\(P_1(x_1/f(x_1))\)</span> heisst <strong>Sekante</strong>.
+Die Steigung der Sekante wird <strong>Differenzenquotient</strong> genannt.
+<span class="arithmatex">\(<span class="arithmatex">\(m={\Delta f \over \Delta x }={{f(x1)-f(x_0)} \over {x_1-x_0}}={f(x_0 + \Delta x)-f(x_0)\over \Delta x}\)</span>\)</span>
+Gleichung der Sekante lautet: <span class="arithmatex">\(g(x)=m*(x-x_0)+f(x_0)\)</span>
+![[Pasted image 20211024153819.png]]</p>
+<h3 id="tangente-differenzialkoeffizient">Tangente - Differenzialkoeffizient<a class="headerlink" href="#tangente-differenzialkoeffizient" title="Permanent link">#</a></h3>
+<p>Eine <strong>Tangente</strong> einer Funktion <span class="arithmatex">\(f\)</span> im Punkt <span class="arithmatex">\(x_0\)</span> ist eine Gerade durch einen Punkt <span class="arithmatex">\(P(x_0/f(x_0))\)</span>. Der Grenzwert des [[#Sekante - Differenzenquotient]] wird als <strong>Differnzialkoeffizient</strong>, dafür gibt es verschiedende Schreibweisen:</p>
+<div class="arithmatex">\[f'(x_0)=\lim_{\Delta x \to x_0}{f(x_0 + \Delta x)-f(x_0)\over \Delta x}=\lim_{\Delta x \to x_0}{\Delta f \over \Delta x}={df \over dx}=\lim_{h \to x_0}{{f(x+h)-f(x)}\over h}\]</div>
+<p>Gleichung der Tangente lautet: <span class="arithmatex">\(g(x)=f(x_0)+f'(x_0)*(x-x_0)\)</span></p>
+<p>Existiert der Grenzwert des Differenzenquotienten dann nennt man die Funktion <strong>differenzierbar</strong> an der Stelle <span class="arithmatex">\(x_0\)</span>. Der Grenzwert wird als <strong>Ableitung</strong> der Funktion <span class="arithmatex">\(f\)</span> an der Stelle <span class="arithmatex">\(x_0\)</span>.</p>
+<div class="highlight"><pre><span></span><code>![[Pasted image 20211024155332.png]]
+</code></pre></div>
+<h2 id="ableitungsfunktion">Ableitungsfunktion<a class="headerlink" href="#ableitungsfunktion" title="Permanent link">#</a></h2>
+<p>Die Funktion <span class="arithmatex">\(f': x \mapsto f'(x)\)</span> heisst die Ableitungsfunktion von <span class="arithmatex">\(f(x)\)</span> oder kurz <strong>Ableitung von</strong> <span class="arithmatex">\(f()x\)</span>.
+Die Ableitungsfunktion ordnet jedem Wert x die Steigung der Tangente an der Stelle x zu.</p>
+<h3 id="hohere-ableitung">Höhere Ableitung<a class="headerlink" href="#hohere-ableitung" title="Permanent link">#</a></h3>
+<p>Exisitiert zu einer Funktion <span class="arithmatex">\(f\)</span> Ableitung <span class="arithmatex">\(f'\)</span> und ist <span class="arithmatex">\(f'(x)\)</span> wieder differenzierbar, so bezeichnet man deren Ableitung als zweite Ableitung <span class="arithmatex">\(f''(x)\)</span>. Es gilt also <span class="arithmatex">\(f''=(f')'\)</span>
+Die <span class="arithmatex">\(n\)</span>-te Ableitung für <span class="arithmatex">\(n&gt;3\)</span> schreibt man <span class="arithmatex">\(f^{(n)}\)</span>, die Funktion ist dann <span class="arithmatex">\(n\)</span>-mal differenzierbar.</p>
+<h2 id="differenzierbarkeit-und-stetigkeit">Differenzierbarkeit und Stetigkeit<a class="headerlink" href="#differenzierbarkeit-und-stetigkeit" title="Permanent link">#</a></h2>
+<ul>
+<li>Jede differenzierbare Funktion ist auch stetig und hat an allen Stellen eine eindeutige Steigung.</li>
+<li>Ist eine Funktion <span class="arithmatex">\(f\)</span> an der Stelle <span class="arithmatex">\(x_0\)</span> nicht stetig, dann ist sie dort auch nicht differenzierbar.</li>
+</ul>
+</article>
+</div>
+</div>
+<a class="md-top md-icon" data-md-component="top" data-md-state="hidden" href="#">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path></svg>
+            Back to top
+          </a>
+</main>
+<footer class="md-footer">
+<nav aria-label="Footer" class="md-footer__inner md-grid">
+<a aria-label="Previous: Folgen" class="md-footer__link md-footer__link--prev" href="../2-Folgen/" rel="prev">
+<div class="md-footer__button md-icon">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"></path></svg>
+</div>
+<div class="md-footer__title">
+<div class="md-ellipsis">
+<span class="md-footer__direction">
+                Previous
+              </span>
+              Folgen
+            </div>
+</div>
+</a>
+<a aria-label="Next: Ableitungsregeln" class="md-footer__link md-footer__link--next" href="../5-Ableitungsregeln/" rel="next">
+<div class="md-footer__title">
+<div class="md-ellipsis">
+<span class="md-footer__direction">
+                Next
+              </span>
+              Ableitungsregeln
+            </div>
+</div>
+<div class="md-footer__button md-icon">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4z"></path></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+<div style="display:flex;justify-content:space-between;align-items: center;"> <a href="https://buymeacoffee.com/georgerowlands" target="_blank"><img alt="Buy Me A Coffee" src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;"/></a> <a href="/privacyPolicy" style="margin-left:100px">Privacy Policy</a> </div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"base": "../../..", "features": ["navigation.top"], "translations": {"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing", "select.version.title": "Select version"}, "search": "../../../assets/javascripts/workers/search.ca141e46.min.js"}</script>
+<script src="../../../assets/javascripts/bundle.6baa0517.min.js"></script>
+<script src="../../../javascripts/mathjax.js"></script>
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</body>
+</html>

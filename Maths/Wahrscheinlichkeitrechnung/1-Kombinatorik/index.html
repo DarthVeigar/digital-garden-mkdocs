@@ -1,0 +1,1355 @@
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="../../../stylesheets/signatureVector.png" rel="icon"/>
+<meta content="mkdocs-1.2.3, mkdocs-material-8.0.4" name="generator"/>
+<title>Kombinatorik - George's Digital Garden</title>
+<link href="../../../assets/stylesheets/main.2a4617e2.min.css" rel="stylesheet"/>
+<link href="../../../assets/stylesheets/palette.9204c3b2.min.css" rel="stylesheet"/>
+<meta content="" name="theme-color"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,700%7CRoboto+Mono&amp;display=fallback" rel="stylesheet"/>
+<style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+<link href="../../../stylesheets/extra.css" rel="stylesheet"/>
+<script>function __md_scope(e,t,_){return new URL(_||(t===localStorage?"../../..":"../../.."),location).pathname+"."+e}function __md_get(e,t=localStorage,_){return JSON.parse(t.getItem(__md_scope(e,t,_)))}function __md_set(e,t,_=localStorage,o){try{_.setItem(__md_scope(e,_,o),JSON.stringify(t))}catch(e){}}</script>
+<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-QXV43425YB"),document.addEventListener("DOMContentLoaded",function(){document.forms.search&&document.forms.search.query.addEventListener("blur",function(){this.value&&gtag("event","search",{search_term:this.value})}),"undefined"!=typeof location$&&location$.subscribe(function(e){gtag("config","G-QXV43425YB",{page_path:e.pathname})})})</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QXV43425YB"></script>
+</head>
+<body data-md-color-accent="gray" data-md-color-primary="gray" data-md-color-scheme="slate" dir="ltr">
+<input autocomplete="off" class="md-toggle" data-md-toggle="drawer" id="__drawer" type="checkbox"/>
+<input autocomplete="off" class="md-toggle" data-md-toggle="search" id="__search" type="checkbox"/>
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a class="md-skip" href="#kombinatorik">
+          Skip to content
+        </a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header" data-md-component="header">
+<nav aria-label="Header" class="md-header__inner md-grid">
+<a aria-label="George's Digital Garden" class="md-header__button md-logo" data-md-component="logo" href="../../.." title="George's Digital Garden">
+<img alt="logo" src="../../../stylesheets/signatureVector.png"/>
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z"></path></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+            George's Digital Garden
+          </span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+            
+              Kombinatorik
+            
+          </span>
+</div>
+</div>
+</div>
+<label class="md-header__button md-icon" for="__search">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"></path></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input aria-label="Search" autocapitalize="off" autocomplete="off" autocorrect="off" class="md-search__input" data-md-component="search-query" name="query" placeholder="Search" required="" spellcheck="false" type="text"/>
+<label class="md-search__icon md-icon" for="__search">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"></path></svg>
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"></path></svg>
+</label>
+<nav aria-label="Search" class="md-search__options">
+<button aria-label="Clear" class="md-search__icon md-icon" tabindex="-1" type="reset">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"></path></svg>
+</button>
+</nav>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" data-md-scrollfix="">
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+            Initializing search
+          </div>
+<ol class="md-search-result__list"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="md-header__source">
+<a class="md-source" data-md-component="source" href="https://github.com/LuciferUchiha/Digital-Garden" title="Go to repository">
+<div class="md-source__icon md-icon">
+<svg viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"></path></svg>
+</div>
+<div class="md-source__repository">
+    LuciferUchiha/Digital-Garden
+  </div>
+</a>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav aria-label="Navigation" class="md-nav md-nav--primary" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a aria-label="George's Digital Garden" class="md-nav__button md-logo" data-md-component="logo" href="../../.." title="George's Digital Garden">
+<img alt="logo" src="../../../stylesheets/signatureVector.png"/>
+</a>
+    George's Digital Garden
+  </label>
+<div class="md-nav__source">
+<a class="md-source" data-md-component="source" href="https://github.com/LuciferUchiha/Digital-Garden" title="Go to repository">
+<div class="md-source__icon md-icon">
+<svg viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"></path></svg>
+</div>
+<div class="md-source__repository">
+    LuciferUchiha/Digital-Garden
+  </div>
+</a>
+</div>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../..">
+        Welcome!
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../privacyPolicy/">
+        Privacy Policy
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--active md-nav__item--nested">
+<input checked="" class="md-nav__toggle md-toggle" data-md-toggle="__nav_3" id="__nav_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3">
+          Maths
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Maths" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_3">
+<span class="md-nav__icon md-icon"></span>
+          Maths
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Mengenlehre/">
+        Mengenlehre
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../SetTheory/">
+        Basic Set theory
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../TrigonometrischeFunktionen/">
+        Trigonometrische Funktionen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Winkel/">
+        Winkel
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../the-doomsday-rule/">
+        The Doomsday rule
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_6" id="__nav_3_6" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_6">
+          Analysis
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Analysis" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_6">
+<span class="md-nav__icon md-icon"></span>
+          Analysis
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/1-Mengenlehre/">
+        Mengen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/2-Folgen/">
+        Folgen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/4-Funktionen/">
+        Funktionen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/5-Ableitungsregeln/">
+        Ableitungsregeln
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/6-Kurvendiskussion/">
+        Kurvendiskussion anhand von Ableitungen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Analysis/7-Anwendungen%20der%20Differentialrechnung/">
+        Anwendungen der Differenzialrechnung
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_7" id="__nav_3_7" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_7">
+          Für Bildverarbeitung
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Für Bildverarbeitung" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_7">
+<span class="md-nav__icon md-icon"></span>
+          Für Bildverarbeitung
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../F%C3%BCr%20Bildverarbeitung/1-Einf%C3%BChrung/">
+        Einführung
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_8" id="__nav_3_8" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_8">
+          Integralrechnung
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Integralrechnung" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_8">
+<span class="md-nav__icon md-icon"></span>
+          Integralrechnung
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/0-integralrechnung/">
+        Integralrechnung
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/1-bestimmte-integral/">
+        Das bestimmte Integral
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/10-mehrfrachintegrale/">
+        Mehrfrachintegrale
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/2-unbestimmte-integral/">
+        Das unbestimmte Integral
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/3-grundintegrale/">
+        Grundintegrale
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/4-elementare-integrationsregeln/">
+        Elementare Integrationsregeln
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/5-integrieren-durch-substitution/">
+        Integration durch Substitutionen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/6-partielle-integration/">
+        Partielle Integration
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/7-integration-durch-partialbruchzerlegung/">
+        Integration durch Partialbruchzerlegung
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/8-numerische-Integrationsmethoden/">
+        Numerische Integrationsmethoden
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Integralrechnung/9-uneigentliche-integrale/">
+        Uneigentliche Integrale
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_9" id="__nav_3_9" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_9">
+          Komplexe Zahlen
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Komplexe Zahlen" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_9">
+<span class="md-nav__icon md-icon"></span>
+          Komplexe Zahlen
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Komplexe%20Zahlen/KomplexeZahlenCheatsheet/">
+        Komplexe Zahlen Cheatsheet
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Komplexe%20Zahlen/KomplexeZahlenDetailliert/">
+        Komplexe Zahlen detailliert
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_10" id="__nav_3_10" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_10">
+          Reihen
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Reihen" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_10">
+<span class="md-nav__icon md-icon"></span>
+          Reihen
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/1-reihen/">
+        Reihen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/2-potenzreihen/">
+        Potenzreihen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/3-taylor-reihen/">
+        Taylor-Reihen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Reihen/4-fourier-reihen/">
+        Fourier-Reihen
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--active md-nav__item--nested">
+<input checked="" class="md-nav__toggle md-toggle" data-md-toggle="__nav_3_11" id="__nav_3_11" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_11">
+          Wahrscheinlichkeitrechnung
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Wahrscheinlichkeitrechnung" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_11">
+<span class="md-nav__icon md-icon"></span>
+          Wahrscheinlichkeitrechnung
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" data-md-toggle="toc" id="__toc" type="checkbox"/>
+<label class="md-nav__link md-nav__link--active" for="__toc">
+          Kombinatorik
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<a class="md-nav__link md-nav__link--active" href="./">
+        Kombinatorik
+      </a>
+<nav aria-label="Table of contents" class="md-nav md-nav--secondary">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#fakultat">
+    Fakultät
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#binomialkoeffizient">
+    Binomialkoeffizient
+  </a>
+<nav aria-label="Binomialkoeffizient" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#fur-wahrscheinlichkeiten">
+    Für Wahrscheinlichkeiten
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#fur-binomische-terme">
+    Für Binomische Terme
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#pascalsches-dreieck">
+    Pascalsches Dreieck
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#urnenmodel">
+    Urnenmodel
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#permutation">
+    Permutation
+  </a>
+<nav aria-label="Permutation" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ohne-wiederholung">
+    Ohne Wiederholung
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#mit-wiederholung">
+    Mit Wiederholung
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#kombination">
+    Kombination
+  </a>
+<nav aria-label="Kombination" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ohne-zurucklegen">
+    Ohne Zurücklegen
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#mit-zurucklegen">
+    Mit Zurücklegen
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#variation">
+    Variation
+  </a>
+<nav aria-label="Variation" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ohne-zurucklegen_1">
+    Ohne Zurücklegen
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#mit-zurucklegen_1">
+    Mit Zurücklegen
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#zusammenfassung">
+    Zusammenfassung
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../10-bediensysteme/">
+        Bediensysteme
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../2-grundbegriffe/">
+        Grundbegriffe
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../3-wahrscheinlichkeit/">
+        Wahrscheinlichkeit
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../4-diskrete-zufallsvariablen/">
+        Diskrete Zufallsvariablen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../5-stetige-zufallsvariablen/">
+        Stetige Zufallsvariablen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../6-eigenschaften-erwartunswert-varianz/">
+        Eigenschaften von Erwartungswerte und Varianz
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../7-unabhaengige-zufallsvariablen/">
+        Unabhängige Zufallsvariablen
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../8-grenzwertsaetze/">
+        Grenzwertsätze
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../9-stochastsiche-prozesse/">
+        Stochastische Prozesse
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4" id="__nav_4" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4">
+          Programming
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Programming" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_4">
+<span class="md-nav__icon md-icon"></span>
+          Programming
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/MarkdownExamples/">
+        Markdown Examples
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/RESTfulAPIs/">
+        RESTful API
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_3" id="__nav_4_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_3">
+          Algorithms &amp; Data Structres
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Algorithms &amp; Data Structres" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_3">
+<span class="md-nav__icon md-icon"></span>
+          Algorithms &amp; Data Structres
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/bag-set/">
+        Bag and Set
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/hash-tables/">
+        Hash tables
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/heaps/">
+        Heaps
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/iterator/">
+        Iterator
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/linked-list-stack-queue/">
+        Linked List, Stack &amp; Queue
+      </a>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_3_6" id="__nav_4_3_6" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_3_6">
+          Trees
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Trees" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_4_3_6">
+<span class="md-nav__icon md-icon"></span>
+          Trees
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/Trees/1-general-definition/">
+        General definition
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/Trees/2-binary-trees/">
+        2 binary trees
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/Trees/3-B-tree/">
+        B-tree
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_3_7" id="__nav_4_3_7" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_3_7">
+          Graphs
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Graphs" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_4_3_7">
+<span class="md-nav__icon md-icon"></span>
+          Graphs
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/1-storing-graphs/">
+        Storing graphs
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/2-topological-sort-ordering/">
+        Topological Sort/Ordering
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/3-graph-traversal/">
+        Graph traversal
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Algorithms%20%26%20Data%20Structres/graphs/4-shortest-path/">
+        Shortest Path
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_4" id="__nav_4_4" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_4">
+          Book Summaries
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Book Summaries" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_4">
+<span class="md-nav__icon md-icon"></span>
+          Book Summaries
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Book%20Summaries/introduction-to-machine-learning-with-python/">
+        Introduction to Machine Learning with Python
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_5" id="__nav_4_5" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_5">
+          CPlusPlus
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="CPlusPlus" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_5">
+<span class="md-nav__icon md-icon"></span>
+          CPlusPlus
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CPlusPlus/Advanced/">
+        Advanced Features
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_6" id="__nav_4_6" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_6">
+          CSharp
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="CSharp" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_6">
+<span class="md-nav__icon md-icon"></span>
+          CSharp
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/1-introduction/">
+        Introduction
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/10-parallelism/">
+        Parallelism
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/11-dynamic-and-interop/">
+        Dynamic and Interop
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/12-reflection/">
+        Reflection
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/13-resource-management/">
+        Resource Management
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/2-essentials/">
+        Essentials
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/3-collections-and-generics/">
+        Collections and Generics
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/4-file-io/">
+        Filo I/O
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/5-Inheritance/">
+        Inheritance
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/6-delegates-and-events/">
+        Delegates and events
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/7-advanced/">
+        Advanced
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/8-linq-and-lambdas/">
+        LINQ and Lambdas
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/CSharp/9-concurrency/">
+        Concurrency
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_7" id="__nav_4_7" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_7">
+          Design Patterns
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Design Patterns" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_7">
+<span class="md-nav__icon md-icon"></span>
+          Design Patterns
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/command/">
+        Command
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/composite/">
+        Composite
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/decorator/">
+        Decorator
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/factory/">
+        Factory
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/observer/">
+        Observer
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/oo-design-principles/">
+        OO Design Principles
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/prototype/">
+        Prototype
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/singelton/">
+        Singelton
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/state/">
+        State
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/strategy/">
+        Strategy
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Design%20Patterns/template-method/">
+        Template method
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_8" id="__nav_4_8" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_8">
+          Git
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Git" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_8">
+<span class="md-nav__icon md-icon"></span>
+          Git
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Git/CommenProblems/">
+        Common Problems
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Git/Guide/">
+        Guide
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_9" id="__nav_4_9" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_9">
+          Python
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Python" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_4_9">
+<span class="md-nav__icon md-icon"></span>
+          Python
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4_9_1" id="__nav_4_9_1" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4_9_1">
+          Pandas
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Pandas" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_4_9_1">
+<span class="md-nav__icon md-icon"></span>
+          Pandas
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/1-Intro/">
+        Pandas Intro
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/2-Filtering/">
+        Filtering
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/3-Sorting/">
+        Sorting
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Programming/Python/Pandas/4-AddingAndDeleting/">
+        Adding and Deleting
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5" id="__nav_5" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5">
+          Recipes
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Recipes" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_5">
+<span class="md-nav__icon md-icon"></span>
+          Recipes
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_1" id="__nav_5_1" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_1">
+          Breads
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Breads" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_1">
+<span class="md-nav__icon md-icon"></span>
+          Breads
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Breads/KoreanHoneyHotteok/">
+        Korean honey hotteok
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_2" id="__nav_5_2" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_2">
+          Desserts
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Desserts" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_2">
+<span class="md-nav__icon md-icon"></span>
+          Desserts
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Desserts/FakeLemonCheesecake/">
+        Fake lemon cheesecake
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_3" id="__nav_5_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_3">
+          Main disches
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Main disches" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_3">
+<span class="md-nav__icon md-icon"></span>
+          Main disches
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_3_1" id="__nav_5_3_1" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_3_1">
+          Other
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Other" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_5_3_1">
+<span class="md-nav__icon md-icon"></span>
+          Other
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Other/PizzaRolls/">
+        Pizza rolls
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Other/WhiteWineRisotto/">
+        White wine risotto
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5_3_2" id="__nav_5_3_2" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_3_2">
+          Poultry
+          <span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-label="Poultry" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_5_3_2">
+<span class="md-nav__icon md-icon"></span>
+          Poultry
+        </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Poultry/CurryYogurtChicken/">
+        Curry yogurt chicken
+      </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Recipes/Main%20disches/Poultry/MediterraneanChicken/">
+        Mediterranean chicken
+      </a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav aria-label="Table of contents" class="md-nav md-nav--secondary">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#fakultat">
+    Fakultät
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#binomialkoeffizient">
+    Binomialkoeffizient
+  </a>
+<nav aria-label="Binomialkoeffizient" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#fur-wahrscheinlichkeiten">
+    Für Wahrscheinlichkeiten
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#fur-binomische-terme">
+    Für Binomische Terme
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#pascalsches-dreieck">
+    Pascalsches Dreieck
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#urnenmodel">
+    Urnenmodel
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#permutation">
+    Permutation
+  </a>
+<nav aria-label="Permutation" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ohne-wiederholung">
+    Ohne Wiederholung
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#mit-wiederholung">
+    Mit Wiederholung
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#kombination">
+    Kombination
+  </a>
+<nav aria-label="Kombination" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ohne-zurucklegen">
+    Ohne Zurücklegen
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#mit-zurucklegen">
+    Mit Zurücklegen
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#variation">
+    Variation
+  </a>
+<nav aria-label="Variation" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ohne-zurucklegen_1">
+    Ohne Zurücklegen
+  </a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#mit-zurucklegen_1">
+    Mit Zurücklegen
+  </a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#zusammenfassung">
+    Zusammenfassung
+  </a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="kombinatorik">Kombinatorik<a class="headerlink" href="#kombinatorik" title="Permanent link">#</a></h1>
+<h2 id="fakultat">Fakultät<a class="headerlink" href="#fakultat" title="Permanent link">#</a></h2>
+<p>Die <strong>Fakultät</strong> einer nicht negativen ganzen Zahl <span class="arithmatex">\(n\)</span>, definiert als <span class="arithmatex">\(n!\)</span>, ist das Produkt aller positiven ganzen Zahl kleiner gleich <span class="arithmatex">\(n\)</span>.</p>
+<div class="arithmatex">\[n! = n \cdot (n-1) \cdot (n-2)\cdot ... \cdot 2 \cdot 1\]</div>
+<p>Zum Beispiel ist <span class="arithmatex">\(5!=5\cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120\)</span>
+Die einzige Ausnahme ist <span class="arithmatex">\(0! = 1\)</span>.</p>
+<h2 id="binomialkoeffizient">Binomialkoeffizient<a class="headerlink" href="#binomialkoeffizient" title="Permanent link">#</a></h2>
+<div class="arithmatex">\[\binom{n}{k}=\frac{n!}{k!(n-k)!}\]</div>
+<h3 id="fur-wahrscheinlichkeiten">Für Wahrscheinlichkeiten<a class="headerlink" href="#fur-wahrscheinlichkeiten" title="Permanent link">#</a></h3>
+<p>Der Binomialkoeffizient ist eine mathematische Funktion, welche angibt, auf wie viele verschiedene Arten man <span class="arithmatex">\(k\)</span> Objekte aus einer Menge von <span class="arithmatex">\(n\)</span> verschiedenen Objekten auswählen kann (ohne Zurücklegen und ohne die Reihenfolge zu beachten). Der Binomialkoeffizient ist also die Anzahl der <span class="arithmatex">\(k\)</span>-elementigen Teilmengen einer <span class="arithmatex">\(n\)</span>-elementigen Menge.</p>
+<p>Die englische Abkürzung <strong>nCr</strong>, welche für <strong>n choose r</strong>  steht findet man oft auf Taschenrechnern.</p>
+<h3 id="fur-binomische-terme">Für Binomische Terme<a class="headerlink" href="#fur-binomische-terme" title="Permanent link">#</a></h3>
+<p>Bei einem binomischen Term der Form <span class="arithmatex">\((x + y)^n , n \in \mathbb{N}\)</span> geben die Binomialkoeffizienten die Koeffizienten der Ausmultiplikation an. Dazu verwendet man die folgende Formel</p>
+<div class="arithmatex">\[(x + y)^n = \sum_{k=0}^{n}{\binom{n}{k}x^{n-k}y^k}\]</div>
+<details class="ad-example">
+<summary>Beispiel Binom Koeffizienten mit Binomialkoeffizienten</summary>
+<div class="arithmatex">\[(x+y)^3=\binom{3}{0} x^{3} + \binom{3}{1} x^{2}y + \binom{3}{2} xy^{2} + \binom{3}{3} y^{3}=x^3+3x^2y+3xy^2+y^3\]</div>
+</details>
+<h3 id="pascalsches-dreieck">Pascalsches Dreieck<a class="headerlink" href="#pascalsches-dreieck" title="Permanent link">#</a></h3>
+<p>Das <strong>Pascalsche Dreieck</strong> ist eine grafische Darstellung der Binomialkoeffizienten, welches auch eine einfache Berechnung erlaubt. Dabei zeichnet man ein Dreieck wo die variable <span class="arithmatex">\(n\)</span> dem Zeilenindex und <span class="arithmatex">\(k\)</span> dem Spaltenindex entspricht.</p>
+<p><img alt="PascalsTriangle" src="../../../attachments/pascalsTriangle.png"/></p>
+<p>Die Herleitung kommt von der Gleichung</p>
+<div class="arithmatex">\[\binom{n+1}{k+1}=\binom{n}{k} + \binom{n}{k+1}\]</div>
+<details class="ad-example">
+<summary>Beispiel für Pascalsches Dreieck Herleitung</summary>
+<p>Wir nehmen den Wert in der dritten Reihe in der Mitte <span class="arithmatex">\(\binom{2}{1}\)</span></p>
+<div class="arithmatex">\[\begin{align}
+\binom{2}{1} &amp;= \binom{1}{0} + \binom{1}{1} \\
+\frac{2!}{1!(2-1)!} &amp;= \frac{1!}{0!(1-0)!} + 
+\frac{1!}{1!(1-1)!} \\
+\frac{2}{1!1!} &amp;= \frac{1}{1!} + \frac{1}{1!0!} \\
+\frac{2}{1} &amp;= \frac{1}{1} + \frac{1}{1} \\
+2 &amp;= 1 + 1
+\end{align}\]</div>
+</details>
+<p>Diese Herleitung führt dazu, dass jede Zahl die Summe der Zahlen genau über sich sind. Dabei setzt man zuerst für alle Elemente am Rand des Dreiecks eine 1 ein, weil ein Binom mit <span class="arithmatex">\(0\)</span> oder <span class="arithmatex">\(n\)</span> im unteren Teil lässt sich auflösen zu 1.</p>
+<p><img alt="PascalsTriangleAnimated" src="../../../attachments/pascalsTriangleAnimated.gif"/></p>
+<h2 id="urnenmodel">Urnenmodel<a class="headerlink" href="#urnenmodel" title="Permanent link">#</a></h2>
+<p>Das Urnenmodel ist eine verbreite Veranschaulichung um viele Probleme der Wahrscheinlickeitsrechnung zu lösen. Dafür stellen wir uns vor wir haben eine Urne mit <span class="arithmatex">\(n\)</span> <strong>verschiedene</strong> Kugeln, die sich z.B. in ihrer Farbe oder einer Beschriftung unterscheiden und ziehen dann davon <span class="arithmatex">\(k\)</span> Kugeln. Dabei wird noch unterschieden ob wir nach dem Ziehen einer Kugel, die Kugel wieder zurücklegen oder nicht. </p>
+<p>Oftmals wird auch das zufällige ziehen der Kugeln eine <strong>Stichprobe</strong> genannt.</p>
+<p><img alt="urnenModell" src="../../../attachments/urnenModell.png"/></p>
+<h2 id="permutation">Permutation<a class="headerlink" href="#permutation" title="Permanent link">#</a></h2>
+<p>Jede mögliche <strong>Anordnung</strong> von <span class="arithmatex">\(n\)</span> Kugeln heisst eine <strong>Permutation</strong> der <span class="arithmatex">\(n\)</span> Kugeln. Die Anzahl der Permutationen hängt noch davon ab, ob alle Kugeln verschieden sind (Ohne Wiederholung), oder ob es gewisse Kugeln mehrmals hat (Mit Wiederholung). Diese Unterscheidung macht man, weil die Permutationen nicht verschieden sind wenn man die Kugeln die gleich sind vertauscht.</p>
+<p><img alt="permutationMitWiederholung" src="../../../attachments/permutationMitWiederholung.png"/></p>
+<h3 id="ohne-wiederholung">Ohne Wiederholung<a class="headerlink" href="#ohne-wiederholung" title="Permanent link">#</a></h3>
+<p>Sind alle Kugeln verschieden, also gibt es keine Wiederholungen, dann ist die Anzahl der verschiedenen möglichen Permutationen, und somit auch Anordnungen</p>
+<div class="arithmatex">\[Per(n)=n!\]</div>
+<p>Wir ziehen also aus einer Urne mit <span class="arithmatex">\(n\)</span> Kugeln <span class="arithmatex">\(n\)</span>-mal eine Kugel daraus. Wir können uns also vorstellen das wir für den ersten Zug <span class="arithmatex">\(n\)</span> mögliche Kugeln, weil sich noch alle in der Urne befinden. Danach für den zweiten Zug gibt es nurnoch <span class="arithmatex">\(n-1\)</span> mögliche Kugeln die wir aus der Urne ziehen können, weil wir eine schone herausgenommen haben. Das geht weiter so bis keine Kugel mehr in der Urne sind. Am Schluss wird dann alles multipliziert was dann <span class="arithmatex">\(n \cdot (n-1) \cdot (n-2)\cdot ... \cdot 2 \cdot 1 = n!\)</span> ergibt.</p>
+<p>Eine gute Video Erklärung dazu gibt es auch <a href="https://studyflix.de/statistik/permutation-ohne-wiederholung-1071">hier</a></p>
+<details class="ad-example">
+<summary>Beispiel Permutation ohne Wiederholung</summary>
+<p>Auf einem Regal sollen 3 verschiedene Bücher(<span class="arithmatex">\(b_1,b_2,b_3\)</span>) angeordnet werden. </p>
+<p>Es gibt dann <span class="arithmatex">\(3!=6\)</span> verschiedene Anordnungen.
+<span class="arithmatex">\((b_1,b_2,b_3),(b_1,b_3,b_2),(b_2,b_1,b_3),(b_2,b_3,b_1),(b_3,b_1,b_2),(b_3,b_2,b_1)\)</span></p>
+</details>
+<h3 id="mit-wiederholung">Mit Wiederholung<a class="headerlink" href="#mit-wiederholung" title="Permanent link">#</a></h3>
+<p>Wenn sich unter den Kugeln <span class="arithmatex">\(n_1,n_2,...,n_k\)</span> gleiche Kugeln befinden, also es Wiederholungen hat, so ist die Anzahl der verschiedenen Anordnungsmöglichkeiten</p>
+<div class="arithmatex">\[Per(n;n_1,n_2,...,n_k) = \frac{n!}{n_1!n_2!...n_k!}\]</div>
+<p>Eine gute Video Erklärung dazu gibt es auch <a href="https://studyflix.de/statistik/permutation-mit-wiederholung-1070">hier</a></p>
+<details class="ad-example">
+<summary>Beispiel Permutation mit Wiederholung</summary>
+<p>In einer Urne befinden sich 6 Kugeln, darunter sind 3 weisse, 2 graue und 1 schwarz. Die gleichfarbigen Kugeln sind nicht von einander unterscheidbar. </p>
+<p>Es gibt dann <span class="arithmatex">\(\frac{6!}{3!2!1!} = \frac{6!}{3!2!} = 60\)</span> verschieden Anordnungsmöglichkeiten.</p>
+</details>
+<h2 id="kombination">Kombination<a class="headerlink" href="#kombination" title="Permanent link">#</a></h2>
+<p>Bei der <strong>Kombination</strong> werden nacheinander <span class="arithmatex">\(k\)</span> Kugeln aus einer Urne mit <span class="arithmatex">\(n\)</span> Kugeln gezogen. Dabei schauen wir nicht auf die Reihenfolge in der wir die Kugeln ziehen, dass heisst wenn wir 2 Kugeln ziehen und wir zuerst eine Schwarze und dann eine Weisse ziehen zählen wir als das selbe Resultate wie wenn wir zuerst eine Weisse und dann eine Schwarze gezogen hätten.</p>
+<p>Hier unterscheiden wir auch wieder zwischen 2 Fälle, ob wir nach dem Ziehen die Kugel wieder in die Urne zurücklegen oder nicht.</p>
+<h3 id="ohne-zurucklegen">Ohne Zurücklegen<a class="headerlink" href="#ohne-zurucklegen" title="Permanent link">#</a></h3>
+<p>Hier lautet also die genaue Fragestellung "Auf weiviele verschieden Arten können wir <span class="arithmatex">\(k\)</span> Kugeln aus einer Urne mit <span class="arithmatex">\(n\)</span> verschiedenen Kugeln ziehen, ohne sie nach dem Ziehen zurückzulegen und ohne die Reihenfolge in der wir die Kugeln ziehen, zu beachten."</p>
+<p>Dieses Problem lässt sich ziemlich gut zu einer Permutation umwandeln. Wir können uns vorstellen das wir jede gezogene Kugel als 1 markieren und die anderen als 0. So bekommen wir zum Schluss eine Binärezahl mit <span class="arithmatex">\(k\)</span> mal eine 0 und <span class="arithmatex">\(n-k\)</span> mal eine 1.
+Wir können uns nun die Frage stellen, wieviele verschiedene Anordnungsmöglichkeiten gibt es für die <span class="arithmatex">\(n\)</span> Zahlen mit <span class="arithmatex">\(k\)</span> und <span class="arithmatex">\(n-k\)</span> gleiche Zahlen.</p>
+<div class="arithmatex">\[C(n;k) = Per(n;k,(n-k)) = \frac{n!}{k!(n-k)!} = \binom{n}{k}\]</div>
+<p>Was genau dem Binomialkoeffizient entspricht.</p>
+<p>Eine gute Video Erklärung dazu gibt es auch <a href="https://studyflix.de/statistik/ziehen-ohne-zuruecklegen-1077">hier</a></p>
+<details class="ad-example">
+<summary>Beispiel Kombination ohne zurücklegen</summary>
+<p>Im Lotto gibt es 49 Zahlen, davon werden 6 ohne wiederholung gezogen und die Reihenfolge der Zahlen wird nicht beachtet.</p>
+<p>So gibt es <span class="arithmatex">\(\binom{49}{6}=13'983'816\)</span> verschiedene Kombinationen</p>
+</details>
+<details class="ad-example">
+<summary>Enigma Beispiel Kombination ohne zurücklegen</summary>
+<p>Um eine Enigma maschine zu betätigen müssen 3 Rotoren von 5 ausgewählt weden. Das Militär hat sogar 8 Rotoren zur Auswahl.</p>
+<p><span class="arithmatex">\(\binom{5}{3}=10\)</span> verschiedene Kombinationen
+<br/>
+<span class="arithmatex">\(\binom{8}{3}=56\)</span> verschiedene Kombinationen</p>
+<p>Wie man sieht Steigt die Zahl drastisch wenn man mehr Rotoren zur Auswahl hat.</p>
+</details>
+<h3 id="mit-zurucklegen">Mit Zurücklegen<a class="headerlink" href="#mit-zurucklegen" title="Permanent link">#</a></h3>
+<p>Wenn wir nach dem ziehen die Kugeln wieder zurücklegen, dann kann es sein, dass eine Kugel mehrmals verwendet wird. Dabei kommen wir auf</p>
+<div class="arithmatex">\[C_w(n;k) = \frac{(n+k-1)!}{k!(n-k)!} = \binom{n+k-1}{k}\]</div>
+<p>Eine gute Video Erklärung dazu gibt es auch <a href="https://studyflix.de/statistik/ziehen-mit-zurucklegen-ohne-reihenfolge-1074">hier</a></p>
+<details class="ad-example">
+<summary>Beispiel Kombination mit zurücklegen</summary>
+<p>Wie viele Kombinationsmöglichkeiten gibt es beim dreimaligen Würfeln?</p>
+<p>Vergleicht man die drei Würfe mit der Anzahl der zu ziehenden Kugeln <span class="arithmatex">\(k\)</span> und die sechs möglichen Ergebnisse, nämlich die Würfelaugen 1 bis 6, mit der Gesamtzahl der Kugeln <span class="arithmatex">\(n\)</span>, erhält man folgende Anzahl möglicher Ergebnisse:</p>
+<div class="arithmatex">\[\binom{6+3-1}{3}=\binom{8}{3}=56\]</div>
+</details>
+<details class="ad-example">
+<summary>Gummibärchen-Orakel Beispiel Kombination mit zurücklegen</summary>
+<p>Beim sogenannten Gummibärchen-Orakel haben wir eine Tüte mit Gummibärchen. Wir wissen nicht die Anzahl der Gummibärchen aber das es sie in 5 verschiedene Farben gibt. Wir nehmen aus der Tüte 5 Gummibärchen. Die Frage ist demnach wieviele Farbkombinationen kann man ziehen.</p>
+<div class="arithmatex">\[\binom{5+5-1}{5}=\binom{9}{5}=126\]</div>
+</details>
+<h2 id="variation">Variation<a class="headerlink" href="#variation" title="Permanent link">#</a></h2>
+<p>Bei der <strong>Variation</strong> haben wir genau die gleiche Überlegungen wie bei der Kombination, nur berücksichtigen wir jetzt die Reihenfolge in der wir die Kugeln ziehen. </p>
+<h3 id="ohne-zurucklegen_1">Ohne Zurücklegen<a class="headerlink" href="#ohne-zurucklegen_1" title="Permanent link">#</a></h3>
+<p>Da wir <span class="arithmatex">\(k\)</span>-mal aus einer Urne mit <span class="arithmatex">\(n\)</span> Kugeln ziehen und sie nicht zurücklegen haben wir eigentlich eine Kombination. Nur berücksichtigen wir jetzt die Reihenfolge. Also kommt die Frage noch auf wieviele Arten können wit <span class="arithmatex">\(k\)</span> Kugeln anordenen, eine Permutation mit <span class="arithmatex">\(k!\)</span>  verschiedene Anordnungen. Somit kommen wir auf</p>
+<div class="arithmatex">\[V(n;k) = k! \cdot C(n;k) = k! \cdot \frac{n!}{k!(n-k)!} = \frac{n!}{(n-k)!}\]</div>
+<p>Eine gute Video Erklärung dazu gibt es auch <a href="https://studyflix.de/statistik/ziehen-ohne-zurucklegen-mit-reihenfolge-1073">hier</a></p>
+<details class="ad-example">
+<summary>Beispiel Variation ohne zurücklegen</summary>
+<p>Beim Pferdewetten muss in der sogenannten "Dreierwette" die Reihenfolge der ersten 3 Pferde die ins Ziel laufen korrekt angegeben werden. Die Frage ist nun wieviele Dreierwetten gibt es wenn das Rennen 10 Pferde hat.</p>
+<p>Es gitb also <span class="arithmatex">\(\frac{10!}{(10-3)!} = \frac{10!}{7!} = 8 \cdot 9 \cdot 10 = 720\)</span> verschiedene Dreierwetten.</p>
+</details>
+<h3 id="mit-zurucklegen_1">Mit Zurücklegen<a class="headerlink" href="#mit-zurucklegen_1" title="Permanent link">#</a></h3>
+<p>Da wir <span class="arithmatex">\(k\)</span>-mal ziehen können wir uns vorstellen, dass wir <span class="arithmatex">\(k\)</span> Stellen haben und weil wir nach jeder Ziehung die Kugel wieder in die Urne legen haben wie bei jeder Ziehung <span class="arithmatex">\(n\)</span> mögliche Kugeln die wir ziehen könnten. Daraus lässt sich folgen</p>
+<div class="arithmatex">\[{V_w(n;k)} = {n \cdot n ... \cdot n = n^k}\]</div>
+<p>Eine gute Video Erklärung dazu gibt es auch <a href="https://studyflix.de/statistik/ziehen-mit-zurucklegen-mit-reihenfolge-1072">hier</a></p>
+<details class="ad-example">
+<summary>Beispiel Variation mit zurücklegen</summary>
+<p>Bei einem Zahlenschloss hat es vier Ringe die je Zehn Ziffern haben. So gibt es <span class="arithmatex">\(10^4=10000\)</span> verschiedene Variationen, die Zahlen 0000 bis 9999.</p>
+</details>
+<h2 id="zusammenfassung">Zusammenfassung<a class="headerlink" href="#zusammenfassung" title="Permanent link">#</a></h2>
+<p><img alt="kombinatorikUebersicht" src="../../../attachments/kombinatorikUebersicht.png"/></p>
+</article>
+</div>
+</div>
+<a class="md-top md-icon" data-md-component="top" data-md-state="hidden" href="#">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path></svg>
+            Back to top
+          </a>
+</main>
+<footer class="md-footer">
+<nav aria-label="Footer" class="md-footer__inner md-grid">
+<a aria-label="Previous: Fourier-Reihen" class="md-footer__link md-footer__link--prev" href="../../Reihen/4-fourier-reihen/" rel="prev">
+<div class="md-footer__button md-icon">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"></path></svg>
+</div>
+<div class="md-footer__title">
+<div class="md-ellipsis">
+<span class="md-footer__direction">
+                Previous
+              </span>
+              Fourier-Reihen
+            </div>
+</div>
+</a>
+<a aria-label="Next: Bediensysteme" class="md-footer__link md-footer__link--next" href="../10-bediensysteme/" rel="next">
+<div class="md-footer__title">
+<div class="md-ellipsis">
+<span class="md-footer__direction">
+                Next
+              </span>
+              Bediensysteme
+            </div>
+</div>
+<div class="md-footer__button md-icon">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4z"></path></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+<div style="display:flex;justify-content:space-between;align-items: center;"> <a href="https://buymeacoffee.com/georgerowlands" target="_blank"><img alt="Buy Me A Coffee" src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;"/></a> <a href="/privacyPolicy" style="margin-left:100px">Privacy Policy</a> </div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"base": "../../..", "features": ["navigation.top"], "translations": {"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing", "select.version.title": "Select version"}, "search": "../../../assets/javascripts/workers/search.ca141e46.min.js"}</script>
+<script src="../../../assets/javascripts/bundle.6baa0517.min.js"></script>
+<script src="../../../javascripts/mathjax.js"></script>
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</body>
+</html>
